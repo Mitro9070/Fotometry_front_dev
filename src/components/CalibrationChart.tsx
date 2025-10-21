@@ -19,9 +19,10 @@ import { logger } from "@/lib/logger";
 
 interface CalibrationChartProps {
   observation: ObservationListItemDTO | null;
+  showPoints?: boolean;
 }
 
-export function CalibrationChart({ observation }: CalibrationChartProps) {
+export function CalibrationChart({ observation, showPoints = true }: CalibrationChartProps) {
   const [selectedFilter, setSelectedFilter] = useState<string>('');
   const [calibrationData, setCalibrationData] = useState<any[]>([]);
   const [isLoading, setIsLoading] = useState(false);
@@ -330,13 +331,13 @@ export function CalibrationChart({ observation }: CalibrationChartProps) {
         </div>
 
         {/* Calibration Chart */}
-        <div className="h-96">
+        <div className="h-[420px]">
           <ResponsiveContainer width="100%" height="100%">
             <ScatterChart data={calibrationData}>
               <CartesianGrid strokeDasharray="3 3" />
               <XAxis 
                 dataKey="signal" 
-                label={{ value: 'Инструментальные единицы', position: 'insideBottom', offset: -10 }}
+                label={{ value: 'Инструментальные единицы', position: 'insideBottom', offset: -15 }}
               />
               <YAxis 
                 dataKey="magnitude" 
@@ -355,6 +356,7 @@ export function CalibrationChart({ observation }: CalibrationChartProps) {
                 dataKey="magnitude"
                 fill={filterColors[selectedFilter as keyof typeof filterColors] || "#8884d8"}
                 name={`${selectedFilter} калибровка`}
+                shape={showPoints ? 'circle' : 'line'}
               />
             </ScatterChart>
           </ResponsiveContainer>

@@ -29,6 +29,41 @@ class ApiError extends Error {
   }
 }
 
+// Функция повторных попыток подключения к бэкенду
+async function fetchWithRetry(
+  url: string,
+  options: RequestInit = {},
+  maxRetries: number = 3,
+  retryDelay: number = 1000
+): Promise<Response> {
+  let lastError: Error | null = null;
+
+  for (let attempt = 1; attempt <= maxRetries; attempt++) {
+    try {
+      const response = await fetch(url, {
+        ...options,
+        headers: {
+          'Content-Type': 'application/json',
+          ...options.headers,
+        },
+      });
+      return response;
+    } catch (error) {
+      lastError = error as Error;
+      
+      if (attempt < maxRetries) {
+        logger.warn('API', `Попытка ${attempt}/${maxRetries} не удалась, повтор через ${retryDelay}ms...`, {
+          url,
+          error: lastError.message
+        });
+        await new Promise(resolve => setTimeout(resolve, retryDelay * attempt));
+      }
+    }
+  }
+
+  throw new Error(`Не удалось подключиться к бэкенду после ${maxRetries} попыток: ${lastError?.message || 'Unknown error'}`);
+}
+
 async function handleResponse<T>(response: Response, method: string, url: string): Promise<T> {
   if (!response.ok) {
     const errorText = await response.text();
@@ -175,7 +210,7 @@ export const apiService = {
     logger.apiRequest('GET', url, params);
 
     try {
-      const response = await fetch(url);
+      const response = await fetchWithRetry(url);
       if (!response.ok) {
         logger.info('API', 'Observations API not available', { status: response.status });
         throw new Error('Observations API not available');
@@ -357,7 +392,7 @@ export const apiService = {
     logger.apiRequest('GET', url);
 
     try {
-      const response = await fetch(url);
+      const response = await fetchWithRetry(url);
       if (!response.ok) {
         logger.info('API', 'Satellites API not available', { status: response.status });
         throw new Error('Satellites API not available');

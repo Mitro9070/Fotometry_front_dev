@@ -88,7 +88,7 @@ export default function Index() {
                 Наблюдения
               </CardTitle>
             </CardHeader>
-            <CardContent className="p-0 flex-1">
+            <CardContent className="p-0 flex-1 overflow-hidden">
               <ObservationsList
                 onSelectObservation={handleObservationSelect}
                 selectedObservation={selectedObservation}

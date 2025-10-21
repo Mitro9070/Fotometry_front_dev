@@ -48,6 +48,7 @@ interface InteractiveChartProps {
   visibleFilters: Set<string>;
   timeMode: string;
   yAxisMode: string;
+  showPoints?: boolean;
   filterColors: Record<string, string>;
   onFilterToggle: (filter: string) => void;
   onDataChange?: (newData: any[]) => void; // Callback для обновления данных
@@ -60,7 +61,8 @@ export function InteractiveChart({
   yAxisMode, 
   filterColors,
   onFilterToggle,
-  onDataChange
+  onDataChange,
+  showPoints = true
 }: InteractiveChartProps) {
   // Интерактивные функции
   const [chartMode, setChartMode] = useState<ChartMode>('view');
@@ -332,6 +334,18 @@ export function InteractiveChart({
     }
   };
 
+  // Функция для форматирования времени в формат 12h12m12s
+  const formatTime = (decimalHours: number) => {
+    if (decimalHours === undefined || decimalHours === null) return '';
+    
+    const totalSeconds = Math.floor(decimalHours * 3600);
+    const hours = Math.floor(totalSeconds / 3600);
+    const minutes = Math.floor((totalSeconds % 3600) / 60);
+    const seconds = totalSeconds % 60;
+    
+    return `${hours}h${minutes}m${seconds}s`;
+  };
+
   return (
     <div className="space-y-4">
       {/* Интерактивные элементы управления */}
@@ -405,7 +419,7 @@ export function InteractiveChart({
       )}
 
       {/* Chart */}
-      <div className={`h-96 relative ${chartMode === 'zoom' ? 'cursor-crosshair' : ''}`}>
+      <div className={`h-[420px] relative ${chartMode === 'zoom' ? 'cursor-crosshair' : ''}`}>
         <ResponsiveContainer width="100%" height="100%">
           <LineChart 
             data={currentData}
@@ -418,10 +432,17 @@ export function InteractiveChart({
             <CartesianGrid strokeDasharray="3 3" />
             <XAxis 
               dataKey={getXAxisDataKey()}
-              label={{ value: getXAxisLabel(), position: 'insideBottom', offset: -10 }}
+              label={{ value: getXAxisLabel(), position: 'insideBottom', offset: -15 }}
+              tickFormatter={(value) => timeMode === 'phase' ? value.toFixed(3) : formatTime(value)}
             />
             <YAxis 
-              label={{ value: getYAxisLabel(), angle: -90, position: 'insideLeft' }}
+              label={{ 
+                value: getYAxisLabel(), 
+                angle: -90, 
+                position: 'insideLeft',
+                offset: 10,
+                style: { textAnchor: 'middle' }
+              }}
             />
             <Tooltip 
               contentStyle={{ 
@@ -429,8 +450,11 @@ export function InteractiveChart({
                 border: '1px solid hsl(var(--border))',
                 borderRadius: '6px'
               }}
+              labelFormatter={(value) => {
+                if (timeMode === 'phase') return `Фаза: ${value.toFixed(3)}`;
+                return `Время: ${formatTime(value)}`;
+              }}
             />
-            <Legend />
             
             {/* Область выделения */}
             {isSelecting && selectionStart && selectionEnd && (
@@ -497,7 +521,7 @@ export function InteractiveChart({
                   dataKey={dataKey}
                   stroke={color}
                   strokeWidth={2}
-                  dot={{ r: 2 }}
+                  dot={showPoints ? { r: 3 } : false}
                   name={filter}
                 />
               );

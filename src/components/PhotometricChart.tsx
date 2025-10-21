@@ -4,6 +4,8 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Checkbox } from "@/components/ui/checkbox";
+import { Label } from "@/components/ui/label";
 import { 
   Filter, 
   Eye, 
@@ -38,6 +40,7 @@ export function PhotometricChart({ observation }: PhotometricChartProps) {
   const [yAxisMode, setYAxisMode] = useState<YAxisMode>('signal');
   const [chartData, setChartData] = useState<any[]>([]);
   const [isLoading, setIsLoading] = useState(false);
+  const [showPoints, setShowPoints] = useState<boolean>(true); // Новое состояние для управления точками
   
   // Получаем координаты для расчета фаз
   const { data: coordinates } = useCoordinates(observation?.id || null);
@@ -133,6 +136,31 @@ export function PhotometricChart({ observation }: PhotometricChartProps) {
     'J': '#00d2d3',
     'H': '#ff9f43',
     'K': '#10ac84'
+  };
+
+  // Функция для форматирования времени начала наблюдения
+  const formatStartTime = (dateStr: string) => {
+    // Получаем время из startTime если есть, или парсим из obsDate
+    if (!observation?.startTime && !dateStr) return '';
+    
+    try {
+      const date = observation?.startTime ? new Date(observation.startTime) : new Date(dateStr);
+      const hours = date.getHours();
+      const minutes = date.getMinutes();
+      const seconds = date.getSeconds();
+      return `${hours}h${minutes}m${seconds}s`;
+    } catch {
+      return '';
+    }
+  };
+
+  // Функция для форматирования продолжительности
+  const formatDuration = (seconds: number) => {
+    if (!seconds) return '';
+    const hours = Math.floor(seconds / 3600);
+    const minutes = Math.floor((seconds % 3600) / 60);
+    const secs = seconds % 60;
+    return `${hours}h${minutes}m${secs}s`;
   };
 
   // Переключение видимости фильтра
@@ -409,6 +437,12 @@ export function PhotometricChart({ observation }: PhotometricChartProps) {
               Наблюдение {observation.obsNumber} • {observation.obsDate} • 
               Станция {observation.station?.code} • 
               Фильтры: {observation.filters?.join(', ') || 'Нет данных'}
+              {observation.startTime && (
+                <> • Начало: {formatStartTime(observation.startTime)}</>
+              )}
+              {observation.duration && (
+                <> • Продолжительность: {formatDuration(observation.duration)}</>
+              )}
             </div>
           </div>
           <div className="flex items-center gap-2">
@@ -510,6 +544,24 @@ export function PhotometricChart({ observation }: PhotometricChartProps) {
                 </SelectContent>
               </Select>
             </div>
+
+            {/* Управление отображением точек */}
+            <div className="flex items-center gap-2">
+              <Checkbox 
+                id="show-points" 
+                checked={showPoints}
+                onCheckedChange={(checked) => {
+                  setShowPoints(checked as boolean);
+                  logger.userAction('PhotometricChart', 'Toggle points visibility', { showPoints: checked });
+                }}
+              />
+              <Label 
+                htmlFor="show-points" 
+                className="text-sm font-medium cursor-pointer"
+              >
+                Показывать точки
+              </Label>
+            </div>
           </div>
         </div>
 
@@ -530,6 +582,7 @@ export function PhotometricChart({ observation }: PhotometricChartProps) {
                 yAxisMode={yAxisMode}
                 filterColors={filterColors}
                 onFilterToggle={toggleFilter}
+                showPoints={showPoints}
               />
             ) : (
               <div className="text-center text-muted-foreground py-8">
@@ -546,7 +599,7 @@ export function PhotometricChart({ observation }: PhotometricChartProps) {
           </TabsContent>
           
           <TabsContent value="calibration" className="space-y-4">
-            <CalibrationChart observation={observation} />
+            <CalibrationChart observation={observation} showPoints={showPoints} />
           </TabsContent>
           
           <TabsContent value="coordinates" className="space-y-4">
@@ -571,7 +624,7 @@ export function PhotometricChart({ observation }: PhotometricChartProps) {
         </Tabs>
 
         {/* Отладочная информация */}
-        <div className="text-xs text-muted-foreground space-y-1 bg-muted/30 rounded p-2">
+        <div className="text-xs text-muted-foreground space-y-1 bg-muted/30 rounded p-2 mt-3">
           <div>Всего точек данных: {chartData.length}</div>
           {visibleFilters.size > 0 && (
             <div>Активных фильтров: {visibleFilters.size}</div>
