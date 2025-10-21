@@ -1,0 +1,636 @@
+
+Set Log On
+
+Set File <~!UPD_MAP_NAME>
+;
+; Remove old version
+;
+; Remove WebLair command map Section
+Set Sec WebLair
+Set Func Delete
+Sec WebLair
+;
+; Delete WebLair ToolBoxes
+Set Func Delete
+Tbx BOXID=HTML Tools
+
+Set Func Delete
+Tbx BOXID=HTML Tags
+
+Set Func Delete
+Tbx BOXID=HTML Tags 2
+;
+; Delete WebLair from Main Menu
+Set Page Main.MNU
+Set Func Delete
+Set Mnu /1=WebLair
+Mnu MENU=/TX=Web&Lair/IN=1/SP=0WCMD=0
+
+Mnu MENU=/TX=Receive by &FTP/IN=2/SP=0WCMD=2174
+IfRc == 0
+	Set Mnu /1=File
+  Mnu MENU=/TX=Send by F&TP/IN=2/SP=0WCMD=2175
+	Set Mnu /1=File
+	Mnu MENU=/TX=/IN=2/SP=1WCMD=6969
+endif
+
+;
+; Remove WebLair Context menu
+Set Page MENULIST.DB
+Set Func Delete
+Dat MENUID=WLContextMENUSTYLE=4
+
+DelPage WLContext.MNU
+
+Set Func Add
+;
+; Add new information
+;
+Set Insert Before
+Sec WebLair
+Set Insert After
+
+
+Set Update Cmd NAME=WebLair: FONT tag
+cmd NAME=WebLair: FONT tagTBT=FONTCMD=wl_TagExpansion /TAG=FONTTYPE=1ICON=BT_SETUP_102ICON2=BT_SETUP_102_SOFFID=/LS=HTMLWCMD=2102
+
+Set Update Cmd NAME=WebLair: LI tag
+cmd NAME=WebLair: LI tagTBT=LICMD=wl_TagExpansion /TAG=LITYPE=1ICON=BT_HTML_113ICON2=BT_HTML_113_SOFFID=/LS=HTMLWCMD=2116
+
+Set Update Cmd NAME=WebLair: OL tag
+cmd NAME=WebLair: OL tagTBT=OLCMD=wl_TagExpansion /TAG=OLTYPE=1ICON=BT_HTML_111ICON2=BT_HTML_111_SOFFID=/LS=HTMLWCMD=2115
+
+Set Update Cmd NAME=WebLair: UL tag
+cmd NAME=WebLair: UL tagTBT=ULCMD=wl_TagExpansion /TAG=ULTYPE=1ICON=BT_HTML_112ICON2=BT_HTML_112_SOFFID=/LS=HTMLWCMD=2114
+
+Set Update Cmd NAME=WebLair: HREF Name anchor tag
+cmd NAME=WebLair: HREF Name anchor tagTBT=HREFCMD=wl_TagExpansion /TAG=NAME ANCHORTYPE=1ICON=BT_HTML_108ICON2=BT_HTML_108_SOFFID=/LS=HTMLWCMD=2117
+
+Set Update Cmd NAME=WebLair: HREF anchor tag
+cmd NAME=WebLair: HREF anchor tagTBT=HREFCMD=wl_TagExpansion /TAG=HREF ANCHORTYPE=1ICON=BT_HTML_107ICON2=BT_HTML_107_SOFFID=/LS=HTMLWCMD=2101
+
+Set Update Cmd NAME=WebLair: HR tag
+cmd NAME=WebLair: HR tagTBT=HRCMD=wl_TagExpansion /TAG=HRTYPE=1ICON=BT_HTML_126ICON2=BT_HTML_126_SOFFID=/LS=HTMLWCMD=2128
+
+Set Update Cmd NAME=WebLair: P (paragraph break) tag
+cmd NAME=WebLair: P (paragraph break) tagTBT=PCMD=wl_TagExpansion /TAG=PTYPE=1ICON=BT_HTML_109ICON2=BT_HTML_109_SOFFID=/LS=HTMLWCMD=2127
+
+Set Update Cmd NAME=WebLair: BR (line break) tag
+cmd NAME=WebLair: BR (line break) tagCMD=wl_TagExpansion /TAG=BRTYPE=1ICON=BT_HTML_133ICON2=BT_HTML_133_SOFFID=/LS=HTMLWCMD=2155
+
+Set Update Cmd NAME=WebLair: H1 tag
+cmd NAME=WebLair: H1 tagTBT=H1CMD=wl_TagExpansion /TAG=H1TYPE=1ICON=BT_HTML_101ICON2=BT_HTML_101_SOFFID=/LS=HTMLWCMD=2103
+
+Set Update Cmd NAME=WebLair: H2 tag
+cmd NAME=WebLair: H2 tagTBT=H2CMD=wl_TagExpansion /TAG=H2TYPE=1ICON=BT_HTML_102ICON2=BT_HTML_102_SOFFID=/LS=HTMLWCMD=2104
+
+Set Update Cmd NAME=WebLair: H3 tag
+cmd NAME=WebLair: H3 tagTBT=H3CMD=wl_TagExpansion /TAG=H3TYPE=1ICON=BT_HTML_103ICON2=BT_HTML_103_SOFFID=/LS=HTMLWCMD=2105
+
+Set Update Cmd NAME=WebLair: H4 tag
+cmd NAME=WebLair: H4 tagTBT=H4CMD=wl_TagExpansion /TAG=H4TYPE=1ICON=BT_HTML_104ICON2=BT_HTML_104_SOFFID=/LS=HTMLWCMD=2124
+
+Set Update Cmd NAME=WebLair: H5 tag
+cmd NAME=WebLair: H5 tagTBT=H5CMD=wl_TagExpansion /TAG=H5TYPE=1ICON=BT_HTML_105ICON2=BT_HTML_105_SOFFID=/LS=HTMLWCMD=2125
+
+Set Update Cmd NAME=WebLair: H6 tag
+cmd NAME=WebLair: H6 tagTBT=H6CMD=wl_TagExpansion /TAG=H6TYPE=1ICON=BT_HTML_106ICON2=BT_HTML_106_SOFFID=/LS=HTMLWCMD=2126
+
+Set Update Cmd NAME=WebLair: IMG tag
+cmd NAME=WebLair: IMG tagTBT=IMGCMD=wl_TagExpansion /TAG=IMGTYPE=1ICON=BT_HTML_174ICON2=BT_HTML_174_SOFFID=/LS=HTMLWCMD=2106
+
+Set Update Cmd NAME=WebLair: MAP tag
+cmd NAME=WebLair: MAP tagTBT=MAPCMD=wl_TagExpansion /TAG=MAPTYPE=1OFFID=/LS=HTMLWCMD=2180
+
+Set Update Cmd NAME=WebLair: AREA tag
+cmd NAME=WebLair: AREA tagTBT=AREACMD=wl_TagExpansion /TAG=AREATYPE=1OFFID=/LS=HTMLWCMD=2181
+
+Set Update Cmd NAME=WebLair: PRE tag
+cmd NAME=WebLair: PRE tagTBT=PRECMD=wl_TagExpansion /TAG=PRETYPE=1ICON=BT_HTML_131ICON2=BT_HTML_131_SOFFID=/LS=HTMLWCMD=2107
+
+Set Update Cmd NAME=WebLair: CENTER tag
+cmd NAME=WebLair: CENTER tagTBT=CENTERCMD=wl_TagExpansion /TAG=CENTERTYPE=1ICON=BT_ED_105ICON2=BT_ED_105_SOFFID=/LS=HTMLWCMD=2100
+
+Set Update Cmd NAME=WebLair: B (bold) tag
+cmd NAME=WebLair: B (bold) tagTBT=BCMD=wl_TagExpansion /TAG=BTYPE=1ICON=BT_ED_116ICON2=BT_ED_116_SOFFID=/LS=HTMLWCMD=2110
+
+Set Update Cmd NAME=WebLair: I (italic) tag
+cmd NAME=WebLair: I (italic) tagTBT=ICMD=wl_TagExpansion /TAG=ITYPE=1ICON=BT_ED_117ICON2=BT_ED_117_SOFFID=/LS=HTMLWCMD=2109
+
+Set Update Cmd NAME=WebLair: TITLE tag
+cmd NAME=WebLair: TITLE tagTBT=TITLECMD=wl_TagExpansion /TAG=TITLETYPE=1ICON=BT_HTML_100ICON2=BT_HTML_100_SOFFID=/LS=HTMLWCMD=2113
+
+Set Update Cmd NAME=WebLair: MENU tag
+cmd NAME=WebLair: MENU tagTBT=MENUCMD=wl_TagExpansion /TAG=MENUTYPE=1ICON=BT_HTML_116ICON2=BT_HTML_114_SOFFID=/LS=HTMLWCMD=2133
+
+Set Update Cmd NAME=WebLair: ADDRESS tag
+cmd NAME=WebLair: ADDRESS tagTBT=ADDRESSCMD=wl_TagExpansion /TAG=ADDRESSTYPE=1ICON=BT_HTML_110ICON2=BT_HTML_110_SOFFID=/LS=HTMLWCMD=2134
+
+Set Update Cmd NAME=WebLair: DFN tag
+cmd NAME=WebLair: DFN tagTBT=DFNCMD=wl_TagExpansion /TAG=DFNTYPE=1ICON=BT_HTML_138ICON2=BT_HTML_138_SOFFID=/LS=HTMLWCMD=2135
+
+Set Update Cmd NAME=WebLair: DIR tag
+cmd NAME=WebLair: DIR tagTBT=DIRCMD=wl_TagExpansion /TAG=DIRTYPE=1ICON=BT_HTML_137ICON2=BT_HTML_137_SOFFID=/LS=HTMLWCMD=2136
+
+Set Update Cmd NAME=WebLair: DL tag
+cmd NAME=WebLair: DL tagTBT=DLCMD=wl_TagExpansion /TAG=DLTYPE=1ICON=BT_HTML_128ICON2=BT_HTML_128_SOFFID=/LS=HTMLWCMD=2137
+
+Set Update Cmd NAME=WebLair: DT tag
+cmd NAME=WebLair: DT tagTBT=DTCMD=wl_TagExpansion /TAG=DTTYPE=1ICON=BT_HTML_129ICON2=BT_HTML_129_SOFFID=/LS=HTMLWCMD=2138
+
+Set Update Cmd NAME=WebLair: DD tag
+cmd NAME=WebLair: DD tagTBT=DDCMD=wl_TagExpansion /TAG=DDTYPE=1ICON=BT_HTML_130ICON2=BT_HTML_130_SOFFID=/LS=HTMLWCMD=2139
+
+Set Update Cmd NAME=WebLair: TT tag
+cmd NAME=WebLair: TT tagTBT=TTCMD=wl_TagExpansion /TAG=TTTYPE=1ICON=BT_HTML_124ICON2=BT_HTML_124_SOFFID=/LS=HTMLWCMD=2140
+
+Set Update Cmd NAME=WebLair: EM tag
+cmd NAME=WebLair: EM tagTBT=EMCMD=wl_TagExpansion /TAG=EMTYPE=1ICON=BT_HTML_132ICON2=BT_HTML_132_SOFFID=/LS=HTMLWCMD=2141
+
+Set Update Cmd NAME=WebLair: STRONG tag
+cmd NAME=WebLair: STRONG tagTBT=STRONGCMD=wl_TagExpansion /TAG=STRONGTYPE=1ICON=BT_HTML_125ICON2=BT_HTML_125_SOFFID=/LS=HTMLWCMD=2142
+
+Set Update Cmd NAME=WebLair: CODE tag
+cmd NAME=WebLair: CODE tagTBT=CODECMD=wl_TagExpansion /TAG=CODETYPE=1ICON=BT_HTML_134ICON2=BT_HTML_134_SOFFID=/LS=HTMLWCMD=2143
+
+Set Update Cmd NAME=WebLair: SAMP tag
+cmd NAME=WebLair: SAMP tagTBT=SAMPCMD=wl_TagExpansion /TAG=SAMPTYPE=1OFFID=/LS=HTMLWCMD=2144
+
+Set Update Cmd NAME=WebLair: KBD tag
+cmd NAME=WebLair: KBD tagTBT=KBDCMD=wl_TagExpansion /TAG=KBDTYPE=1ICON=BT_HTML_136ICON2=BT_HTML_136_SOFFID=/LS=HTMLWCMD=2145
+
+Set Update Cmd NAME=WebLair: VAR tag
+cmd NAME=WebLair: VAR tagTBT=VARCMD=wl_TagExpansion /TAG=VARTYPE=1ICON=BT_HTML_135ICON2=BT_HTML_135_SOFFID=/LS=HTMLWCMD=2146
+
+Set Update Cmd NAME=WebLair: BLOCKQUOTE tag
+cmd NAME=WebLair: BLOCKQUOTE tagTBT=BLOCK QUOTECMD=wl_TagExpansion /TAG=BLOCKQUOTETYPE=1ICON=BT_HTML_123ICON2=BT_HTML_123_SOFFID=/LS=HTMLWCMD=2148
+
+Set Update Cmd NAME=WebLair: CITE tag
+cmd NAME=WebLair: CITE tagTBT=CITECMD=wl_TagExpansion /TAG=CITETYPE=1ICON=BT_HTML_127ICON2=BT_HTML_127_SOFFID=/LS=HTMLWCMD=2147
+
+Set Update Cmd NAME=WebLair: <!-- --> Comment tag
+cmd NAME=WebLair: <!-- --> Comment tagTBT=<!--CMD=wl_TagExpansion /TAG=CommentTYPE=1ICON=BT_HTML_175ICON2=BT_HTML_175_SOFFID=/LS=HTMLWCMD=2182
+
+
+Set Update Cmd NAME=WebLair: FRAMESET tag
+cmd NAME=WebLair: FRAMESET tagTBT=FRAMESETCMD=wl_TagExpansion /TAG=FRAMESETTYPE=1ICON=BT_HTML_177ICON2=BT_HTML_177_SOFFID=/LS=HTMLWCMD=2183
+
+Set Update Cmd NAME=WebLair: FRAME tag
+cmd NAME=WebLair: FRAME tagTBT=FRAMECMD=wl_TagExpansion /TAG=FRAMETYPE=1ICON=BT_HTML_178ICON2=BT_HTML_178_SOFFID=/LS=HTMLWCMD=2184
+
+Set Update Cmd NAME=WebLair: NOFRAMES tag
+cmd NAME=WebLair: NOFRAMES tagTBT=NOFRAMESCMD=wl_TagExpansion /TAG=NOFRAMESTYPE=1ICON=BT_HTML_179ICON2=BT_HTML_179_SOFFID=/LS=HTMLWCMD=2185
+
+Set Update Cmd NAME=WebLair: SCRIPT - JavaScript
+cmd NAME=WebLair: SCRIPT - JavaScriptTBT=JavaScriptCMD=wl_TagExpansion /TAG=SCRIPT-JavaScriptTYPE=1ICON=BT_HTML_180ICON2=BT_HTML_180_SOFFID=/LS=HTMLWCMD=2186
+
+Set Update Cmd NAME=WebLair: SCRIPT - VB Script
+cmd NAME=WebLair: SCRIPT - VB ScriptTBT=VBSCMD=wl_TagExpansion /TAG=SCRIPT-VBScriptTYPE=1ICON=BT_HTML_181ICON2=BT_HTML_181_SOFFID=/LS=HTMLWCMD=2187
+
+
+;forms/tables
+Set Update Cmd NAME=WebLair: IMAGE tag (forms)
+cmd NAME=WebLair: IMAGE tag (forms)TBT=IMAGECMD=wl_TagExpansion /TAG=INPUT-IMAGETYPE=1ICON=BT_HTML_176ICON2=BT_HTML_176_SOFFID=/LS=HTMLWCMD=2123
+
+Set Update Cmd NAME=WebLair: RESET button tag (forms)
+cmd NAME=WebLair: RESET button tag (forms)TBT=RESETCMD=wl_TagExpansion /TAG=INPUT-RESETTYPE=1ICON=BT_HTML_122ICON2=BT_HTML_122_SOFFID=/LS=HTMLWCMD=2122
+
+Set Update Cmd NAME=WebLair: SUBMIT button tag (forms)
+cmd NAME=WebLair: SUBMIT button tag (forms)TBT=SUBMITCMD=wl_TagExpansion /TAG=INPUT-SUBMITTYPE=1ICON=BT_HTML_121ICON2=BT_HTML_121_SOFFID=/LS=HTMLWCMD=2121
+
+Set Update Cmd NAME=WebLair: Radio INPUT tag (forms)
+cmd NAME=WebLair: Radio INPUT tag (forms)TBT=RadioCMD=wl_TagExpansion /TAG=INPUT-RADIOTYPE=1ICON=BT_HTML_120ICON2=BT_HTML_120_SOFFID=/LS=HTMLWCMD=2120
+
+Set Update Cmd NAME=WebLair: Checkbox INPUT tag (forms)
+cmd NAME=WebLair: Checkbox INPUT tag (forms)TBT=Check boxCMD=wl_TagExpansion /TAG=INPUT-CHECKBOXTYPE=1ICON=BT_HTML_119ICON2=BT_HTML_119_SOFFID=/LS=HTMLWCMD=2119
+
+Set Update Cmd NAME=WebLair: Text INPUT tag (forms)
+cmd NAME=WebLair: Text INPUT tag (forms)TBT=TextCMD=wl_TagExpansion /TAG=INPUT-TEXTTYPE=1ICON=BT_HTML_118ICON2=BT_HTML_118_SOFFID=/LS=HTMLWCMD=2118
+
+Set Update Cmd NAME=WebLair: TABLE tag
+cmd NAME=WebLair: TABLE tagCMD=wl_TagExpansion /TAG=TABLETYPE=1ICON=BT_HTML_140ICON2=BT_HTML_140_STBT=tableOFFID=/LS=HTMLWCMD=2156
+
+Set Update Cmd NAME=WebLair: CAPTION tag (tables)
+cmd NAME=WebLair: CAPTION tag (tables)CMD=wl_TagExpansion /TAG=CAPTIONTYPE=1ICON=BT_HTML_148ICON2=BT_HTML_148_STBT=captionOFFID=/LS=HTMLWCMD=2157
+
+Set Update Cmd NAME=WebLair: TH tag (tables)
+cmd NAME=WebLair: TH tag (tables)CMD=wl_TagExpansion /TAG=THTYPE=1ICON=BT_HTML_147ICON2=BT_HTML_147_STBT=THOFFID=/LS=HTMLWCMD=2158
+
+Set Update Cmd NAME=WebLair: TD tag (tables)
+cmd NAME=WebLair: TD tag (tables)CMD=wl_TagExpansion /TAG=TDTYPE=1ICON=BT_HTML_146ICON2=BT_HTML_146_STBT=TDOFFID=/LS=HTMLWCMD=2159
+
+Set Update Cmd NAME=WebLair: TR tag (tables)
+cmd NAME=WebLair: TR tag (tables)CMD=wl_TagExpansion /TAG=TRTYPE=1ICON=BT_HTML_145ICON2=BT_HTML_145_STBT=TROFFID=/LS=HTMLWCMD=2160
+
+Set Update Cmd NAME=WebLair: BODY tag
+cmd NAME=WebLair: BODY tagCMD=wl_TagExpansion /TAG=BODYTYPE=1ICON=BT_HTML_159ICON2=BT_HTML_159_STBT=BODYOFFID=/LS=HTMLWCMD=2161
+
+Set Update Cmd NAME=WebLair: HEAD tag
+cmd NAME=WebLair: HEAD tagCMD=wl_TagExpansion /TAG=HEADTYPE=1ICON=BT_HTML_160ICON2=BT_HTML_160_STBT=HEADOFFID=/LS=HTMLWCMD=2162
+
+Set Update Cmd NAME=WebLair: HTML tag
+cmd NAME=WebLair: HTML tagCMD=wl_TagExpansion /TAG=HTMLTYPE=1ICON=BT_HTML_161ICON2=BT_HTML_161_STBT=HTMLOFFID=/LS=HTMLWCMD=2163
+
+;Tools
+Set Update Cmd NAME=WebLair: Manage Common Code
+cmd NAME=WebLair: Manage Common CodeCMD=wl_CommonCodeMgrTYPE=1ICON=BT_HTML_149ICON2=BT_HTML_149_STBT=CommonWCMD=2130
+
+Set Update Cmd NAME=WebLair: Load HTML anchor
+cmd NAME=WebLair: Load HTML anchorTBT=Load anchorCMD=wl_HtmlContextTYPE=1ICON=BT_HTML_115ICON2=BT_HTML_115_SOFFID=/LS=HTMLWCMD=2129
+
+Set Update Cmd NAME=WebLair: URL Association
+cmd NAME=WebLair: URL AssociationTBT=URLCMD=wl_AssocDirTYPE=1ICON=BT_VCS_102ICON2=BT_VCS_102_SWCMD=2131
+
+Set Update Cmd NAME=WebLair: Edit URL anchor
+cmd NAME=WebLair: Edit URL anchorCMD=wl_EditAnchorTYPE=1TBT=Edit AnchorICON=BT_HTML_139ICON2=BT_HTML_139_SOFFID=/LS=HTMLWCMD=2152
+
+Set Update Cmd NAME=WebLair: Helper Applications
+cmd NAME=WebLair: Helper ApplicationsCMD=wl_HelperAppsTYPE=1ICON=BT_HTML_143ICON2=BT_HTML_143_STBT=Helper AppsWCMD=2153
+
+;Set Update Cmd NAME=WebLair: Table Wizard
+;cmd NAME=WebLair: Table WizardCMD=wl_TableWizardTYPE=1TBT=Table WizardICON=BT_HTML_141ICON2=BT_HTML_141_SOFFID=/LS=HTMLWCMD=2164
+
+;Set Update Cmd NAME=WebLair: Instant Table
+;cmd NAME=WebLair: Instant TableCMD=wl_TableWizard /UD=1TYPE=1TBT=Instant TableICON=BT_HTML_144ICON2=BT_HTML_140_SOFFID=/LS=HTMLWCMD=2165
+
+Set Update Cmd NAME=WebLair: URL Manager
+cmd NAME=WebLair: URL ManagerCMD=wl_URLDatabaseTYPE=1TBT=URL MgrICON=BT_HTML_142ICON2=BT_HTML_142_SWCMD=2166
+
+Set Update Cmd NAME=WebLair: Update Web Browser
+cmd NAME=WebLair: Update Web BrowserCMD=wl_ManBrowserUpdateTYPE=1ICON=BT_HTML_153ICON2=BT_HTML_153_STBT=Update BrowserOFFID=/LS=HTMLWCMD=2168
+
+Set Update Cmd NAME=WebLair: Web Browser Manager
+cmd NAME=WebLair: Web Browser ManagerCMD=wl_BrowserManagerTYPE=1ICON=BT_HTML_154ICON2=BT_HTML_154_STBT=Browser MgrWCMD=2169
+
+Set Update Cmd NAME=WebLair: Configuration
+cmd NAME=WebLair: ConfigurationCMD=wl_ConfigureTYPE=1TBT=ConfigWCMD=2170ICON=BT_HTML_155ICON2=BT_HTML_155_S
+
+Set Update Cmd NAME=WebLair: HTML Help
+cmd NAME=WebLair: HTML HelpCMD=wl_ContextHelpTYPE=1WCMDID=!wlHelpWcmdICON=BT_HTML_157ICON2=BT_HTML_157_SWCMD=2171
+
+Set Update Cmd NAME=WebLair: Edit Context
+cmd NAME=WebLair: Edit ContextCMD=wl_EditContextTYPE=1WCMDID=!wlContextWcmdICON=BT_HTML_158ICON2=BT_HTML_158_SWCMD=2172
+
+Set Update Cmd NAME=WebLair: HTML Formatter
+cmd NAME=WebLair: HTML FormatterCMD=wl_FormatDialogTYPE=1ICON=BT_HTML_171ICON2=BT_HTML_171_STBT=FormatOFFID=/LS=HTMLWCMD=2173
+
+; LAST WCMD USED: 2187
+
+
+;
+; Setup ToolBox ID record
+;
+Set Create True
+Tbx BOXID=HTML TagsBOXSHOWN=2BOXSTYLE=2USEICON=3SO=/LS=HTML
+;FONT tag
+Btn WCMD=2102
+
+;LI tag
+Btn WCMD=2116
+
+;OL tag
+Btn WCMD=2115
+
+;UL tag
+Btn WCMD=2114
+
+;Seperator
+Btn WCMD=6969
+
+;HREF anchor tag
+Btn WCMD=2101
+
+;Seperator
+Btn WCMD=6969
+
+;HR tag
+Btn WCMD=2128
+
+;P (paragraph break) tag
+Btn WCMD=2127
+
+;BR (line break) tag
+Btn WCMD=2155
+
+;Seperator
+Btn WCMD=6969
+
+;H1 tag
+Btn WCMD=2103
+
+;H2 tag
+Btn WCMD=2104
+
+;H3 tag
+Btn WCMD=2105
+
+;H4 tag
+Btn WCMD=2124
+
+;H5 tag
+Btn WCMD=2125
+
+;H6 tag
+Btn WCMD=2126
+
+;Seperator
+Btn WCMD=6969
+
+;IMG tag
+Btn WCMD=2106
+
+;Seperator
+Btn WCMD=6969
+
+;PRE tag
+Btn WCMD=2107
+
+;CENTER tag
+Btn WCMD=2100
+
+;B (bold) tag
+Btn WCMD=2110
+
+;I (italic) tag
+Btn WCMD=2109
+
+;U (underline) tag
+Btn WCMD=2149
+
+;TITLE tag
+Btn WCMD=2113
+
+;Head, body, html tags
+Btn WCMD=2161
+Btn WCMD=2162
+Btn WCMD=2163
+
+
+
+Set Create True
+Tbx BOXID=HTML Tags 2BOXSHOWN=2BOXSTYLE=2USEICON=3SO=/LS=HTML
+;MENU tag
+Btn WCMD=2133
+
+;ADDRESS tag
+Btn WCMD=2134
+
+;DFN tag
+Btn WCMD=2135
+
+;DIR tag
+Btn WCMD=2136
+
+;DL tag
+Btn WCMD=2137
+
+;DT tag
+Btn WCMD=2138
+
+;DD tag
+Btn WCMD=2139
+
+;TT tag
+Btn WCMD=2140
+
+;EM tag
+Btn WCMD=2141
+
+;STRONG tag
+Btn WCMD=2142
+
+;CODE tag
+Btn WCMD=2143
+
+;SAMP tag
+Btn WCMD=2144
+
+;KBD tag
+Btn WCMD=2145
+
+;VAR tag
+Btn WCMD=2146
+
+;BLOCKQUOTE tag
+Btn WCMD=2148
+
+;CITE tag
+Btn WCMD=2147
+
+;Seperator
+Btn WCMD=6969
+
+;<!-- tag
+Btn WCMD=2182
+
+;Seperator
+Btn WCMD=6969
+
+;forms
+;IMAGE tag (forms)
+Btn WCMD=2123
+
+;RESET button tag (forms)
+Btn WCMD=2122
+
+;SUBMIT button tag (forms)
+Btn WCMD=2121
+
+;Radio INPUT tag (forms)
+Btn WCMD=2120
+
+;Checkbox INPUT tag (forms)
+Btn WCMD=2119
+
+;Text INPUT tag (forms)
+Btn WCMD=2118
+
+
+
+Set Create True
+Tbx BOXID=HTML ToolsBOXSHOWN=2BOXSTYLE=2USEICON=3SO=/LS=HTML
+
+;Edit tag
+Btn WCMD=2172
+
+;html help
+Btn WCMD=2171
+
+;Edit URL anchor
+Btn WCMD=2152
+
+;Load HTML anchor
+Btn WCMD=2129
+
+;Seperator
+Btn WCMD=6969
+
+;Tools
+;Manage common code
+Btn WCMD=2130
+
+;URL Manager
+Btn WCMD=2166
+
+;HTML Formatter
+Btn WCMD=2173
+
+;Configuration
+Btn WCMD=2170
+
+;Seperator
+Btn WCMD=6969
+
+;Update Browser
+Btn WCMD=2168
+
+;Browser Manager
+Btn WCMD=2169
+
+
+;Seperator
+;;Btn WCMD=6969
+
+;;Table Wizard
+;Btn WCMD=2164
+
+;;Instant Table
+;Btn WCMD=2165
+
+;Seperator
+Btn WCMD=6969
+; Table tags
+Btn WCMD=2156
+Btn WCMD=2157
+Btn WCMD=2158
+Btn WCMD=2159
+Btn WCMD=2160
+
+; Frame tags
+Btn WCMD=6969
+Btn WCMD=2183
+Btn WCMD=2184
+Btn WCMD=2185
+
+; Script tags
+Btn WCMD=6969
+Btn WCMD=2186
+Btn WCMD=2187
+
+
+Set Page MENULIST.DB
+Set Create True
+Set Update Dat MENUID=WLContext
+Dat MENUID=WLContextMENUSTYLE=4
+
+Set Page WLContext.MNU
+Set Create True
+
+MNU MENU=/TX=Edit <HTML> Tag/IN=1/SP=0WCMD=2172
+MNU MENU=/TX=Help on <HTML> tag/IN=1/SP=0WCMD=2171
+MNU MENU=/TX=HTML Tags/IN=1/SP=0WCMD=0
+
+MNU MENU=/TX=Header tags/IN=2/SP=0WCMD=0
+MNU MENU=/TX=H1 (heading 1)/IN=3/SP=0WCMD=2103
+MNU MENU=/TX=H2 (heading 2)/IN=3/SP=0WCMD=2104
+MNU MENU=/TX=H3 (heading 3)/IN=3/SP=0WCMD=2105
+MNU MENU=/TX=H4 (heading 4)/IN=3/SP=0WCMD=2124
+MNU MENU=/TX=H5 (heading 5)/IN=3/SP=0WCMD=2125
+MNU MENU=/TX=H6 (heading 6)/IN=3/SP=0WCMD=2126
+
+MNU MENU=/TX=Formatting tags/IN=2/SP=0WCMD=0
+MNU MENU=/TX=B (bold)/IN=3/SP=0WCMD=2110
+MNU MENU=/TX=I (italic)/IN=3/SP=0WCMD=2109
+MNU MENU=/TX=P (paragraph break)/IN=3/SP=0WCMD=2127
+MNU MENU=/TX=BR (line break)/IN=3/SP=0WCMD=2155
+MNU MENU=/TX=HR (horizontal rule)/IN=3/SP=0WCMD=2128
+MNU MENU=/TX=CENTER/IN=3/SP=0WCMD=2100
+MNU MENU=/TX=STRONG/IN=3/SP=0WCMD=2142
+MNU MENU=/TX=EM (emphasis)/IN=3/SP=0WCMD=2141
+MNU MENU=/TX=FONT/IN=3/SP=0WCMD=2102
+MNU MENU=/TX=PRE (preformatted)/IN=3/SP=0WCMD=2107
+MNU MENU=/TX=ADDRESS/IN=3/SP=0WCMD=2134
+MNU MENU=/TX=BLOCKQUOTE/IN=3/SP=0WCMD=2148
+MNU MENU=/TX=CITE/IN=3/SP=0WCMD=2147
+MNU MENU=/TX=CODE/IN=3/SP=0WCMD=2143
+MNU MENU=/TX=TT (fixed width)/IN=3/SP=0WCMD=2140
+MNU MENU=/TX=DFN (definition)/IN=3/SP=0WCMD=2135
+MNU MENU=/TX=MENU/IN=3/SP=0WCMD=2133
+MNU MENU=/TX=DIR (directory)/IN=3/SP=0WCMD=2136
+MNU MENU=/TX=SAMP (sample)/IN=3/SP=0WCMD=2144
+MNU MENU=/TX=VAR (variable)/IN=3/SP=0WCMD=2146
+MNU MENU=/TX=KBD (keyboard)/IN=3/SP=0WCMD=2145
+
+MNU MENU=/TX=Creation-Setup tags/IN=2/SP=0WCMD=0
+MNU MENU=/TX=HREF (anchor)/IN=3/SP=0WCMD=2101
+MNU MENU=/TX=NAME (name anchor)/IN=3/SP=0WCMD=2117
+MNU MENU=/TX=IMG (image)/IN=3/SP=0WCMD=2106
+MNU MENU=/TX=TITLE/IN=3/SP=0WCMD=2113
+MNU MENU=/TX=HTML/IN=3/SP=0WCMD=2163
+MNU MENU=/TX=HEAD/IN=3/SP=0WCMD=2162
+MNU MENU=/TX=BODY/IN=3/SP=0WCMD=2161
+
+MNU MENU=/TX=Table tags/IN=2/SP=0WCMD=0
+;MNU MENU=/TX=Instant Table/IN=3/SP=0WCMD=2165
+;MNU MENU=/TX=Table Wizard.../IN=3/SP=0WCMD=2164
+;MNU MENU=/TX=/IN=3/SP=1WCMD=6969
+MNU MENU=/TX=TABLE/IN=3/SP=0WCMD=2156
+MNU MENU=/TX=TR (table row)/IN=3/SP=0WCMD=2160
+MNU MENU=/TX=TD (table data)/IN=3/SP=0WCMD=2159
+MNU MENU=/TX=TH (table heading)/IN=3/SP=0WCMD=2158
+MNU MENU=/TX=CAPTION/IN=3/SP=0WCMD=2157
+
+MNU MENU=/TX=Frame tags/IN=2/SP=0WCMD=0
+
+;MNU MENU=/TX=Instant Table/IN=3/SP=0WCMD=2165
+;MNU MENU=/TX=Table Wizard.../IN=3/SP=0WCMD=2164
+;MNU MENU=/TX=/IN=3/SP=1WCMD=6969
+
+MNU MENU=/TX=FRAMESET/IN=3/SP=0WCMD=2183
+MNU MENU=/TX=FRAME/IN=3/SP=0WCMD=2184
+MNU MENU=/TX=NOFRAMES/IN=3/SP=0WCMD=2185
+
+
+MNU MENU=/TX=Form tags/IN=2/SP=0WCMD=0
+MNU MENU=/TX=Text INPUT/IN=3/SP=0WCMD=2118
+MNU MENU=/TX=Checkbox INPUT/IN=3/SP=0WCMD=2119
+MNU MENU=/TX=Radio INPUT/IN=3/SP=0WCMD=2120
+MNU MENU=/TX=SUBMIT Button/IN=3/SP=0WCMD=2121
+MNU MENU=/TX=RESET Button/IN=3/SP=0WCMD=2122
+MNU MENU=/TX=IMAGE field (forms)/IN=3/SP=0WCMD=2123
+
+MNU MENU=/TX=List tags/IN=2/SP=0WCMD=0
+MNU MENU=/TX=OL (ordered list)/IN=3/SP=0WCMD=2115
+MNU MENU=/TX=UL (unordered list)/IN=3/SP=0WCMD=2114
+MNU MENU=/TX=LI (list item)/IN=3/SP=0WCMD=2116
+MNU MENU=/TX=DL (definition list)/IN=3/SP=0WCMD=2137
+MNU MENU=/TX=DT (definition title)/IN=3/SP=0WCMD=2138
+MNU MENU=/TX=DD (definition data)/IN=3/SP=0WCMD=2139
+
+MNU MENU=/TX=HTML Tools/IN=1
+MNU MENU=/TX=&Common code manager/IN=2/SP=0WCMD=2130
+MNU MENU=/TX=&URL Manager.../IN=2/SP=0WCMD=2166
+MNU MENU=/TX=&Load anchor/IN=2/SP=0WCMD=2129
+MNU MENU=/TX=&Edit URL.../IN=2/SP=0WCMD=2152
+MNU MENU=/TX=HTML &Formatter.../IN=2/SP=0WCMD=2173
+ifRc == 0
+	Mnu MENU=/TX=/IN=2/SP=1WCMD=6969
+endif
+
+MNU MENU=/TX=&Update Browser/IN=2/SP=0WCMD=2168
+MNU MENU=/TX=&Browser Manager.../IN=2/SP=0WCMD=2169
+ifRc == 0
+	Mnu MENU=/TX=/IN=2/SP=1WCMD=6969
+endif
+
+MNU MENU=/TX=HTML &Help/IN=2/SP=0WCMD=2171
+ifRc == 0
+	Mnu MENU=/TX=/IN=2/SP=1WCMD=6969
+endif
+
+MNU MENU=/TX=Confi&gure.../IN=2/SP=0WCMD=2170
+ifRc == 0
+	Mnu MENU=/TX=/IN=1/SP=1WCMD=6969
+endif
+
+Set EndMac wlsetup^wl_SetupWizard /INIT=1

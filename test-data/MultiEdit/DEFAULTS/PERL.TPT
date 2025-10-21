@@ -1,0 +1,86 @@
+PERL.TPT CASE=1CASESENSE=1
+BRACE.TMP TEMPLATE={COMMENT=This is a stand alone braceMINMATCH=1EXCMNT=0SPACEBAR=1FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+<!C^CIndentTmp /S=PERL/N=BRACE_>
+BRACE2.TMP TEMPLATE=COMMENT=This is only to be executed from other templatesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+<!C^CIndentTmp /S=PERL/N=BRACE2_>
+PAREN.TMP TEMPLATE=(COMMENT=MINMATCH=1EXCMNT=0SPACEBAR=1FIRSTWORD=2EOL=1
+( <-CUR>`expression` )
+PAREN2.TMP TEMPLATE=COMMENT=MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+( `expression` )
+BREAK.TMP TEMPLATE=breakCOMMENT=MINMATCH=1EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+break;
+CONTINUE.TMP TEMPLATE=continueCOMMENT=MINMATCH=2EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+continue;
+DO.TMP TEMPLATE=doCOMMENT=MINMATCH=1EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+do<^BRACE2> while <^PAREN>;
+ELSE.TMP TEMPLATE=elseCOMMENT=MINMATCH=1EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+else <-CUR><^BRACE2>
+ELSIF.TMP TEMPLATE=eiCOMMENT=MINMATCH=2EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+elsif <^PAREN><^BRACE2>
+FOR.TMP TEMPLATE=forCOMMENT=MINMATCH=1EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+for <^PAREN><^BRACE2>
+IF.TMP TEMPLATE=ifCOMMENT=MINMATCH=1EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+if <^PAREN><^BRACE2>
+GOTO.TMP TEMPLATE=gotoCOMMENT=MINMATCH=1EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=2
+goto <-CUR>;
+RETURN.TMP TEMPLATE=returnCOMMENT=MINMATCH=1EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=2
+return <-CUR>;
+UNLESS.TMP TEMPLATE=unlessCOMMENT=MINMATCH=1EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+unless <^PAREN><^BRACE2>
+WHILE.TMP TEMPLATE=whileCOMMENT=MINMATCH=1EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+while <^PAREN><^BRACE2>
+BRACE_0.TMP TEMPLATE=COMMENT=Indent style 0 standalone brace, only called by braceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+{
+<-TAB><-CUR>`statement`
+}
+BRACE_1.TMP TEMPLATE=COMMENT=Indent style 1 standalone brace, only called by braceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+{
+<-TAB><-CUR>`statement`
+}
+BRACE_2.TMP TEMPLATE=COMMENT=Indent style 2 standalone brace, only called by braceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+{ <-CUR>`statement`
+}
+BRACE_3.TMP TEMPLATE=COMMENT=Indent style 3 standalone brace, only called by braceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+{
+<-CUR>`statement`
+}
+BRACE2_0.TMP TEMPLATE=COMMENT=Indent style 0 brace, only called by brace2MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+ {
+<-TAB><-SCUR>`statement`
+}
+BRACE2_1.TMP TEMPLATE=COMMENT=Indent style 1 brace, only called by brace2MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+
+{
+<-TAB><-SCUR>`statement`
+}
+BRACE2_2.TMP TEMPLATE=COMMENT=Indent style 2 brace, only called by brace2MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+
+{ <-SCUR>`statement`
+}
+BRACE2_3.TMP TEMPLATE=COMMENT=Indent style 3 brace, only called by brace2MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+
+<-TAB>{
+<-TAB><-SCUR>`statement`
+<-TAB>}
+FUNCTION.TMP TEMPLATE=subCOMMENT=Function HeaderMINMATCH=3EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=2
+############################################################################
+sub <-PROMPT Enter function name:><-TAB><-TAB>#<CDATE> <CTIME>
+############################################################################
+<^BRACE2><-TAB>##<-LASTPROMPT>
+HEADER.TMP TEMPLATE=perlheadCOMMENT=Program HeaderMINMATCH=5EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=2
+#!/usr/local/bin/perl
+#
+# PROGRAM:<-TAB><-PROMPT Enter program name><-TAB>#<USER_ID> - <CDATE> <CTIME>
+# PURPOSE:<-TAB><-CUR>
+#
+#------------------------------------------------------------------------------
+# $Source$
+#
+# $Id$
+#
+# $Log$
+#
+#------------------------------------------------------------------------------
+
+eval 'exec /usr/local/bin/perl -S $0 ${1+"$@"}'
+    if 0;

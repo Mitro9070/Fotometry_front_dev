@@ -46,11 +46,26 @@ export const mockObservations: ObservationListItemDTO[] = [
     totalPoints: 480,
     activeFilters: 1,
     coordinates: [
-      { time: "2024-09-04T22:24:15Z", ra: 150.5, dec: 45.2, range: 400.5 },
-      { time: "2024-09-04T22:24:20Z", ra: 150.6, dec: 45.3, range: 400.3 },
-      { time: "2024-09-04T22:24:25Z", ra: 150.7, dec: 45.4, range: 400.1 },
-      { time: "2024-09-04T22:24:30Z", ra: 150.8, dec: 45.5, range: 399.9 },
-      { time: "2024-09-04T22:24:35Z", ra: 150.9, dec: 45.6, range: 399.7 }
+      { id: 1, hourAngle: 150.5, deltaDeg: 45.2, timeLocalDecHours: 22.404 },
+      { id: 2, hourAngle: 150.6, deltaDeg: 45.3, timeLocalDecHours: 22.406 },
+      { id: 3, hourAngle: 150.7, deltaDeg: 45.4, timeLocalDecHours: 22.408 },
+      { id: 4, hourAngle: 150.8, deltaDeg: 45.5, timeLocalDecHours: 22.410 },
+      { id: 5, hourAngle: 150.9, deltaDeg: 45.6, timeLocalDecHours: 22.412 },
+      { id: 6, hourAngle: 151.0, deltaDeg: 45.7, timeLocalDecHours: 22.414 },
+      { id: 7, hourAngle: 151.1, deltaDeg: 45.8, timeLocalDecHours: 22.416 },
+      { id: 8, hourAngle: 151.2, deltaDeg: 45.9, timeLocalDecHours: 22.418 },
+      { id: 9, hourAngle: 151.3, deltaDeg: 46.0, timeLocalDecHours: 22.420 },
+      { id: 10, hourAngle: 151.4, deltaDeg: 46.1, timeLocalDecHours: 22.422 },
+      { id: 11, hourAngle: 151.5, deltaDeg: 46.2, timeLocalDecHours: 22.424 },
+      { id: 12, hourAngle: 151.6, deltaDeg: 46.3, timeLocalDecHours: 22.426 },
+      { id: 13, hourAngle: 151.7, deltaDeg: 46.4, timeLocalDecHours: 22.428 },
+      { id: 14, hourAngle: 151.8, deltaDeg: 46.5, timeLocalDecHours: 22.430 },
+      { id: 15, hourAngle: 151.9, deltaDeg: 46.6, timeLocalDecHours: 22.432 },
+      { id: 16, hourAngle: 152.0, deltaDeg: 46.7, timeLocalDecHours: 22.434 },
+      { id: 17, hourAngle: 152.1, deltaDeg: 46.8, timeLocalDecHours: 22.436 },
+      { id: 18, hourAngle: 152.2, deltaDeg: 46.9, timeLocalDecHours: 22.438 },
+      { id: 19, hourAngle: 152.3, deltaDeg: 47.0, timeLocalDecHours: 22.440 },
+      { id: 20, hourAngle: 152.4, deltaDeg: 47.1, timeLocalDecHours: 22.442 }
     ],
     createdAt: "2024-09-04T22:30:00Z",
     updatedAt: "2024-09-04T22:30:00Z"
@@ -69,11 +84,11 @@ export const mockObservations: ObservationListItemDTO[] = [
     totalPoints: 480,
     activeFilters: 1,
     coordinates: [
-      { time: "2024-09-04T22:24:30Z", ra: 151.0, dec: 45.7, range: 399.5 },
-      { time: "2024-09-04T22:24:35Z", ra: 151.1, dec: 45.8, range: 399.3 },
-      { time: "2024-09-04T22:24:40Z", ra: 151.2, dec: 45.9, range: 399.1 },
-      { time: "2024-09-04T22:24:45Z", ra: 151.3, dec: 46.0, range: 398.9 },
-      { time: "2024-09-04T22:24:50Z", ra: 151.4, dec: 46.1, range: 398.7 }
+      { id: 6, hourAngle: 151.0, deltaDeg: 45.7, timeLocalDecHours: 22.414 },
+      { id: 7, hourAngle: 151.1, deltaDeg: 45.8, timeLocalDecHours: 22.416 },
+      { id: 8, hourAngle: 151.2, deltaDeg: 45.9, timeLocalDecHours: 22.418 },
+      { id: 9, hourAngle: 151.3, deltaDeg: 46.0, timeLocalDecHours: 22.420 },
+      { id: 10, hourAngle: 151.4, deltaDeg: 46.1, timeLocalDecHours: 22.422 }
     ],
     createdAt: "2024-09-04T22:31:00Z",
     updatedAt: "2024-09-04T22:31:00Z"
@@ -92,11 +107,11 @@ export const mockObservations: ObservationListItemDTO[] = [
     totalPoints: 480,
     activeFilters: 1,
     coordinates: [
-      { time: "2024-09-04T22:24:59Z", ra: 151.5, dec: 46.2, range: 398.5 },
-      { time: "2024-09-04T22:25:04Z", ra: 151.6, dec: 46.3, range: 398.3 },
-      { time: "2024-09-04T22:25:09Z", ra: 151.7, dec: 46.4, range: 398.1 },
-      { time: "2024-09-04T22:25:14Z", ra: 151.8, dec: 46.5, range: 397.9 },
-      { time: "2024-09-04T22:25:19Z", ra: 151.9, dec: 46.6, range: 397.7 }
+      { id: 11, hourAngle: 151.5, deltaDeg: 46.2, timeLocalDecHours: 22.424 },
+      { id: 12, hourAngle: 151.6, deltaDeg: 46.3, timeLocalDecHours: 22.426 },
+      { id: 13, hourAngle: 151.7, deltaDeg: 46.4, timeLocalDecHours: 22.428 },
+      { id: 14, hourAngle: 151.8, deltaDeg: 46.5, timeLocalDecHours: 22.430 },
+      { id: 15, hourAngle: 151.9, deltaDeg: 46.6, timeLocalDecHours: 22.432 }
     ],
     createdAt: "2024-09-04T22:32:00Z",
     updatedAt: "2024-09-04T22:32:00Z"

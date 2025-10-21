@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
 import { Info, Satellite, Globe, Calendar, MapPin, Users, Tag, Zap, Weight, Orbit, RefreshCw, Navigation } from 'lucide-react';
 import { SatelliteDetailDTO } from '@/types/api';
-import { useFetchSatelliteData, useUpdateSatelliteTle, useSatellitePosition } from '@/hooks/useSatellites';
+import { useUpdateSatelliteTle, useSatellitePosition } from '@/hooks/useSatellites';
 import { logger } from '@/lib/logger';
 
 interface SatelliteInfoProps {
@@ -14,14 +14,8 @@ interface SatelliteInfoProps {
 }
 
 export function SatelliteInfo({ satellite, noradId }: SatelliteInfoProps) {
-  const { data: fetchedData, isLoading, refetch } = useFetchSatelliteData(noradId);
   const { mutate: updateTle, isPending: isUpdatingTle } = useUpdateSatelliteTle();
   const { data: positionData, isLoading: isLoadingPosition } = useSatellitePosition(satellite.id);
-
-  const handleFetchData = () => {
-    logger.userAction('SatelliteInfo', 'Fetch satellite data', { noradId });
-    refetch();
-  };
 
   const handleUpdateTle = () => {
     logger.userAction('SatelliteInfo', 'Update TLE data', { satelliteId: satellite.id });
@@ -238,7 +232,7 @@ export function SatelliteInfo({ satellite, noradId }: SatelliteInfoProps) {
           )}
 
           {/* Текущее положение */}
-          {positionData && (
+          {positionData && positionData.position && (
             <Card>
               <CardHeader>
                 <CardTitle className="text-lg flex items-center gap-2">
@@ -250,27 +244,27 @@ export function SatelliteInfo({ satellite, noradId }: SatelliteInfoProps) {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                   <div>
                     <label className="text-sm font-medium text-muted-foreground">Широта (°)</label>
-                    <p className="text-lg">{positionData.position.latitude.toFixed(2)}</p>
+                    <p className="text-lg">{positionData.position.latitude?.toFixed(2) || 'N/A'}</p>
                   </div>
                   <div>
                     <label className="text-sm font-medium text-muted-foreground">Долгота (°)</label>
-                    <p className="text-lg">{positionData.position.longitude.toFixed(2)}</p>
+                    <p className="text-lg">{positionData.position.longitude?.toFixed(2) || 'N/A'}</p>
                   </div>
                   <div>
                     <label className="text-sm font-medium text-muted-foreground">Высота (км)</label>
-                    <p className="text-lg">{positionData.position.altitude.toFixed(1)}</p>
+                    <p className="text-lg">{positionData.position.altitude?.toFixed(1) || 'N/A'}</p>
                   </div>
                   <div>
                     <label className="text-sm font-medium text-muted-foreground">Скорость (км/с)</label>
-                    <p className="text-lg">{positionData.position.velocity.toFixed(1)}</p>
+                    <p className="text-lg">{positionData.position.velocity?.toFixed(1) || 'N/A'}</p>
                   </div>
                   <div>
                     <label className="text-sm font-medium text-muted-foreground">Азимут (°)</label>
-                    <p className="text-lg">{positionData.position.azimuth.toFixed(1)}</p>
+                    <p className="text-lg">{positionData.position.azimuth?.toFixed(1) || 'N/A'}</p>
                   </div>
                   <div>
                     <label className="text-sm font-medium text-muted-foreground">Элевация (°)</label>
-                    <p className="text-lg">{positionData.position.elevation.toFixed(1)}</p>
+                    <p className="text-lg">{positionData.position.elevation?.toFixed(1) || 'N/A'}</p>
                   </div>
                 </div>
                 <div className="text-sm text-muted-foreground">
@@ -317,7 +311,7 @@ export function SatelliteInfo({ satellite, noradId }: SatelliteInfoProps) {
             </Card>
           )}
 
-          {/* Кнопка обновления данных */}
+          {/* Информация о последнем обновлении */}
           <Card>
             <CardContent className="pt-6">
               <div className="flex items-center justify-between">
@@ -326,13 +320,6 @@ export function SatelliteInfo({ satellite, noradId }: SatelliteInfoProps) {
                     Последнее обновление: {formatDate(satellite.lastUpdated)}
                   </p>
                 </div>
-                <Button 
-                  onClick={handleFetchData} 
-                  disabled={isLoading}
-                  variant="outline"
-                >
-                  {isLoading ? 'Обновление...' : 'Обновить данные'}
-                </Button>
               </div>
             </CardContent>
           </Card>

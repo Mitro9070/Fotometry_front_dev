@@ -36,15 +36,6 @@ export function useSatelliteByNoradId(noradId: string | null) {
   });
 }
 
-// Хук для загрузки данных спутника
-export function useFetchSatelliteData(noradId: string | null) {
-  return useQuery({
-    queryKey: [...satelliteKeys.byNoradId(noradId || ''), 'fetch'],
-    queryFn: () => apiService.fetchSatelliteData(noradId!),
-    enabled: !!noradId,
-    staleTime: 5 * 60 * 1000,
-  });
-}
 
 // Хук для обновления TLE данных спутника
 export function useUpdateSatelliteTle() {

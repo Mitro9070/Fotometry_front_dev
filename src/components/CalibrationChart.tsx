@@ -26,8 +26,10 @@ export function CalibrationChart({ observation }: CalibrationChartProps) {
   const [calibrationData, setCalibrationData] = useState<any[]>([]);
   const [isLoading, setIsLoading] = useState(false);
 
-  // Получаем доступные фильтры из наблюдения
-  const availableFilters = observation?.filters || ['B', 'V', 'R'];
+  // Получаем доступные фильтры из наблюдения и сортируем в правильном порядке BVR
+  const rawFilters = observation?.filters || ['B', 'V', 'R'];
+  const filterOrder = ['B', 'V', 'R', 'I', 'U', 'G', 'Y', 'Z', 'J', 'H', 'K'];
+  const availableFilters = filterOrder.filter(filter => rawFilters.includes(filter));
 
   // Используем те же хуки, что и в PhotometricChart
   const magnitudesB = useMagnitudes(observation?.id || null, 'B');
@@ -37,12 +39,12 @@ export function CalibrationChart({ observation }: CalibrationChartProps) {
   const signalsV = useSignals(observation?.id || null, 'V');
   const signalsR = useSignals(observation?.id || null, 'R');
 
-  // Цвета для фильтров
+  // Цвета для фильтров (соответствуют CSS переменным)
   const filterColors = {
-    'V': '#ff6b6b',
-    'R': '#4ecdc4',
+    'B': '#3b82f6',  // Синий
+    'V': '#fbbf24',  // Желтый
+    'R': '#ef4444',  // Красный
     'I': '#45b7d1',
-    'B': '#96ceb4',
     'U': '#feca57',
     'G': '#ff9ff3',
     'Y': '#54a0ff',

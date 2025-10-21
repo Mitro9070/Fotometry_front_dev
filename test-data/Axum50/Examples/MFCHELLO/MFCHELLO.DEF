@@ -1,0 +1,7 @@
+; MfcHello.def : Declares the module parameters for the DLL.
+
+LIBRARY      "MFCHELLO"
+DESCRIPTION  'MFCHELLO Windows Dynamic Link Library'
+
+EXPORTS
+    ; Explicit exports can go here

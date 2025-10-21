@@ -1,0 +1,1413 @@
+:Base axum.hlp>main
+1 Chapter 1: Welcome to Axum
+2 Overview=Overview1
+2 Please Keep in Mind...=PleaseKeepinMind...
+2 System Requirements=SystemRequirements1
+2 Axum Documentation
+3 Axum Documentation=AxumDocumentation
+3 Notational Conventions=NotationalConventions
+2 On-line Information
+3 On-line Information=On.lineInformation
+3 Accessing On-line Help=AccessingOn.lineHelp
+3 Using the Help Window=UsingtheHelpWindow
+3 Getting Context-Sensitive Help
+4 Getting Context-Sensitive Help=GettingContext.SensitiveHelp
+4 To display context-sensitive help=Todisplaycontext.sensitivehelp
+4 To display context-sensitive help in a script window=Todisplaycontext.sensitivehelpinascriptwindow
+3 Getting Help in a Dialog
+4 Getting Help in a Dialog=GettingHelpinaDialog
+3 Getting Help on a Specific Topic
+4 Getting Help on a Specific Topic=GettingHelponaSpecificTopic
+1 Chapter 2: Using Menus, Dialog Boxes, and Toolbars
+2 Overview=Overview2
+2 Using the Mouse
+3 Using the Mouse=UsingtheMouse
+3 Mouse Pointers=MousePointers
+2 Using the Keyboard
+3 Using the Keyboard=UsingtheKeyboard
+2 Using Axum Windows
+3 Using Axum Windows=UsingAxumWindows
+3 Switching to a Different Window
+4 Switching to a Different Window=SwitchingtoaDifferentWindow
+4 To switch from one window to another window=Toswitchfromonewindowtoanotherwindow
+3 Moving and Sizing Windows
+4 Moving and Sizing Windows=MovingandSizingWindows
+4 To move a window or dialog=Tomoveawindowordialog
+4 To resize a window=Toresizeawindow
+4 To expand a window to maximum size=Toexpandawindowtomaximumsize
+4 To save defaults for a window=Tosavedefaultsforawindow
+3 Arranging Icons
+4 Arranging Icons=ArrangingIcons
+4 To arrange minimized document icons=Toarrangeminimizeddocumenticons
+3 Viewing a Sheet in Several Windows
+4 Viewing a Sheet in Several Windows=ViewingaSheetinSeveralWindows
+4 To view the windows one on top of the other with only the title bar visible=Toviewthewindowsoneontopoftheotherwithonlythetitlebarvisible
+4 To view the windows one on top of the other with the window visible=Toviewthewindowsoneontopoftheotherwiththewindowvisible
+4 To view the windows side by side=Toviewthewindowssidebyside
+3 Closing a Window
+4 Closing a Window=ClosingaWindow
+4 To close a window=Tocloseawindow
+4 To close all open windows=Tocloseallopenwindows
+2 Using Axum Menus
+3 Using Axum Menus=UsingAxumMenus
+3 Using Main Menus
+4 Using Main Menus=UsingMainMenus
+4 To choose a menu option=Tochooseamenuoption
+3 Using Shortcut (Right-Click) Menus
+4 Using Shortcut (Right-Click) Menus=UsingShortcut.Right.Click.Menus
+2 Specifying Options in Dialogs
+3 Specifying Options in Dialogs=SpecifyingOptionsinDialogs
+3 The OK, Cancel, and Apply Buttons=TheOK.Cancel.andApplyButtons
+3 The Dialog Rollback Buttons=TheDialogRollbackButtons
+3 Typing and Editing in Dialog Boxes
+4 Typing and Editing in Dialog Boxes=TypingandEditinginDialogBoxes
+4 To replace existing text in a text box=Toreplaceexistingtextinatextbox
+4 To edit text in a text box=Toedittextinatextbox
+2 Using Toolbars and Palettes
+3 Using Toolbars and Palettes=UsingToolbarsandPalettes
+3 Tool Tips=ToolTips
+3 Using Toolbar Buttons=UsingToolbarButtons
+3 Displaying Palettes=DisplayingPalettes
+3 The Standard Toolbar=TheStandardToolbar
+3 The Data Sheet Toolbar=TheDataSheetToolbar
+3 The Graph Sheet Toolbar=TheGraphSheetToolbar
+3 The Script Toolbar=TheScriptToolbar
+3 The Object Browser Toolbar=TheObjectBrowserToolbar
+1 Chapter 3: Using the Object Browser
+2 Overview=Overview3
+2 Viewing Objects
+3 Viewing Objects=ViewingObjects
+4 To view objects=Toviewobjects
+4 To expand a branch=Toexpandabranch
+4 To collapse a branch=Tocollapseabranch
+2 Editing Objects
+3 Editing Objects=EditingObjects1
+3 Selecting Objects
+4 Selecting Objects=SelectingObjects1
+4 To select an object=Toselectanobject
+4 To clear a selection=Toclearaselection
+3 Editing Objects
+4 Editing Objects=EditingObjects2
+3 Moving and Copying Objects
+4 Moving and Copying Objects=MovingandCopyingObjects1
+3 Deleting Objects
+4 Deleting Objects=DeletingObjects1
+2 Managing Sheets and Scripts with Projects
+3 Managing Sheets and Scripts with Projects=ManagingSheetsandScriptswithProjects
+3 Saving a Group of Sheets and Scripts as a Project
+4 Saving a Group of Sheets and Scripts as a Project=SavingaGroupofSheetsandScriptsasaProject
+4 To save the current set of sheets and scripts as a project=Tosavethecurrentsetofsheetsandscriptsasaproject
+3 Merging Existing Projects
+4 Merging Existing Projects=MergingExistingProjects
+4 To merge an existing project into the current project=Tomergeanexistingprojectintothecurrentproject
+1 Chapter 4 : Creating a Data Sheet
+2 Overview=Overview4
+2 Creating a Data Sheet
+3 Creating a Data Sheet=CreatingaDataSheet
+4 To create a data sheet=Tocreateadatasheet
+2 Opening a File
+3 Opening a File=OpeningaFile
+3 Opening Existing Files=OpeningExistingFiles
+3 Opening a Recently Opened File
+4 Opening a Recently Opened File=OpeningaRecentlyOpenedFile
+4 To open a recently opened file=Toopenarecentlyopenedfile
+2 Selecting Cells, Columns, and Rows
+3 Selecting Cells, Columns, and Rows=SelectingCells.Columns.andRows
+3 Selecting Cells
+4 Selecting Cells=SelectingCells
+4 To select a single cell=Toselectasinglecell
+4 To select a block of cells=Toselectablockofcells
+3 Extending the Cell Selection
+4 Extending the Cell Selection=ExtendingtheCellSelection
+4 To select the entire data sheet=Toselecttheentiredatasheet
+3 Selecting Columns
+4 Selecting Columns=SelectingColumns
+4 To select a single column=Toselectasinglecolumn
+4 To select all columns in the data sheet=Toselectallcolumnsinthedatasheet
+4 To select a range of contiguous columns=Toselectarangeofcontiguouscolumns
+4 To select a range of discontiguous columns=Toselectarangeofdiscontiguouscolumns
+3 Selecting Rows
+4 Selecting Rows=SelectingRows
+4 To select one row=Toselectonerow
+4 To select a range of contiguous rows=Toselectarangeofcontiguousrows
+4 To select a range of discontiguous rows=Toselectarangeofdiscontiguousrows
+3 Using Keyboard and Mouse Shortcuts
+4 Using Keyboard and Mouse Shortcuts=UsingKeyboardandMouseShortcuts
+3 Using the Go To Cell Option
+4 Using the Go To Cell Option=UsingtheGoToCellOption
+4 To use the Go To Cell option=TousetheGoToCelloption
+2 Entering and Editing Data
+3 Entering and Editing Data=EnteringandEditingData
+3 Entering Data from the Keyboard
+4 Entering Data from the Keyboard=EnteringDatafromtheKeyboard
+4 To set a right margin=Tosetarightmargin
+4 To enter numeric data=Toenternumericdata
+4 To change a numeric column to a character column (text)=Tochangeanumericcolumntoacharactercolumn.text.
+4 To insert a character column=Toinsertacharactercolumn
+3 Entering Data from Other Sources
+4 Entering Data from Other Sources=EnteringDatafromOtherSources
+3 Generating Data
+4 Generating Data=GeneratingData
+4 To fill a column with data using Fill=TofillacolumnwithdatausingFill
+3 Editing Data
+4 Editing Data=EditingData
+4 To edit existing data in a cell=Toeditexistingdatainacell
+4 To undo an edit in a data cell=Toundoaneditinadatacell
+3 Deleting Data
+4 Deleting Data=DeletingData
+4 To delete data in a cell=Todeletedatainacell
+4 To delete the contents of one or more columns=Todeletethecontentsofoneormorecolumns
+4 To delete data in an entire data sheet=Todeletedatainanentiredatasheet
+2 Hiding and Unhiding Sheets
+3 Hiding and Unhiding Sheets=HidingandUnhidingSheets
+4 To hide a sheet=Tohideasheet
+4 To unhide a sheet=Tounhideasheet
+2 Saving Sheets
+3 Saving Sheets=SavingSheets
+3 Saving to a New File
+4 Saving to a New File=SavingtoaNewFile
+4 To save to a new file=Tosavetoanewfile
+3 Saving Changes to an Existing File
+4 Saving Changes to an Existing File=SavingChangestoanExistingFile
+3 Saving All Open Sheets
+4 Saving All Open Sheets=SavingAllOpenSheets
+1 Chapter 5: Importing and Exporting Files
+2 Overview=Overview5
+2 Importing Data Files
+3 Importing Data Files=ImportingDataFiles
+3 Data Import Filters
+4 Data Import Filters=DataImportFilters
+4 To import a data file=Toimportadatafile
+3 Importing Text (ASCII), Excel, Lotus, or dBase Files
+4 Importing Text (ASCII), Excel, Lotus, or dBase Files=ImportingText.ASCII..Excel.Lotus.ordBaseFiles
+3 Data Specs
+4 Data Specs=DataSpecs1
+3 Options
+4 Options=Options1
+3 Notes on Importing ASCII (delimited ASCII) Files
+4 Notes on Importing ASCII (delimited ASCII) Files=NotesonImportingASCII.delimitedASCII.Files
+3 Notes on Importing Excel Files
+4 Notes on Importing Excel Files=NotesonImportingExcelFiles
+3 Notes on Importing Lotus Files
+4 Notes on Importing Lotus Files=NotesonImportingLotusFiles
+3 Notes on Importing dBase Files
+4 Notes on Importing dBase Files=NotesonImportingdBaseFiles
+3 Notes on Importing FASCII (formatted ASCII) Files
+4 Notes on Importing FASCII (formatted ASCII) Files=NotesonImportingFASCII.formattedASCII.Files
+3 Notes on Importing S-PLUS Files
+4 Notes on Importing S-PLUS Files=NotesonImportingS.PLUSFiles
+3 Notes on Importing SigmaPlot Files
+4 Notes on Importing SigmaPlot Files=NotesonImportingSigmaPlotFiles
+2 Exporting Graph Sheets to Different File Formats
+3 Exporting Graph Sheets to Different File Formats=ExportingGraphSheetstoDifferentFileFormats
+4 To export a graph sheet to a different file format=Toexportagraphsheettoadifferentfileformat
+3 Exporting to Encapsulated PostScript Files=ExportingtoEncapsulatedPostScriptFiles
+2 Exporting Data Sheets to ASCII Files
+3 Exporting Data Sheets to ASCII Files=ExportingDataSheetstoASCIIFiles
+4 To export a data sheet as an ASCII file=ToexportadatasheetasanASCIIfile
+3 Data Specs=DataSpecs2
+3 Options=Options2
+1 Chapter 6: Editing and Formatting a Data Sheet
+2 Overview=Overview6
+2 The Current Data Sheet=TheCurrentDataSheet
+2 Column Names and Column Numbers=ColumnNamesandColumnNumbers
+2 Column Lists
+3 Column Lists=ColumnLists
+3 Selecting Columns from a Menu List=SelectingColumnsfromaMenuList
+2 Specifying Source and Target Column Lists
+3 Specifying Source and Target Column Lists=SpecifyingSourceandTargetColumnLists
+2 Specifying Source and Target Row Lists
+3 Specifying Source and Target Row Lists=SpecifyingSourceandTargetRowLists
+3 Using If Expressions in Row and Block Operations=UsingIfExpressionsinRowandBlockOperations
+3 Basic Syntax for If Expressions=BasicSyntaxforIfExpressions
+2 Moving and Copying Data
+3 Moving and Copying Data=MovingandCopyingData
+3 Moving and Copying Cells
+4 Moving and Copying Cells=MovingandCopyingCells
+4 To move or copy cells by dragging=Tomoveorcopycellsbydragging
+4 Moving or copy cells by dragging between data sheets=Movingorcopycellsbydraggingbetweendatasheets
+4 To move or copy cells and insert them between existing cells in the data sheet=Tomoveorcopycellsandinsertthembetweenexistingcellsinthedatasheet
+4 To move or copy cells using Cut, Copy, and Paste=TomoveorcopycellsusingCut.Copy.andPaste
+4 To move or copy cells and insert them between existing data cells using Insert Paste=TomoveorcopycellsandinsertthembetweenexistingdatacellsusingInsertPaste
+3 Moving and Copying Columns, Rows and Blocks
+4 Moving and Copying Columns, Rows and Blocks=MovingandCopyingColumns.RowsandBlocks
+4 To move or copy one or more columns=Tomoveorcopyoneormorecolumns
+4 To move or copy one or more rows=Tomoveorcopyoneormorerows
+4 To move or copy a block of cells=Tomoveorcopyablockofcells
+2 Inserting and Deleting Columns, Rows, and Blocks
+3 Inserting and Deleting Columns, Rows, and Blocks=InsertingandDeletingColumns.Rows.andBlocks
+4 To insert a column=Toinsertacolumn
+4 To insert a row or block=Toinsertaroworblock
+4 To delete a column=Todeleteacolumn
+4 To delete a row or block=Todeletearoworblock
+2 Packing Columns
+3 Packing Columns=PackingColumns
+4 To pack a column=Topackacolumn
+2 Exchanging and Transposing Columns, Rows and Blocks
+3 Exchanging and Transposing Columns, Rows and Blocks=ExchangingandTransposingColumns.RowsandBlocks
+4 To exchange columns or rows=Toexchangecolumnsorrows
+3 Transposing Columns and Rows
+4 Transposing Columns and Rows=TransposingColumnsandRows
+4 To transpose columns or rows=Totransposecolumnsorrows
+3 Transposing Blocks
+4 Transposing Blocks=TransposingBlocks
+4 To transpose a block=Totransposeablock
+2 Appending, Stacking, and Unstacking Columns
+3 Appending, Stacking, and Unstacking Columns=Appending.Stacking.andUnstackingColumns
+4 To append one or more columns of data=Toappendoneormorecolumnsofdata
+4 To stack multiple columns of data=Tostackmultiplecolumnsofdata
+4 To unstack a column=Tounstackacolumn
+2 Sorting Data
+3 Sorting Data=SortingData
+4 To sort data using the toolbar=Tosortdatausingthetoolbar
+4 To sort data using the Sort dialog=TosortdatausingtheSortdialog
+2 Undoing and Redoing Actions
+3 Undoing and Redoing Actions=UndoingandRedoingActions
+3 Undoing Actions and Changes
+4 Undoing Actions and Changes=UndoingActionsandChanges
+4 To undo the most recent action=Toundothemostrecentaction
+4 To undo multiple actions=Toundomultipleactions
+4 To do selective undos using dialog rollback=Todoselectiveundosusingdialogrollback
+3 Redoing Actions and Changes
+4 Redoing Actions and Changes=RedoingActionsandChanges
+4 To redo the most recent "undone" action=Toredothemostrecent.undone.action
+4 To redo multiple "undone" actions=Toredomultiple.undone.actions
+3 Undoing and Redoing Using the History Log
+4 Undoing and Redoing Using the History Log=UndoingandRedoingUsingtheHistoryLog
+2 Formatting Data Sheets
+3 Formatting Data Sheets=FormattingDataSheets
+3 Data Sheet Properties=DataSheetProperties
+3 Setting Data Sheet Defaults
+4 Setting Data Sheet Defaults=SettingDataSheetDefaults
+4 To set data sheet defaults=Tosetdatasheetdefaults
+2 Formatting Columns
+3 Formatting Columns=FormattingColumns
+4 To format a column=Toformatacolumn
+4 To format multiple columns=Toformatmultiplecolumns
+3 Changing the Column Width
+4 Changing the Column Width=ChangingtheColumnWidth
+4 To change column width by dragging=Tochangecolumnwidthbydragging
+4 To change column width with the toolbar=Tochangecolumnwidthwiththetoolbar
+4 To adjust column width to the widest cell=Toadjustcolumnwidthtothewidestcell
+3 Changing a Column Name or Description
+4 Changing a Column Name or Description=ChangingaColumnNameorDescription
+4 To change a column name or description=Tochangeacolumnnameordescription
+4 To edit a column name interactively=Toeditacolumnnameinteractively
+3 Changing the Data Type of Columns
+4 Changing the Data Type of Columns=ChangingtheDataTypeofColumns
+4 To change a column from numeric to character=Tochangeacolumnfromnumerictocharacter
+4 To change a column from character to numeric=Tochangeacolumnfromcharactertonumeric
+3 Changing Display Format and Precision of a Numeric Column
+4 Changing Display Format and Precision of a Numeric Column=ChangingDisplayFormatandPrecisionofaNumericColumn
+4 To change the display format of numeric data=Tochangethedisplayformatofnumericdata
+4 To change column precision=Tochangecolumnprecision
+3 Setting Column Defaults
+4 Setting Column Defaults=SettingColumnDefaults
+4 To set column defaults=Tosetcolumndefaults
+1 Chapter 7: Analyzing Data
+2 Overview=Overview7
+2 Computing Descriptive Statistics
+3 Computing Descriptive Statistics=ComputingDescriptiveStatistics
+4 To compute descriptive statistics=Tocomputedescriptivestatistics
+2 Computing a Correlation Matrix
+3 Computing a Correlation Matrix=ComputingaCorrelationMatrix
+4 To compute a correlation matrix=Tocomputeacorrelationmatrix
+2 Computing a Frequency Distribution
+3 Computing a Frequency Distribution=ComputingaFrequencyDistribution
+4 To compute a frequency distribution=Tocomputeafrequencydistribution
+2 Computing an ANOVA
+3 Computing an ANOVA=ComputinganANOVA
+4 To compute an ANOVA=TocomputeanANOVA
+2 Performing Linear Regression
+3 Performing Linear Regression=PerformingLinearRegression
+4 To do linear regression=Todolinearregression
+3 Regression=Regression1
+3 Results=Results1
+2 Performing Nonlinear LS Analysis
+3 Performing Nonlinear LS Analysis=PerformingNonlinearLSAnalysis
+3 Nonlinear LS=NonlinearLS
+3 Tolerances=Tolerances
+3 Results=Results2
+2 Converting Data
+3 Converting Data=ConvertingData
+4 To convert data=Toconvertdata
+3 Conversion Functions=ConversionFunctions
+3 Conversion Arguments=ConversionArguments
+2 Evaluating Arbitrary Functions
+3 Evaluating Arbitrary Functions=EvaluatingArbitraryFunctions
+4 To evaluate an arbitrary function=Toevaluateanarbitraryfunction
+2 Transforming Data
+3 Transforming Data=TransformingData
+4 To transform data=Totransformdata
+4 To retrieve a previously specified transformation expression=Toretrieveapreviouslyspecifiedtransformationexpression
+3 Referring to Columns in Expressions=ReferringtoColumnsinExpressions
+3 Referring to Cells in Expressions=ReferringtoCellsinExpressions
+3 Using PI and MISSING=UsingPIandMISSING
+3 Example Numeric Expressions=ExampleNumericExpressions
+3 Example Relational Expressions=ExampleRelationalExpressions
+3 Example String Expressions=ExampleStringExpressions
+1 Chapter 8 : Creating a Graph
+2 Overview=Overview8
+2 Creating a Graph Sheet
+3 Creating a Graph Sheet=CreatingaGraphSheet
+4 To create a graph sheet=Tocreateagraphsheet
+2 Opening an Existing Graph Sheet
+3 Opening an Existing Graph Sheet=OpeninganExistingGraphSheet
+4 To open an existing graph sheet=Toopenanexistinggraphsheet
+2 Creating a Graph
+3 Creating a Graph=CreatingaGraph
+3 Creating a Graph Using Plot Buttons
+4 Creating a Graph Using Plot Buttons=CreatingaGraphUsingPlotButtons
+4 To create a graph using a plot button=Tocreateagraphusingaplotbutton
+4 To create a multi-panel conditioning plot using the plot buttons=Tocreateamulti.panelconditioningplotusingtheplotbuttons
+3 Creating a Graph Using Drag-and-Drop
+4 Creating a Graph Using Drag-and-Drop=CreatingaGraphUsingDrag.and.Drop
+4 To create a graph using drag-and-drop=Tocreateagraphusingdrag.and.drop
+3 Creating a Graph Using the Menus
+4 Creating a Graph Using the Menus=CreatingaGraphUsingtheMenus
+2 Viewing Graph Sheets
+3 Viewing Graph Sheets=ViewingGraphSheets
+3 Zooming a Graph Sheet
+4 Zooming a Graph Sheet=ZoomingaGraphSheet
+4 To zoom a graph sheet=Tozoomagraphsheet
+3 Viewing in Draft Mode
+4 Viewing in Draft Mode=ViewinginDraftMode
+4 To view a graph sheet in Draft mode=ToviewagraphsheetinDraftmode
+3 Viewing Full Screen
+4 Viewing Full Screen=ViewingFullScreen
+4 To view a graph sheet Full Screen=ToviewagraphsheetFullScreen
+2 Adding a Plot to a Graph
+3 Adding a Plot to a Graph=AddingaPlottoaGraph
+3 Adding a Plot Using a Plot Button
+4 Adding a Plot Using a Plot Button=AddingaPlotUsingaPlotButton
+4 To add a plot using a plot button=Toaddaplotusingaplotbutton
+3 Adding a Plot Using Drag-and-Drop
+4 Adding a Plot Using Drag-and-Drop=AddingaPlotUsingDrag.and.Drop
+4 To add a plot using drag-and-drop=Toaddaplotusingdrag.and.drop
+3 Adding a Plot Using the Menus
+4 Adding a Plot Using the Menus=AddingaPlotUsingtheMenus
+3 Hiding a Plot
+4 Hiding a Plot=HidingaPlot
+4 To hide a plot=Tohideaplot
+4 To unhide a plot=Tounhideaplot
+3 Deleting a Plot
+4 Deleting a Plot=DeletingaPlot
+2 Editing Data Specifications
+3 Editing Data Specifications=EditingDataSpecifications
+3 Adding or Replacing Data in the Plot
+4 Adding or Replacing Data in the Plot=AddingorReplacingDatainthePlot
+4 To add data to a plot icon using drag-and-drop=Toadddatatoaploticonusingdrag.and.drop
+4 To add data to a plot icon using the plot property dialog=Toadddatatoaploticonusingtheplotpropertydialog
+4 To replace data in an existing plot using drag-and-drop=Toreplacedatainanexistingplotusingdrag.and.drop
+3 Changing Columns and Data Sheets
+4 Changing Columns and Data Sheets=ChangingColumnsandDataSheets
+4 To edit data specifications for a plot=Toeditdataspecificationsforaplot
+4 To edit data specifications for multiple plots=Toeditdataspecificationsformultipleplots
+2 Preparing Data for Graphing
+3 Preparing Data for Graphing=PreparingDataforGraphing
+3 Specifying Multiple Data Columns=SpecifyingMultipleDataColumns
+3 Specifying Matrix Form Data=SpecifyingMatrixFormData
+3 Specifying Stacked Form Data
+4 Specifying Stacked Form Data=SpecifyingStackedFormData
+4 Short form stacked data=Shortformstackeddata
+4 Long form stacked data=Longformstackeddata
+3 Specifying Irregular Form Data
+4 Specifying Irregular Form Data=SpecifyingIrregularFormData
+3 Reformatting Data to Column Format
+4 Reformatting Data to Column Format=ReformattingDatatoColumnFormat
+2 Projecting a 2D Plot onto a 3D Plane
+3 Projecting a 2D Plot onto a 3D Plane=Projectinga2DPlotontoa3DPlane
+3 Combining Multiple 2D Plots in 3D Space
+4 Combining Multiple 2D Plots in 3D Space=CombiningMultiple2DPlotsin3DSpace
+4 To project a 2D plot using drag-and-drop=Toprojecta2Dplotusingdrag.and.drop
+4 To project a 2D plot using the menus=Toprojecta2Dplotusingthemenus
+4 To project a 2D plot onto an existing 3D graph=Toprojecta2Dplotontoanexisting3Dgraph
+3 Combining 2D and 3D Plots on One Graph
+4 Combining 2D and 3D Plots on One Graph=Combining2Dand3DPlotsonOneGraph
+4 To project a 3D plot on to a plane=Toprojecta3Dplotontoaplane
+2 Placing Multiple Graphs on a Graph Sheet
+3 Placing Multiple Graphs on a Graph Sheet=PlacingMultipleGraphsonaGraphSheet
+3 Adding a Graph to an Existing Graph Sheet
+4 Adding a Graph to an Existing Graph Sheet=AddingaGraphtoanExistingGraphSheet
+4 To add a graph by SHIFT-clicking on a plot button=ToaddagraphbySHIFT.clickingonaplotbutton
+4 To add a graph using the Insert/Graph option=ToaddagraphusingtheInsert.Graphoption
+4 To add a graph using drag-and-drop=Toaddagraphusingdrag.and.drop
+3 Creating a Graph Sheet from a Template
+4 Creating a Graph Sheet from a Template=CreatingaGraphSheetfromaTemplate
+4 To create a graph sheet from a template=Tocreateagraphsheetfromatemplate
+4 To create your own graph from a template graph area=Tocreateyourowngraphfromatemplategrapharea
+3 Combining Graphs from Multiple Graph Sheets onto One Graph Sheet
+4 Combining Graphs from Multiple Graph Sheets onto One Graph Sheet=CombiningGraphsfromMultipleGraphSheetsontoOneGraphSheet
+4 To combine graphs from different graph sheets on to one graph sheet=Tocombinegraphsfromdifferentgraphsheetsontoonegraphsheet
+3 Arranging Graphs on the Graph Sheet
+4 Arranging Graphs on the Graph Sheet=ArrangingGraphsontheGraphSheet
+4 To arrange existing graphs=Toarrangeexistinggraphs
+4 To exchange two existing graphs=Toexchangetwoexistinggraphs
+4 To arrange new graphs automatically=Toarrangenewgraphsautomatically
+1 Chapter 9: Formatting a Graph
+2 Overview=Overview9
+2 Formatting a Graph Sheet
+3 Formatting a Graph Sheet=FormattingaGraphSheet
+4 To format the graph sheet=Toformatthegraphsheet
+3 Layout=Layout
+3 Options=Options3
+3 Saving Graph Sheet Defaults
+4 Saving Graph Sheet Defaults=SavingGraphSheetDefaults
+4 To save the settings from the active graph sheet as the defaults=Tosavethesettingsfromtheactivegraphsheetasthedefaults
+4 To abandon the drawing of a graph=Toabandonthedrawingofagraph
+2 Formatting the Graph Area
+3 Formatting the Graph Area=FormattingtheGraphArea
+4 To select the graph area=Toselectthegrapharea
+4 To change the size of the graph area=Tochangethesizeofthegrapharea
+4 To move the graph area=Tomovethegrapharea
+4 To format the graph area=Toformatthegrapharea
+3 Position/Size=Position.Size1
+3 Fill/Border=Fill.Border1
+2 Formatting the Plot Area
+3 Formatting the Plot Area=FormattingthePlotArea
+4 To select the plot area=Toselecttheplotarea
+4 To change the size of the plot area=Tochangethesizeoftheplotarea
+4 To move the plot area=Tomovetheplotarea
+4 To format the plot area=Toformattheplotarea
+3 Plot Summary=PlotSummary
+3 Position/Size=Position.Size2
+3 Fill/Border=Fill.Border2
+2 Adding Multipanel Conditioning to Graphs
+3 Adding Multipanel Conditioning to Graphs=AddingMultipanelConditioningtoGraphs
+3 Creating Conditioned Multipanel Graphs
+4 Creating Conditioned Multipanel Graphs=CreatingConditionedMultipanelGraphs
+4 To create multipanel graphs using the Graph Properties dialog=TocreatemultipanelgraphsusingtheGraphPropertiesdialog
+4 To create multipanel graphs using plot buttons=Tocreatemultipanelgraphsusingplotbuttons
+4 To create multipanel graphs using drag-and-drop=Tocreatemultipanelgraphsusingdrag.and.drop
+4 To create multipanel graphs using SHIFT-click=TocreatemultipanelgraphsusingSHIFT.click
+2 Formatting Panels
+3 Formatting Panels=FormattingPanels
+4 To edit individual panels=Toeditindividualpanels
+3 Fill/Border=Fill.Border3
+3 Multipanel=Multipanel
+2 Formatting Panel Strips
+3 Formatting Panel Strips=FormattingPanelStrips
+4 To add panel strips=Toaddpanelstrips
+4 To edit panel strips=Toeditpanelstrips
+3 Fills=Fills1
+3 Labels=Labels1
+3 Fonts=Fonts1
+2 Formatting 2D Axes
+3 Formatting 2D Axes=Formatting2DAxes
+3 Adding an Additional Axis
+4 Adding an Additional Axis=AddinganAdditionalAxis
+4 To add an additional axis=Toaddanadditionalaxis
+4 To add an axis with a frame=Toaddanaxiswithaframe
+3 Formatting a 2D Axis
+4 Formatting a 2D Axis=Formattinga2DAxis
+4 To select an axis=Toselectanaxis
+4 To move an axis and offset it from the plotting area=Tomoveanaxisandoffsetitfromtheplottingarea
+4 To format an axis=Toformatanaxis
+3 Display/Scale
+4 Display/Scale=Display.Scale
+3 Range
+4 Range=Range
+3 Grids/Ticks
+4 Grids/Ticks=Grids.Ticks
+3 Axis Breaks
+4 Axis Breaks=AxisBreaks
+2 Formatting 2D Axis Labels
+3 Formatting 2D Axis Labels=Formatting2DAxisLabels
+4 To select 2D axis labels=Toselect2Daxislabels
+4 To move 2D axis labels=Tomove2Daxislabels
+4 To format 2D axis labels=Toformat2Daxislabels
+3 Major (Label 1/Label 2) and Minor Tick Labels=Major.Label1.Label2.andMinorTickLabels
+3 Position=Position1
+3 Font=Font1
+2 Formatting 3D Axes
+3 Formatting 3D Axes=Formatting3DAxes1
+3 Formatting 3D Axes
+4 Formatting 3D Axes=Formatting3DAxes2
+4 To select the axes=Toselecttheaxes1
+4 To format the axes=Toformattheaxes1
+3 Display/Font
+4 Display/Font=Display.Font
+3 Ranges
+4 Ranges=Ranges
+2 Formatting 3D Axes Labels
+3 Formatting 3D Axes Labels=Formatting3DAxesLabels
+3 X Text, Y Text, and Z Text=XText.YText.andZText
+2 Formatting 3D Planes
+3 Formatting 3D Planes=Formatting3DPlanes
+4 To select a 3D plane=Toselecta3Dplane
+4 To add a 3D plane=Toadda3Dplane
+4 To create a 3D graph with a plane=Tocreatea3Dgraphwithaplane
+3 Changing the Plane
+4 Changing the Plane=ChangingthePlane
+4 To change the plane using the palette=Tochangetheplaneusingthepalette
+4 To format a 3D plane=Toformata3Dplane
+3 Position
+4 Position=Position2
+3 Grids
+4 Grids=Grids1
+3 Fill/Border
+4 Fill/Border=Fill.Border4
+2 Rotating a 3D Graph
+3 Rotating a 3D Graph=Rotatinga3DGraph
+4 To rotate a 3D graph interactively=Torotatea3Dgraphinteractively
+4 To rotate a 3D graph using the dialog=Torotatea3Dgraphusingthedialog
+3 3D Workbox=3DWorkbox
+2 Displaying 3D Multipanel Graphs
+3 Displaying 3D Multipanel Graphs=Displaying3DMultipanelGraphs
+3 Displaying 3D Rotation Graphs
+4 Displaying 3D Rotation Graphs=Displaying3DRotationGraphs
+4 To rotate a 3D graph in multiple panels=Torotatea3Dgraphinmultiplepanels
+3 Displaying 3D Sliced Graphs
+4 Displaying 3D Sliced Graphs=Displaying3DSlicedGraphs
+4 To slice a 3D graph in multiple panels=Toslicea3Dgraphinmultiplepanels
+2 Formatting Polar Axes
+3 Formatting Polar Axes=FormattingPolarAxes
+4 To select the axes=Toselecttheaxes2
+4 To format the axes=Toformattheaxes2
+3 Display=Display
+3 Ranges/Ticks=Ranges.Ticks
+3 Labels=Labels2
+3 Font=Font2
+2 Adding Multi-line Text
+3 Adding Multi-line Text=AddingMulti.lineText
+4 To add multi-line text=Toaddmulti.linetext
+4 To edit existing text in-place=Toeditexistingtextin.place
+4 To move text=Tomovetext
+4 To resize text=Toresizetext
+4 To rotate text=Torotatetext
+4 To format text using the property dialog=Toformattextusingthepropertydialog
+4 To format text in-place=Toformattextin.place
+4 To align text=Toaligntext
+4 To delete text (titles, date stamps, or comments)=Todeletetext.titles.datestamps.orcomments.
+3 Text=Text1
+3 Date Stamp=DateStamp1
+3 Position=Position3
+3 Font=Font3
+3 Box=Box1
+2 Adding Special Characters and Formatting Text
+3 Adding Special Characters and Formatting Text=AddingSpecialCharactersandFormattingText
+3 Formatting Superscripts and Subscripts=FormattingSuperscriptsandSubscripts
+3 Adding Special Characters Using a Dialog
+4 Adding Special Characters Using a Dialog=AddingSpecialCharactersUsingaDialog
+4 To insert special characters using the Symbol dialog=ToinsertspecialcharactersusingtheSymboldialog
+3 Using In-text Codes
+4 Using In-text Codes=UsingIn.textCodes
+4 To specify special characters using in-text codes=Tospecifyspecialcharactersusingin.textcodes
+2 Adding a Main Title or Subtitle
+3 Adding a Main Title or Subtitle=AddingaMainTitleorSubtitle
+4 To add a main title or a subtitle=Toaddamaintitleorasubtitle
+2 Adding 2D Axis Titles
+3 Adding 2D Axis Titles=Adding2DAxisTitles
+4 To add a 2D axis title=Toadda2Daxistitle
+2 Adding 3D Axes Titles
+3 Adding 3D Axes Titles=Adding3DAxesTitles
+4 To add 3D axes titles=Toadd3Daxestitles
+2 Adding a Date and Time Stamp
+3 Adding a Date and Time Stamp=AddingaDateandTimeStamp
+4 To add a date stamp=Toaddadatestamp
+2 Adding a Legend
+3 Adding a Legend=AddingaLegend
+4 To add a legend=Toaddalegend
+4 To format the legend box=Toformatthelegendbox
+3 Position/Size=Position.Size3
+3 Fill/Border=Fill.Border5
+3 Box Specs=BoxSpecs1
+2 Formatting the Legend Items
+3 Formatting the Legend Items=FormattingtheLegendItems
+4 To edit a legend item=Toeditalegenditem
+3 Text=Text2
+3 Line/Symbol=Line.Symbol1
+3 Fill/Border=Fill.Border6
+3 Font=Font4
+2 Adding a Curve Fit Equation
+3 Adding a Curve Fit Equation=AddingaCurveFitEquation
+4 To insert a curve fit equation=Toinsertacurvefitequation
+4 To edit an existing curve fit equation=Toeditanexistingcurvefitequation
+2 Adding Lines, Shapes and Symbols
+3 Adding Lines, Shapes and Symbols=AddingLines.ShapesandSymbols
+3 Adding Annotations Using the Menus
+4 Adding Annotations Using the Menus=AddingAnnotationsUsingtheMenus
+4 To add an annotation using the Insert/Annotation option=ToaddanannotationusingtheInsert.Annotationoption
+3 Adding Annotations Using the Annotation Palette
+4 Adding Annotations Using the Annotation Palette=AddingAnnotationsUsingtheAnnotationPalette
+4 To add an object from the annotation palette=Toaddanobjectfromtheannotationpalette
+3 Drawing Objects
+4 Drawing Objects=DrawingObjects
+4 Selection=Selection
+4 Comment=Comment
+4 Date Stamp=DateStamp2
+4 Arrows=Arrows
+4 Lines=Lines1
+4 Arcs=Arcs
+4 Radial Lines=RadialLines
+4 Error  Bars=ErrorBars
+4 Reference Lines=ReferenceLines
+4 Shapes=Shapes
+4 Symbols=Symbols1
+1 Chapter 10: Working with Graph Objects
+2 Overview=Overview10
+2 Selecting Objects
+3 Selecting Objects=SelectingObjects2
+4 To select a single object=Toselectasingleobject
+4 To select multiple objects=Toselectmultipleobjects
+4 To select all objects=Toselectallobjects
+2 Moving and Copying Objects
+3 Moving and Copying Objects=MovingandCopyingObjects2
+3 Using Drag-and-Drop
+4 Using Drag-and-Drop=UsingDrag.and.Drop1
+4 To move or copy objects using drag-and-drop=Tomoveorcopyobjectsusingdrag.and.drop
+4 To move or copy objects between graph sheets using drag-and-drop=Tomoveorcopyobjectsbetweengraphsheetsusingdrag.and.drop
+3 Using Cut, Copy, and Paste Options
+4 Using Cut, Copy, and Paste Options=UsingCut.Copy.andPasteOptions
+4 To move or copy objects using the menus=Tomoveorcopyobjectsusingthemenus
+2 Sizing Objects
+3 Sizing Objects=SizingObjects
+4 To resize objects=Toresizeobjects
+2 Editing Objects
+3 Editing Objects=EditingObjects3
+3 Editing a Single Object
+4 Editing a Single Object=EditingaSingleObject
+4 To edit using the toolbars=Toeditusingthetoolbars
+4 To edit using the Selected Object option=ToeditusingtheSelectedObjectoption
+4 To edit the object directly=Toedittheobjectdirectly
+4 To edit the object using its shortcut menu=Toedittheobjectusingitsshortcutmenu
+3 Editing Multiple Objects
+4 Editing Multiple Objects=EditingMultipleObjects
+4 To edit multiple objects using the toolbars=Toeditmultipleobjectsusingthetoolbars
+4 To edit multiple objects using the Selected Objects option=ToeditmultipleobjectsusingtheSelectedObjectsoption
+2 Arranging Objects on the Graph
+3 Arranging Objects on the Graph=ArrangingObjectsontheGraph
+3 Overlapping Objects
+4 Overlapping Objects=OverlappingObjects
+4 To use Bring to Front and Send to Back=TouseBringtoFrontandSendtoBack
+3 Aligning Objects Using Align
+4 Aligning Objects Using Align=AligningObjectsUsingAlign
+4 To align objects using Align=ToalignobjectsusingAlign
+3 Aligning Objects Using Snap-to-Grid
+4 Aligning Objects Using Snap-to-Grid=AligningObjectsUsingSnap.to.Grid
+3 Distributing Objects
+4 Distributing Objects=DistributingObjects
+4 To distribute objects=Todistributeobjects
+2 Saving Defaults
+3 Saving Defaults=SavingDefaults
+4 To save the defaults for the selected object=Tosavethedefaultsfortheselectedobject
+2 Deleting Objects
+3 Deleting Objects=DeletingObjects2
+4 To delete an object=Todeleteanobject
+1 Chapter 11: Editing Plot Properties
+2 Overview
+3 Overview=Overview11
+3 2D Plot Gallery
+4 2D Plot Gallery=2DPlotGallery
+4 Area Chart=AreaChart
+4 Bar Chart=BarChart1
+4 Box Plot=BoxPlot
+4 Bubble Plot=BubblePlot
+4 Color Plot=ColorPlot
+4 Comment Plot=CommentPlot
+4 Contour Plot=ContourPlot1
+4 Contour Plot (Filled)=ContourPlot.Filled.
+4 Curve Fitting=CurveFitting1
+4 Error Bar Plot=ErrorBarPlot
+4 High-Density Plot=High.DensityPlot
+4 High-Low-Average Plot=High.Low.AveragePlot
+4 Histogram=Histogram1
+4 Line Plot=LinePlot1
+4 Lowess & Weighted LS (IP) Plot=Lowess.WeightedLS.IP.Plot
+4 Nonlinear Curve Fitting Plot=NonlinearCurveFittingPlot
+4 Pie Chart=PieChart
+4 Polar Plot=PolarPlot
+4 Regression Plot=RegressionPlot1
+4 Scatter Plot=ScatterPlot1
+4 Smith Chart=SmithChart
+4 Spline Plot=SplinePlot1
+4 Step Plot=StepPlot
+4 Text as Symbol=TextasSymbol
+4 Vector Plot=VectorPlot
+3 3D Plot Gallery
+4 3D Plot Gallery=3DPlotGallery
+4 Bar Chart=BarChart2
+4 Contour Plot=ContourPlot2
+4 Line Plot=LinePlot2
+4 Projection Plot=ProjectionPlot
+4 Regression Plot=RegressionPlot2
+4 Scatter Plot=ScatterPlot2
+4 Spline Plot=SplinePlot2
+4 Surface Plot=SurfacePlot
+2 Plot Type
+3 Plot Type=PlotType
+4 To change the plot type using a plot palette=Tochangetheplottypeusingaplotpalette
+4 To change the plot type using a dialog=Tochangetheplottypeusingadialog
+2 Plot Properties
+3 Plot Properties=PlotProperties
+3 Formatting Plot Properties
+4 Formatting Plot Properties=FormattingPlotProperties
+4 To change plot properties using a dialog=Tochangeplotpropertiesusingadialog
+4 To change plot properties using the toolbar=Tochangeplotpropertiesusingthetoolbar
+4 To change plot properties using the shortcut menu=Tochangeplotpropertiesusingtheshortcutmenu
+3 Formatting Multiple Plots
+4 Formatting Multiple Plots=FormattingMultiplePlots
+4 To format multiple plots=Toformatmultipleplots
+2 Common Plot Properties
+3 Common Plot Properties=CommonPlotProperties
+3 Scaling to Axes=ScalingtoAxes
+3 Cropping=Cropping
+3 Hiding=Hiding
+3 Specifying Row Range=SpecifyingRowRange
+3 Lines=Lines2
+3 Symbols=Symbols2
+3 Fills=Fills2
+3 By Item (Fill and Border Specifications)
+4 By Item (Fill and Border Specifications)=ByItem.FillandBorderSpecifications.
+4 To change the border and fill attributes for each item=Tochangetheborderandfillattributesforeachitem
+3 Saving Results to a Data Sheet
+4 Saving Results to a Data Sheet=SavingResultstoaDataSheet
+3 Multipanel Graphs
+4 Multipanel Graphs=MultipanelGraphs
+2 Area Charts
+3 Area Charts=AreaCharts
+3 Data to Plot
+4 Data to Plot=DatatoPlot1
+4 Specifying Multiple Y Columns=SpecifyingMultipleYColumns
+4 Specifying Stacked Y Data=SpecifyingStackedYData
+3 Options
+4 Options=Options4
+3 Fills
+4 Fills=Fills3
+3 By Area
+4 By Area=ByArea
+2 Bar Charts, Vertical and Horizontal (2D)
+3 Bar Charts, Vertical and Horizontal (2D)=BarCharts.VerticalandHorizontal.2D.
+3 Data to Plot
+4 Data to Plot=DatatoPlot2
+4 Standard bar charts=Standardbarcharts
+4 Grouped and stacked bar charts=Groupedandstackedbarcharts
+4 Multiple data columns=Multipledatacolumns
+4 Stacked data=Stackeddata
+4 Standard bar chart with error bars=Standardbarchartwitherrorbars
+4 Grouped bar chart with error bars=Groupedbarchartwitherrorbars
+3 Position/Fills
+4 Position/Fills=Position.Fills
+3 Error Bars
+4 Error Bars=ErrorBars
+4 Automatic error bar calculation=Automaticerrorbarcalculation1
+4 No error bar calculation=Noerrorbarcalculation1
+3 By Bar
+4 By Bar=ByBar
+2 Box Plots
+3 Box Plots=BoxPlots
+3 Data to Plot
+4 Data to Plot=DatatoPlot3
+4 Single box plot=Singleboxplot
+4 Grouped box plot=Groupedboxplot
+4 Specifying data using a long X and long Y column=SpecifyingdatausingalongXandlongYcolumn
+4 Specifying multiple Y data columns=SpecifyingmultipleYdatacolumns
+4 Specifying stacked Y data=SpecifyingstackedYdata
+3 Line/Symbol
+4 Line/Symbol=Line.Symbol2
+3 Box Specs
+4 Box Specs=BoxSpecs2
+2 Comment Plots
+3 Comment Plots=CommentPlots
+3 Data to Plot=DatatoPlot4
+3 Position=Position4
+3 Box=Box2
+3 Font=Font5
+2 Contour Plots (2D)
+3 Contour Plots (2D)=ContourPlots.2D.
+3 Data to Plot (Gridded and Irregular Data)=DatatoPlot.GriddedandIrregularData.1
+3 Gridding=Gridding
+3 Labels=Labels3
+3 Contour/Fills=Contour.Fills
+3 By Contour=ByContour
+2 Curve Fitting (Regression)
+3 Curve Fitting (Regression)=CurveFitting.Regression.
+3 Data to Plot=DatatoPlot5
+3 Line/Symbol=Line.Symbol3
+3 Curve Fitting=CurveFitting2
+3 Results=Results3
+3 By Confidence Bounds
+4 By Confidence Bounds=ByConfidenceBounds1
+4 To specify on one or more pairs of confidence bounds=Tospecifyononeormorepairsofconfidencebounds1
+2 Error Bar Plots
+3 Error Bar Plots=ErrorBarPlots
+3 Data to Plot
+4 Data to Plot=DatatoPlot6
+4 Automatic error bar calculation=Automaticerrorbarcalculation2
+4 No error bar calculation=Noerrorbarcalculation2
+4 Asymmetrical error bars=Asymmetricalerrorbars
+3 Line/Symbol
+4 Line/Symbol=Line.Symbol4
+3 Options
+4 Options=Options5
+2 High-Low-Average Plots
+3 High-Low-Average Plots=High.Low.AveragePlots
+3 Data to Plot=DatatoPlot7
+3 Line/Symbol=Line.Symbol5
+2 Histograms
+3 Histograms=Histograms
+3 Data to Plot=DatatoPlot8
+3 Fill/Border=Fill.Border7
+3 Histogram=Histogram2
+2 Line & Scatter Plots (2D)
+3 Line & Scatter Plots (2D)=Line.ScatterPlots.2D.
+3 Data to Plot=DatatoPlot9
+3 Line=Line1
+3 Symbol=Symbol1
+3 Vary Symbols=VarySymbols1
+3 Smooth/Sort=Smooth.Sort
+3 Lowess Plots (2D)=LowessPlots.2D.
+3 Weighted Least-Squares (2D)=WeightedLeast.Squares.2D.
+3 Spline Plots (2D)=SplinePlots.2D.
+3 User-Defined Smoothing (2D)=User.DefinedSmoothing.2D.
+3 Bubble Plots (2D)=BubblePlots.2D.
+3 Color Plots (2D)=ColorPlots.2D.
+3 Step Plots (2D)=StepPlots.2D.
+3 High-Density Plots (2D)=High.DensityPlots.2D.
+3 Text as Symbols Plots (2D)=TextasSymbolsPlots.2D.
+2 Nonlinear Curve Fitting
+3 Nonlinear Curve Fitting=NonlinearCurveFitting
+3 Example=Example
+3 Data to Plot=DatatoPlot10
+3 Line/Symbol=Line.Symbol6
+3 Nonlinear Fit
+4 Nonlinear Fit=NonlinearFit
+4 Explicitly defined model=Explicitlydefinedmodel
+4 User-defined function model=User.definedfunctionmodel
+3 Tolerances/Delta
+4 Tolerances/Delta=Tolerances.Delta
+3 Results
+4 Results=Results4
+3 By Confidence Bounds
+4 By Confidence Bounds=ByConfidenceBounds2
+4 To specify on one or more pairs of confidence bounds=Tospecifyononeormorepairsofconfidencebounds2
+3 Helpful Hints
+4 Helpful Hints=HelpfulHints
+2 Pie Charts
+3 Pie Charts=PieCharts
+3 Data to Plot=DatatoPlot11
+3 Specs/Fills=Specs.Fills
+3 Labels=Labels4
+3 Font=Font6
+3 By Slice=BySlice
+2 Polar Plots
+3 Polar Plots=PolarPlots
+3 Data to Plot=DatatoPlot12
+3 Line=Line2
+3 Symbol=Symbol2
+2 Smith Charts
+3 Smith Charts=SmithCharts
+3 Data to Plot=DatatoPlot13
+3 Line=Line3
+3 Symbols=Symbols3
+3 Options=Options6
+2 Vector Plots
+3 Vector Plots=VectorPlots
+3 Data to Plot=DatatoPlot14
+3 Arrow=Arrow
+3 Vector Options=VectorOptions
+2 Contour Plots (3D)
+3 Contour Plots (3D)=ContourPlots.3D.
+3 Data to Plot (Gridded or Irregular)=DatatoPlot.GriddedorIrregular.
+2 Line & Scatter Plots (3D)
+3 Line & Scatter Plots (3D)=Line.ScatterPlots.3D.
+3 Data to Plot=DatatoPlot15
+3 Line=Line4
+3 Symbol=Symbol3
+3 Vary Symbols=VarySymbols2
+3 Regression=Regression2
+3 Regression Plots (3D)=RegressionPlots.3D.
+2 Surface Plots
+3 Surface Plots=SurfacePlots
+3 Data to Plot (Gridded and Irregular Data)=DatatoPlot.GriddedandIrregularData.2
+3 Lines=Lines3
+3 Fills=Fills4
+3 Grids=Grids2
+3 3D Bars=3DBars
+3 Bar Charts (3D)=BarCharts.3D.
+3 Spline Plots (3D)=SplinePlots.3D.
+1 Chapter 12: Printing and Sending Mail
+2 Printer and Plotter Specifications
+3 Printer and Plotter Specifications=PrinterandPlotterSpecifications
+3 Selecting a Printer
+4 Selecting a Printer=SelectingaPrinter
+4 To select a printer=Toselectaprinter
+3 Selecting a Plotter
+4 Selecting a Plotter=SelectingaPlotter
+2 Printing Sheets and Scripts
+3 Printing Sheets and Scripts=PrintingSheetsandScripts
+3 Using the Print Button=UsingthePrintButton
+3 Using the Print Dialog=UsingthePrintDialog
+3 Printing Selected Pages
+4 Printing Selected Pages=PrintingSelectedPages
+4 To print multiple pages of a data sheet or script=Toprintmultiplepagesofadatasheetorscript
+3 Setting Print Formatting Options
+4 Setting Print Formatting Options=SettingPrintFormattingOptions
+2 Print Setup
+3 Print Setup=PrintSetup
+3 Graph Sheet Printing Options=GraphSheetPrintingOptions
+3 Data Sheet Printing Options=DataSheetPrintingOptions
+2 Sending Electronic Mail in Axum
+3 Sending Electronic Mail in Axum=SendingElectronicMailinAxum
+3 System Requirements
+4 System Requirements=SystemRequirements2
+4 To Mail a Document=ToMailaDocument
+3 Troubleshooting
+4 Troubleshooting=Troubleshooting
+1 Chapter 13: Creating and Running a Script
+2 Overview=Overview12
+2 Programming Environment
+3 Programming Environment=ProgrammingEnvironment
+3 Script Window=ScriptWindow
+3 History Log=HistoryLog
+2 Creating a New Script
+3 Creating a New Script=CreatingaNewScript
+4 To create a new script=Tocreateanewscript
+2 Writing a Script
+3 Writing a Script=WritingaScript
+3 Typing Commands and Expressions into a Script Window=TypingCommandsandExpressionsintoaScriptWindow
+3 Using Recorded Commands from the History Log to Write a Script
+4 Using Recorded Commands from the History Log to Write a Script=UsingRecordedCommandsfromtheHistoryLogtoWriteaScript
+4 To view the current history log in a script window=Toviewthecurrenthistoryloginascriptwindow
+4 To execute recorded commands in the history log=Toexecuterecordedcommandsinthehistorylog
+4 To clear the history log=Toclearthehistorylog
+3 Dragging Graph Objects into a Script Window to Write Scripts
+4 Dragging Graph Objects into a Script Window to Write Scripts=DraggingGraphObjectsintoaScriptWindowtoWriteScripts
+4 To drag graph objects into a script window=Todraggraphobjectsintoascriptwindow
+2 Running a Script
+3 Running a Script=RunningaScript
+4 To run a script=Torunascript
+4 To run a portion of a script=Torunaportionofascript
+3 Checking Syntax
+4 Checking Syntax=CheckingSyntax
+4 To check syntax=Tochecksyntax
+3 Running History Files from Previous Versions of Axum
+4 Running History Files from Previous Versions of Axum=RunningHistoryFilesfromPreviousVersionsofAxum
+2 Interpreting Errors and Warnings
+3 Interpreting Errors and Warnings=InterpretingErrorsandWarnings
+2 Editing a Script
+3 Editing a Script=EditingaScript
+3 Cutting, Copying, and Pasting
+4 Cutting, Copying, and Pasting=Cutting.Copying.andPasting
+4 To move or copy text=Tomoveorcopytext
+3 Using Undo in a Script Window
+4 Using Undo in a Script Window=UsingUndoinaScriptWindow
+4 To undo the last change made in a script window=Toundothelastchangemadeinascriptwindow
+3 Using Undo and Redo Commands in Scripts
+4 Using Undo and Redo Commands in Scripts=UsingUndoandRedoCommandsinScripts
+3 Using Find and Replace
+4 Using Find and Replace=UsingFindandReplace
+4 To find text=Tofindtext
+4 To find and replace text=Tofindandreplacetext
+2 Hiding and Unhiding Scripts
+3 Hiding and Unhiding Scripts=HidingandUnhidingScripts
+4 To hide a script=Tohideascript
+4 To unhide a script=Tounhideascript
+1 Chapter 14: Axum Programming Language
+2 Overview=Overview13
+2 Overview of the Language=OverviewoftheLanguage
+2 Syntax and Operators
+3 Syntax and Operators=SyntaxandOperators
+3 Operator Overloading=OperatorOverloading
+3 Combining Operators=CombiningOperators
+3 Bracket Operators=BracketOperators
+3 Relational and Logical Operators=RelationalandLogicalOperators
+2 Precedence and Associativity of Operators
+3 Precedence and Associativity of Operators=PrecedenceandAssociativityofOperators
+2 Variable Names and Case Sensitivity
+3 Variable Names and Case Sensitivity=VariableNamesandCaseSensitivity
+3 Using Columns as Variables=UsingColumnsasVariables
+3 Case Sensitivity=CaseSensitivity
+2 Data Types, Declarations, Initializations, and Type Checking
+3 Data Types, Declarations, Initializations, and Type Checking=DataTypes.Declarations.Initializations.andTypeChecking
+3 C Equivalents of Axum Data Types=CEquivalentsofAxumDataTypes
+3 Arithmetic Involving Different Data Types=ArithmeticInvolvingDifferentDataTypes
+3 Declarations and Initialization=DeclarationsandInitialization
+3 Specifying the Length of a Column with the Bracket Operator=SpecifyingtheLengthofaColumnwiththeBracketOperator
+3 Type Checking=TypeChecking
+2 Comments
+3 Comments=Comments
+2 Flow Control Constructs (if-else, loops, etc.)
+3 Flow Control Constructs (if-else, loops, etc.)=FlowControlConstructs.if.else.loops.etc..
+3 Compound Statement {}=CompoundStatement..
+3 If Statements=IfStatements
+3 If-else Statements=If.elseStatements
+3 While Statements=WhileStatements
+3 Do-While Statements=Do.WhileStatements
+3 For Statements=ForStatements
+3 Break Statements=BreakStatements
+3 Continue Statements=ContinueStatements
+3 Goto Statements=GotoStatements
+2 Functions and Commands
+3 Functions and Commands=FunctionsandCommands
+3 Basic Function Syntax=BasicFunctionSyntax
+3 List of Functions=ListofFunctions
+3 Basic Command Syntax=BasicCommandSyntax
+3 Object Type=ObjectType
+3 Document Object Types=DocumentObjectTypes
+3 Graph Object Types=GraphObjectTypes
+3 Plot Object Types=PlotObjectTypes
+3 Data Object Types=DataObjectTypes
+3 Object Name=ObjectName
+3 Subcommands=Subcommands
+3 Indirection in Commands=IndirectioninCommands
+3 List of Commands=ListofCommands
+3 Action Commands=ActionCommands
+3 Data Commands=DataCommands
+2 Special Commands
+3 Special Commands=SpecialCommands
+2 Missing Values
+3 Missing Values=MissingValues
+3 How Missing Values are Displayed in Data Sheets=HowMissingValuesareDisplayedinDataSheets
+3 How Missing Values are Stored=HowMissingValuesareStored
+3 Creating Missing Values=CreatingMissingValues
+3 Converting Missing Values to Real Values=ConvertingMissingValuestoRealValues
+3 How Missing Values are Handled by Functions, Operators, and Commands=HowMissingValuesareHandledbyFunctions.Operators.andCommands
+3 How Missing Values are Handled in Graphs=HowMissingValuesareHandledinGraphs
+2 String Handling
+3 String Handling=StringHandling
+2 Scope
+3 Scope=Scope
+3 Special Scope Rules for Data Sheets=SpecialScopeRulesforDataSheets
+3 Special Scope Rules for Columns=SpecialScopeRulesforColumns
+2 Pragmas
+3 Pragmas=Pragmas
+3 CaseSen=CaseSen
+3 IntegerDivide=IntegerDivide
+3 LineNums=LineNums
+3 Remove=Remove
+3 TypeCheck=TypeCheck
+3 Include=Include
+2 Grammar
+3 Grammar=Grammar
+1 Chapter 15: Programming Issues
+2 Overview=Overview14
+2 Defining and Using Functions
+3 Defining and Using Functions=DefiningandUsingFunctions
+4 To set the Autoload Functions option=TosettheAutoloadFunctionsoption
+3 Parts of a Function=PartsofaFunction
+3 How Data Types are Passed in Functions=HowDataTypesarePassedinFunctions
+3 Returning More Than One Value from a Function=ReturningMoreThanOneValuefromaFunction
+3 Multiple Definitions of Functions (Overloading)=MultipleDefinitionsofFunctions.Overloading.
+3 Recursive Functions=RecursiveFunctions
+3 Calling Functions in Other Files=CallingFunctionsinOtherFiles
+3 Functions with Multiple Return Statements=FunctionswithMultipleReturnStatements
+2 Using Indirection in Commands
+3 Using Indirection in Commands=UsingIndirectioninCommands
+3 Indirection in Lists=IndirectioninLists
+3 Indirection Using Scalars=IndirectionUsingScalars
+3 Invalid Uses of Indirection in Expressions and Functions=InvalidUsesofIndirectioninExpressionsandFunctions
+2 Using Indexing Instead of Loops
+3 Using Indexing Instead of Loops=UsingIndexingInsteadofLoops
+2 Using External Functions and Programs
+3 Using External Functions and Programs=UsingExternalFunctionsandPrograms
+3 Using the DOS Command=UsingtheDOSCommand
+3 Using CallInterfaceFunction=UsingCallInterfaceFunction
+3 Functions Available in INPUTDLG.DLL=FunctionsAvailableinINPUTDLG.DLL
+3 Using CallDLLFunction=UsingCallDLLFunction
+3 Creating Your Own DLLs for Use in Axum Scripts=CreatingYourOwnDLLsforUseinAxumScripts
+2 Converting History Files to Axum for Windows Command Syntax
+3 Converting History Files to Axum for Windows Command Syntax=ConvertingHistoryFilestoAxumforWindowsCommandSyntax
+4 To convert history files that work with graph objects to the new syntax=Toconverthistoryfilesthatworkwithgraphobjectstothenewsyntax
+1 Chapter 16: Production Mode/Batch Processing
+2 Overview=Overview15
+2 Executing Axum Script Files from the Command Line
+3 Executing Axum Script Files from the Command Line=ExecutingAxumScriptFilesfromtheCommandLine
+4 On Windows 95 and NT 4.0=OnWindows95andNT4.0
+4 On Windows 3.1x and NT 3.51=OnWindows3.1xandNT3.51
+2 Using Scripts to Load and Execute Multiple Axum Script Files
+3 Using Scripts to Load and Execute Multiple Axum Script Files=UsingScriptstoLoadandExecuteMultipleAxumScriptFiles
+3 LoadFileIntoString Function=LoadFileIntoStringFunction
+3 ExecuteString Function=ExecuteStringFunction
+3 ExecuteScriptFile Function=ExecuteScriptFileFunction
+3 Example Run Script Files=ExampleRunScriptFiles
+2 Using DOS Batch Files
+3 Using DOS Batch Files=UsingDOSBatchFiles
+2 Using Environment Variables
+3 Using Environment Variables=UsingEnvironmentVariables
+2 Example Batch Processing Programs
+3 Example Batch Processing Programs=ExampleBatchProcessingPrograms
+3 basename Function=basenameFunction
+3 dosdir Function=dosdirFunction
+3 readline Function=readlineFunction
+3 GetUserString, GetUserStringCol and ShowAlert Functions=GetUserString.GetUserStringColandShowAlertFunctions
+1 Chapter 17: Customizing Axum
+2 Overview=Overview16
+2 Changing Defaults and Settings
+3 Changing Defaults and Settings=ChangingDefaultsandSettings
+3 Saving Object Defaults
+4 Saving Object Defaults=SavingObjectDefaults
+4 To save the defaults for an object=Tosavethedefaultsforanobject
+3 Saving Defaults for Data Sheets, Columns, and Graph Sheets
+4 Saving Defaults for Data Sheets, Columns, and Graph Sheets=SavingDefaultsforDataSheets.Columns.andGraphSheets
+4 To save the defaults for a data sheet=Tosavethedefaultsforadatasheet
+4 To save the defaults for a numeric column and a character column=Tosavethedefaultsforanumericcolumnandacharactercolumn
+4 To save the defaults for a graph sheet=Tosavethedefaultsforagraphsheet
+3 Specifying Paths
+4 Specifying Paths=SpecifyingPaths
+3 Specifying Project Settings
+4 Specifying Project Settings=SpecifyingProjectSettings
+3 Specifying Undo & History Options
+4 Specifying Undo & History Options=SpecifyingUndo.HistoryOptions
+3 Specifying Cycling Options
+4 Specifying Cycling Options=SpecifyingCyclingOptions
+3 Options
+4 Options=Options7
+3 Lines
+4 Lines=Lines4
+3 Symbols
+4 Symbols=Symbols4
+3 Pattern/Color
+4 Pattern/Color=Pattern.Color
+3 Fill Color
+4 Fill Color=FillColor
+3 Specifying Graph Options
+4 Specifying Graph Options=SpecifyingGraphOptions
+2 Redrawing Plots Automatically
+3 Redrawing Plots Automatically=RedrawingPlotsAutomatically
+4 To redraw plots automatically=Toredrawplotsautomatically
+4 To redraw plots manually=Toredrawplotsmanually
+2 Customizing with Projects
+3 Customizing with Projects=CustomizingwithProjects
+4 To customize your workspace with a project=Tocustomizeyourworkspacewithaproject
+2 Creating Graph Sheet and Data Sheet Templates
+3 Creating Graph Sheet and Data Sheet Templates=CreatingGraphSheetandDataSheetTemplates
+2 Creating Customized Toolbars and Palettes
+3 Creating Customized Toolbars and Palettes=CreatingCustomizedToolbarsandPalettes
+3 Overview=Overview17
+3 Adding New Toolbars
+4 Adding New Toolbars=AddingNewToolbars
+4 To create a new toolbar=Tocreateanewtoolbar
+3 Editing Toolbars
+4 Editing Toolbars=EditingToolbars
+4 To a display or hide a toolbar=Toadisplayorhideatoolbar
+4 To edit toolbar properties=Toedittoolbarproperties
+4 To edit toolbar properties for one or more toolbars=Toedittoolbarpropertiesforoneormoretoolbars
+4 To unload a toolbar from memory=Tounloadatoolbarfrommemory
+4 To save a toolbar to disk=Tosaveatoolbartodisk
+4 To open a previously saved toolbar=Toopenapreviouslysavedtoolbar
+4 To refresh button images=Torefreshbuttonimages
+4 To restore the default toolbar=Torestorethedefaulttoolbar
+4 To resize a toolbar=Toresizeatoolbar
+4 To move a toolbar=Tomoveatoolbar
+4 To dock a toolbar=Todockatoolbar
+4 To undock a toolbar=Toundockatoolbar
+3 Toolbars Dialog
+4 Toolbars Dialog=ToolbarsDialog
+3 Toolbar Property Dialog
+4 Toolbar Property Dialog=ToolbarPropertyDialog
+2 Creating Customized Buttons
+3 Creating Customized Buttons=CreatingCustomizedButtons
+3 Overview
+4 Overview=Overview18
+4 Built-In buttons=Built.Inbuttons
+4 Function buttons=Functionbuttons
+4 Shell Link buttons=ShellLinkbuttons
+3 Adding New Buttons
+4 Adding New Buttons=AddingNewButtons
+4 To add a new built-in button=Toaddanewbuilt.inbutton
+4 To add a new function button=Toaddanewfunctionbutton
+4 To customize a function button=Tocustomizeafunctionbutton
+4 To add a new button from a script=Toaddanewbuttonfromascript
+4 To add a new shell link button=Toaddanewshelllinkbutton
+4 To insert a new button between existing buttons=Toinsertanewbuttonbetweenexistingbuttons
+3 Displaying Buttons
+4 Displaying Buttons=DisplayingButtons
+3 Formatting Buttons
+4 Formatting Buttons=FormattingButtons
+4 To edit button properties=Toeditbuttonproperties
+4 To change button images=Tochangebuttonimages
+3 Moving, Copying and Deleting Buttons
+4 Moving, Copying and Deleting Buttons=Moving.CopyingandDeletingButtons
+4 To move a button within the same toolbar=Tomoveabuttonwithinthesametoolbar
+4 To copy a button between toolbars=Tocopyabuttonbetweentoolbars
+4 To delete a button=Todeleteabutton
+3 Toolbar Button Dialog
+4 Toolbar Button Dialog=ToolbarButtonDialog
+3 Button
+4 Button=Button
+3 Command
+4 Command=Command1
+2 Creating Customized Menus
+3 Creating Customized Menus=CreatingCustomizedMenus
+4 Built-In menu items=Built.Inmenuitems
+4 Function menu items=Functionmenuitems
+4 Shell Link menu items=ShellLinkmenuitems
+3 Inserting New Menu Items
+4 Inserting New Menu Items=InsertingNewMenuItems
+4 To add a new built-in menu item=Toaddanewbuilt.inmenuitem
+4 To insert a new function menu item=Toinsertanewfunctionmenuitem
+4 To customize a function menu item=Tocustomizeafunctionmenuitem
+4 To insert a new shell link menu item=Toinsertanewshelllinkmenuitem
+3 Displaying Menu Items
+4 Displaying Menu Items=DisplayingMenuItems
+4 To use a menu item as the main Axum menu bar=TouseamenuitemasthemainAxummenubar
+4 To restore the default menu bar=Torestorethedefaultmenubar
+4 To hide menu items=Tohidemenuitems
+3 Editing Menu Items
+4 Editing Menu Items=EditingMenuItems
+4 To save menu items=Tosavemenuitems
+4 To open a saved menu=Toopenasavedmenu
+4 To edit menu items=Toeditmenuitems
+4 To move menu items=Tomovemenuitems
+4 To copy menu items=Tocopymenuitems
+4 To delete menu items=Todeletemenuitems
+3 MenuItem Dialog
+4 MenuItem Dialog=MenuItemDialog
+3 MenuItem
+4 MenuItem=MenuItem
+3 Command
+4 Command=Command2
+1 Chapter 18: Exchanging Data with Other Applications
+2 Overview=Overview19
+2 Embedding Objects from Other Applications
+3 Embedding Objects from Other Applications=EmbeddingObjectsfromOtherApplications
+3 Using Cut, Copy, and Paste=UsingCut.Copy.andPaste
+3 Using Drag-and-Drop
+4 Using Drag-and-Drop=UsingDrag.and.Drop2
+4 To drag data from another application into an Axum graph=TodragdatafromanotherapplicationintoanAxumgraph
+2 Creating and Editing Embedded Objects Within Axum
+3 Creating and Editing Embedded Objects Within Axum=CreatingandEditingEmbeddedObjectsWithinAxum
+3 Creating and Editing In-Place
+4 Creating and Editing In-Place=CreatingandEditingIn.Place
+4 To embed a new object=Toembedanewobject
+4 To edit the embedded object in-place=Toedittheembeddedobjectin.place
+3 Creating and Editing in the Server Program
+4 Creating and Editing in the Server Program=CreatingandEditingintheServerProgram
+4 To edit the embedded object in the server program=Toedittheembeddedobjectintheserverprogram
+3 Creating from Existing Files
+4 Creating from Existing Files=CreatingfromExistingFiles
+4 To create an embedded object from an existing file=Tocreateanembeddedobjectfromanexistingfile
+3 Displaying as Icons
+4 Displaying as Icons=DisplayingasIcons
+4 To display an embedded object as an icon=Todisplayanembeddedobjectasanicon
+3 Formatting and Placement
+4 Formatting and Placement=FormattingandPlacement
+4 To format an embedded object=Toformatanembeddedobject
+3 Converting to a Different Format
+4 Converting to a Different Format=ConvertingtoaDifferentFormat
+4 To convert an embedded object to a different format=Toconvertanembeddedobjecttoadifferentformat
+3 Converting to a Picture
+4 Converting to a Picture=ConvertingtoaPicture
+2 Importing Graphic Images
+3 Importing Graphic Images=ImportingGraphicImages
+4 To import a graphic image file=Toimportagraphicimagefile
+3 Fill/Border=Fill.Border8
+3 Position
+4 Position=Position5
+4 To change formatting for the inserted image=Tochangeformattingfortheinsertedimage
+2 Linking Data from Other Applications
+3 Linking Data from Other Applications=LinkingDatafromOtherApplications
+4 To link data from another application to an Axum plot=TolinkdatafromanotherapplicationtoanAxumplot
+3 Editing Links
+4 Editing Links=EditingLinks
+4 To edit links=Toeditlinks
+3 Reconnecting or Changing Links
+4 Reconnecting or Changing Links=ReconnectingorChangingLinks
+4 To reestablish or change a link=Toreestablishorchangealink
+2 Embedding Axum Graphics Within Other Applications
+3 Embedding Axum Graphics Within Other Applications=EmbeddingAxumGraphicsWithinOtherApplications
+3 Embedding Axum Graphics
+4 Embedding Axum Graphics=EmbeddingAxumGraphics
+4 To embed an Axum graph sheet=ToembedanAxumgraphsheet
+4 To edit the embedded Axum graph sheet in-place=ToedittheembeddedAxumgraphsheetin.place
+3 Updating
+4 Updating=Updating
+4 To update the embedded graph sheet=Toupdatetheembeddedgraphsheet
+2 Copying Axum Graphics Using the Send Graph Button
+3 Copying Axum Graphics Using the Send Graph Button=CopyingAxumGraphicsUsingtheSendGraphButton
+4 To  specify the target application=Tospecifythetargetapplication
+4 To use the Send Graph button=TousetheSendGraphbutton
+2 Creating a PowerPoint Presentation in Axum
+3 Creating a PowerPoint Presentation in Axum=CreatingaPowerPointPresentationinAxum
+4 To create a PowerPoint presentation in Axum=TocreateaPowerPointpresentationinAxum
+2 Dynamic Data Exchange (DDE) in Axum
+3 Dynamic Data Exchange (DDE) in Axum=DynamicDataExchange.DDE.inAxum
+3 Working with DDE in Axum=WorkingwithDDEinAxum1
+3 Enabling and Disabling Axum's Response to DDE Requests=EnablingandDisablingAxum.sResponsetoDDERequests
+3 Using Copy and Paste Link
+4 Using Copy and Paste Link=UsingCopyandPasteLink
+4 To use Axum as a DDE Server via the clipboard=TouseAxumasaDDEServerviatheclipboard
+4 To use Axum as a DDE Client via the clipboard=TouseAxumasaDDEClientviatheclipboard
+3 Using DDE though Axum's Programming Language
+4 Using DDE though Axum's Programming Language=UsingDDEthoughAxum.sProgrammingLanguage
+2 Using Axum Graphs in Mathcad
+3 Using Axum Graphs in Mathcad=UsingAxumGraphsinMathcad
+1 Appendix A: The MathType Equation Editor
+2 Overview=Overview20
+2 Using the Equation Editor=UsingtheEquationEditor
+1 Appendix B: Office Compatibility
+2 Information
+3 Information=Information
+3 Microsoft Office Compatible=MicrosoftOfficeCompatible
+3 Office Compatible Features Supported By Axum 5.0=OfficeCompatibleFeaturesSupportedByAxum5.0
+3 Using Axum 5.0 with Microsoft Office=UsingAxum5.0withMicrosoftOffice
+1 Appendix C: Compatibility with Previous Versions of Axum
+2 Loading Axum Graphs from Previous Versions
+3 Loading Axum Graphs from Previous Versions=LoadingAxumGraphsfromPreviousVersions
+3 Loading Axum for DOS Graphs into Axum 5.0
+4 Loading Axum for DOS Graphs into Axum 5.0=LoadingAxumforDOSGraphsintoAxum5.0
+4 To load a graph created in Axum for DOS=ToloadagraphcreatedinAxumforDOS
+3 Background Color
+4 Background Color=BackgroundColor
+4 To change the background color of your Axum for DOS graph=TochangethebackgroundcolorofyourAxumforDOSgraph
+3 Error Message "Cannot find DEFGVALS.DFT or DFTGRAPH.DFT"
+4 Error Message "Cannot find DEFGVALS.DFT or DFTGRAPH.DFT"=ErrorMessage.CannotfindDEFGVALS.DFTorDFTGRAPH.DFT.
+3 Fonts
+4 Fonts=Fonts2
+2 Loading Axum Files from Previous Versions
+3 Loading Axum Files from Previous Versions=LoadingAxumFilesfromPreviousVersions
+3 Data Sheets=DataSheets
+3 History Files=HistoryFiles
+3 Image Files=ImageFiles
+3 Screen Shows=ScreenShows
+1 Appendix D: Lists of Axum Files
+2 List of Example Files
+3 List of Example Files=ListofExampleFiles
+3 Axum Example DLL Programming  on Disk=AxumExampleDLLProgrammingonDisk
+2 Axum Graph Sheet Templates
+3 Axum Graph Sheet Templates=AxumGraphSheetTemplates
+4 To load a template graph sheet=Toloadatemplategraphsheet
+4 To add more plots to the template graph=Toaddmoreplotstothetemplategraph
+2 Axum Program Files
+3 Axum Program Files=AxumProgramFiles
+1 Appendix E: Additional Information on DDE in Axum
+2 Overview
+3 Overview=Overview21
+3 Axum as a DDE Client and Server=AxumasaDDEClientandServer
+2 Working with DDE in Axum
+3 Working with DDE in Axum=WorkingwithDDEinAxum2
+2 Enabling/Disabling Axum's Response to DDE Requests
+3 Enabling/Disabling Axum's Response to DDE Requests=Enabling.DisablingAxum.sResponsetoDDERequests
+2 DDE Term Definitions
+3 DDE Term Definitions=DDETermDefinitions
+3 DDE Server=DDEServer
+3 DDE Client=DDEClient
+3 DDE Hot Link=DDEHotLink
+3 DDE Warm Link=DDEWarmLink
+3 DDE Cold Link=DDEColdLink
+2 Using Copy/Paste Link
+3 Using Copy/Paste Link=UsingCopy.PasteLink
+3 Using Axum as a DDE Server via the Clipboard=UsingAxumasaDDEServerviatheClipboard
+3 Using Axum as a DDE Client via the Clipboard=UsingAxumasaDDEClientviatheClipboard
+2 Technical Specifications of Axum DDE Server Support
+3 Technical Specifications of Axum DDE Server Support=TechnicalSpecificationsofAxumDDEServerSupport
+3 Examples=Examples
+2 DDE Items Supported
+3 DDE Items Supported=DDEItemsSupported
+3 DDE Execute=DDEExecute
+3 DDE Poke=DDEPoke
+2 DDE Functions in Axum's Programming Language
+3 DDE Functions in Axum's Programming Language=DDEFunctionsinAxum.sProgrammingLanguage
+3 LONG DDEInitiate()=LONGDDEInitiate..
+3 void DDETerminate()=voidDDETerminate..
+3 LONG DDEAdvise()=LONGDDEAdvise..
+3 LONG DDEWarm()=LONGDDEWarm..
+3 LONG DDEExecute()=LONGDDEExecute..
+3 LONG DDEPoke()=LONGDDEPoke..
+3 LONG DDERequest()=LONGDDERequest..
+3 void EnableDDE()=voidEnableDDE..
+3 LONG RegisterMessageHandler()=LONGRegisterMessageHandler..
+3 LONG UnregisterMessageHandler()=LONGUnregisterMessageHandler..
+:include axumfunc.cnt
+:include mcadaxum.cnt

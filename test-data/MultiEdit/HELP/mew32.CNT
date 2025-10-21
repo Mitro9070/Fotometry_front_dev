@@ -1,0 +1,579 @@
+:Base mew32.HLP
+:Title Multi-Edit for Windows Help (Version 8)
+1 Introduction
+2 Getting Started With Multi-Edit=Getting_Started_With_Multi_Edit
+2 Introduction to Multi-Edit=INTRODUCTION
+2 README.TXT File=README_TXT_File
+2 Operational Overview=OPERATIONAL_OVERVIEW
+2 Software Requirements=SOFTWARE_REQUIREMENTS
+2 Hardware Requirements=HARDWARE_REQUIREMENTS
+2 Package Contents=PACKAGE_CONTENTS
+2 License Agreement=License_Agreement
+2 Limited Warranty=Limited_Warranty
+2 The Multi-Edit Network Version=THE_MULTI_EDIT_NETWORK_VERSION
+2 Add-On Options=ADD_ON_OPTIONS
+2 Key Assignments=KEY_ASSIGNMENTS
+2 Ordering Information=Ordering_Information
+2 Year 2000 Statement=Year_2000_Statement
+1 Using Support Resources
+2 The Getting Started Guide=The_Getting_Started_Guide
+2 The Help System=The_Help_System
+2 Multi-Edit Technical Support=Multi_Edit_Technical_Support
+2 Internet Tech Support=Internet_Tech_Support
+2 Phone Tech Support=Phone_Tech_Support
+2 FAX Tech Support=FAX_Tech_Support
+2 Ordering Information=Ordering_Information
+1 Multi-Edit Interface
+2 Command Sets=Command_Sets
+2 Keys/Commands=KEYS_COMMANDS
+2 Menu System=The_Multi_Edit_Menu_System
+2 Toolbars/Boxes=TOOLBARS_BOXES
+2 Using Custom Buttons on the Toolbars=Using_Custom_Buttons_on_the_Toolbars
+2 Tab Bar=Tab_Bar
+2 Window List Box=Multi_Edit_Window_List
+2 Editing Windows=Editing_Windows
+2 Customizing Colors=COLORS
+2 Results Window=Results_Window
+2 Status Bar=Status_Bar
+2 List Boxes=Mult_Edit_List_Boxes
+2 The Mouse Interface
+3 The Mouse Interface=THE_MOUSE_INTERFACE
+3 Intellimouse Support=Intellimouse_Support
+3 Right Mouse Button=The_Right_Mouse_Button
+3 Drag and Drop Files=Drag_and_Drop
+3 Moving and Copying Blocks=MOUSE_BLOCK_OPERATIONS
+1 Getting Started Using Multi-Edit
+2 Getting Started=OVERVIEW_AND_BASIC_CONCEPTS
+2 Opening and Viewing Files
+3 Methods of Opening Files=Methods_of_Opening_Files
+3 File Types=File_Types
+3 Saving Files=Saving_Files
+3 Viewing Files=Viewing_Files
+3 Organizing Windows=Organizing_Windows
+3 Navigating Windows=Navigating_Windows
+3 Display Options=Display_Options
+2 Editing and Formatting Text
+3 The Multi-Edit Buffer=Buffer_Definition
+3 Editing Operations=Editing_Operations
+3 Block Marking=Block_Marking
+3 Block Operations=Block_Operations
+3 Formatting Text=Formatting_Text
+2 Templates
+3 Template Introduction=Template_Introduction
+3 Enabling Templates=Enabling_Templates
+3 Template Expansion=Template_Expansion
+3 Invoking Template Expansion=Invoking_Template_Expansion
+3 Editing Templates=Editing_Templates
+2 Search Operations
+3 Search Operations=Search_Operations
+3 Global Expression Highlighting=Global_Expression_Highlighting
+3 Find Word Under Cursor=Find_Word_Under_Cursor
+3 Incremental Searching=Incremental_Searching
+3 The Find Dialog=The_Find_Dialog
+3 File Find=File_Find
+3 Replacing Text=Replacing_Text
+3 Marking and Retrieving Position=Marking_and_Retrieving_Position
+3 Go to Line Number=Go_to_Line_Number
+3 Using Regular Expression Aliases=Using_Regular_Expression_Aliases
+2 Collapsing Text
+3 Collapsing Text=Collapsing_Text
+2 Multi-Tags
+3 Multi-Tags=Multi-Tags
+2 Project and Session Management
+3 Project Management Overview=Project_Management_Overview
+3 Session Management Overview=Session_Management_Overview
+2 Compiling Within Multi-Edit
+3 Compiling Within Multi-Edit=Compiling_Within_Multi-Edit
+3 Compiler/Program Setup=Compiler/Program_Setup
+3 Executing the Compiler=Executing_the_Compiler
+2 Comparing Files
+3 Comparing Files=Comparing_Files
+2 Multi-Edit Macros
+3 Multi-Edit Macros=Multi-Edit_Macros
+2 Version Control Support
+3 Version Control Support Overview=Version_Control_Support_Overview
+3 Configuring VCS=Configuring_VCS
+3 Using VCS=Using_VCS
+1 Help File Management
+2 Help File Manager=Help_Manager
+2 Help Viewers Setup=Help_Viewer_Setup
+1 Language Support in Multi-Edit
+2 Language Support in Multi-Edit=Language_Support_in_Multi-Edit
+2 Code Commenting and Uncommenting=Code_Commenting_and_Uncommenting
+2 Templates=Templates
+2 Compiler Support and Error Processing=Compiler_Support_and_Error_Processing
+2 Construct Matching=Construct_Matching
+2 Function Tagging=Function_Tagging
+2 Smart Indenting=Smart_Indenting
+2 Properties=Properties
+1 Borland IDE Integration
+2 Borland IDE Integration=Borland_IDE_Integration
+2 Borland Configure=Borland_Configure
+1 Watcom IDE Integration
+2 Watcom C++ Integration=Watcom_C_Integration
+2 Watcom Configure=Watcom_Configure
+1 Programming for the Internet
+1 Startup Options
+2 The Startup Macro=APPENDIX_5_THE_STARTUP_MACRO
+2 Global Variables for STARTUP.S=GLOBAL_VARIABLES_FOR_STARTUP_S
+1 Command Line Options
+2 Command Line Switches=Command_Line_Switches
+2 No Restore=No_Restore
+2 No Restore, No Save=No_Restore_No_Save
+2 Run A Macro=Run_A_Macro
+2 Display Session Manager=Display_Session_Manager
+2 Start A Session=Start_A_Session
+2 Start The Last Session=Start_The_Last_Session
+2 Goto Line n=Goto_Line_n
+2 Load A File=Load_A_File
+2 Load A DOS File=Load_A_DOS_File
+2 Load A Unix File=Load_A_Unix_File
+2 Load A Binary File=Load_A_Binary_File
+2 Load a List of Files=Load_a_List_of_Files
+2 Multiple Instances=Multiple_Instances
+1 Additional Tools
+2 ASCII Table=ASCII_TABLE
+2 Spell Checker=THE_SPELL_CHECKER
+2 Calculator=CALCULATOR
+2 Notebook=Notebook
+2 Linedraw=Linedraw
+1 Quick Overview
+2 Template Expansion=Template_Expansion
+2 Filename Extensions in Multi-Edit=Filename_Extensions_in_Multi_Edit
+2 Compiler Setup=Compiler_Setup
+2 Language Setup=Language_Setup
+2 Search Dialog=Search_Dialog
+2 Block Marking=Block_Marking
+2 Session Manager=Session_Manager_GS
+1 FAQs - Frequently Asked Questions
+2 FAQ (Frequently Asked Questions)=FAQ_Frequently_Asked_Questions
+2 FAQ: Open Files With Spaces=Open_Files_With_Spaces
+2 FAQ: Macros Won't Compile=Macros_Won_t_Compile
+2 FAQ: Colors Don't Appear Correctly=Colors_Don_t_Appear_Correctly
+2 FAQ: Change Window Colors=Change_Window_Colors
+2 FAQ, Blocks Disappear (or won't go away)=Blocks_Disappear_or_won_t_go_away
+2 FAQ: MEW Trashes "Special" Characters=MEW_Trashes_Special_Characters
+2 FAQ: Not All Fonts Appear in MEW=Not_All_Fonts_Appear_in_MEW
+2 FAQ: Toolbar Buttons Too Small=Toolbar_Buttons_Too_Small
+2 FAQ: Only One MEW Can Run=Only_One_MEW_Can_Run
+2 FAQ: Access External Help Files?=Access_External_Help_Files
+2 FAQ: Dotted Line Down Right Margin=Dotted_Line_Down_Right_Margin
+2 FAQ: Session Manager Restarts MEW=Session_Manager_Restarts_MEW
+2 FAQ: MEW Always Prompts for Autosave Filename=MEW_Always_Prompts_for_Autosave_Filename
+2 FAQ: Borland Make Doesn't Run=Borland_Make_Doesn_t_Run
+2 FAQ: What is the Working Directory?=What_is_the_Working_Directory
+2 FAQ: How to mark blocks?=How_to_mark_blocks
+2 FAQ: Compiler Problems=Compiler_Problems
+2 FAQ, Pop Marker Stack=Pop_Marker_Stack
+2 FAQ: File Compare Not Working=File_Compare_not_working
+2 FAQ: File Not Found=File_Not_Found
+2 FAQ: Delphi Hotkey=Delphi_Hotkey
+2 FAQ: Linedraw Character Display=Linedraw_Character_Display
+2 FAQ: Delete Blocks=Delete_Blocks
+2 FAQ: Delphi Integration on Network Drives=Delphi_Integration_on_Network_Drives
+2 FAQ: Windows Fonts Not Available=Windows_Fonts_Not_Available
+2 FAQ: Search on Word Under Cursor=Search_on_Word_Under_Cursor
+2 FAQ: Print Found List=Print_Found_List
+2 FAQ: Language Sensitive Menu=Language_Sensitive_Menu
+2 FAQ: Patches and Updates=Patches_and_Updates
+2 FAQ: Search Extended ASCII=Search_Extended_ASCII
+2 FAQ: View Compiler Progress=View_Compiler_Progress
+2 FAQ: Converting Macros=Converting_Macros
+2 FAQ: Assigning Keys to Macros=Assigning_Keys_to_Macros
+2 FAQ: Fill Block with Character=Fill_Block_with_Character
+1 The Multi-Edit Menu System
+2 The Multi-Edit Menu System=The_Multi_Edit_Menu_System
+2 The File Menu
+3 The File Menu=THE_FILE_MENU
+3 File | Open=OPEN
+3 File | New=NEW
+3 File | Open File Under Cursor=Open_File_Under_Cursor
+3 File | Load=LOAD
+3 File | Save=SAVE
+3 File | Save As=SAVE_FILE_AS
+3 File | Save All=SAVE_ALL_FILES
+3 File | Close=CLOSE
+3 File | Close All=CLOSE_ALL_WINDOWS
+3 File | Information=INFORMATION
+3 File | Merge=MERGE
+3 File | Send File=SEND_FILE
+3 File | Print=PRINT
+3 File | Print Setup=Print_Setup
+3 File | Session Manager=SESSION_MANAGER
+3 File | Command Shell=Command_Shell
+3 File | Exit=EXIT
+3 File | File List=File_List
+3 Related File Menu Topics
+4 File Open dialog box (Explorer style)=File_Open_dialog_box_Explorer_style
+4 File Open dialog box (Classic style)=File_Open_dialog_box_Classic_style
+4 File Manager Operations=File_Manager_Operations
+4 FAQ: What is the Working Directory?=What_is_the_Working_Directory
+4 Save Modified File=Save_Modified_File
+4 FAQ: MEW Always Prompts for Autosave Filename=MEW_Always_Prompts_for_Autosave_Filename
+4 Page Setup=Page_Setup
+4 Printer Fonts=Printer_Fonts
+4 FAQ: Session Manager Restarts MEW=Session_Manager_Restarts_MEW
+2 The Edit Menu
+3 The Edit Menu=THE_EDIT_MENU
+3 Edit | Undo=UNDO
+3 Edit | Redo=REDO
+3 Edit | Cut=CUT
+3 Edit | Copy=COPY
+3 Edit | Append=APPEND
+3 Edit | Cut and Append=CUT_AND_APPEND
+3 Edit | Paste=PASTE
+3 Edit | Show Buffer=SHOW_BUFFER
+3 Edit | Repeat=REPEAT
+2 The Block Menu
+3 The Block Menu=THE_BLOCK_MENU
+3 Block | Copy Block=COPY_BLOCK
+3 Block | Move Block=MOVE_BLOCK
+3 Block | Delete Block=DELETE_BLOCK
+3 Block | Block Operations=Block_Macro
+3 Block | Save Block to Disk=SAVE_BLOCK_TO_DISK
+3 Block | Indent Block=INDENT_BLOCK
+3 Block | Undent Block=UNDENT_BLOCK
+3 Block | Math Operation=MATH_OPERATION
+3 Block | Window Copy=WINDOW_COPY
+3 Block | Window Move=WINDOW_MOVE
+3 Block | Mark Lines of Text=MARK_LINES_OF_TEXT
+3 Block | Mark Columns of Text=MARK_COLUMNS_OF_TEXT
+3 Block | Mark Stream of Text=MARK_STREAM_OF_TEXT
+3 Block | End Marking=END_MARKING
+3 Block | Turn Marking Off=TURN_MARKING_OFF
+3 Block | Persistent Blocks=PERSISTENT_BLOCKS
+3 Related Block Topics
+4 FAQ, Blocks Disappear (or won't go away)=Blocks_Disappear_or_won_t_go_away
+4 FAQ: Delete Blocks=Delete_Blocks
+4 FAQ: Fill Block with Character=Fill_Block_with_Character
+4 FAQ: How to mark blocks?=How_to_mark_blocks
+4 Block Marking=Block_Marking
+4 Buffer Definition=Buffer_Definition
+2 The Search Menu
+3 The Search Menu=THE_SEARCH_MENU
+3 Search | Find=SEARCH
+3 Search | Replace=SEARCH_AND_REPLACE
+3 Search | Again=AGAIN
+3 Search | List Occurrences=List_Previous_Occurrences
+3 Search | Global Expression Highlight=Global_Expression_Highlight
+3 Search | Incremental Search=Incremental_Search
+3 Search | File Find=MULTIPLE_FILE_SEARCH
+3 Search | File Replace=MULTIPLE_FILE_SEARCH_AND_REPLACE
+3 Search | List Matched Files=LIST_FILES_FROM_LAST_SEARCH
+3 Tools | Customize | Search | Options or Search | Options=Tools_Customize_Search_Options
+3 Search | Push Position onto Marker Stack=PUSH_POSITION_ONTO_MARKER_STACK
+3 Search | Get Position from Marker Stack=GET_POSITION_FROM_MARKER_STACK
+3 Search | Bookmarks=Bookmarks
+3 Search | Set Random Access Mark=SET_RANDOM_ACCESS_MARK
+3 Search | Retrieve Random Access Mark=RETRIEVE_RANDOM_ACCESS_MARK
+3 Search | Clear Random Access Mark=Clear_Random_Access_Mark
+3 Search | Goto Line Number=GOTO_LINE_NUMBER
+3 Related Search Menu Topics
+4 Search Aliases=Search_Aliases
+4 Search | Found List=Found_List
+4 Replace First Occurrence Only=Replace_Fist_Occurrence_Only
+4 Stop on First Occurrence=Stop_on_First_Occurrence
+4 Prompted Search=Prompted_Search
+4 FAQ, Pop Marker Stack=Pop_Marker_Stack
+4 FAQ: Print Found List=Print_Found_List
+4 FAQ: Search Extended ASCII=Search_Extended_ASCII
+4 FAQ: Search on Word Under Cursor=Search_on_Word_Under_Cursor
+2 The Text Menu
+3 The Text Menu=THE_TEXT_MENU
+3 Text | Layout=LAYOUT
+3 Text | Collapse Mode=Collapse_Mode
+3 Text | Hex Mode=HEX_MODE
+3 Text | Line Numbers=Line_Numbers
+3 Text | Compare Files=COMPARE
+3 Text | Previous Difference / Next Difference=Previous_Difference_Next_Difference
+3 Text | Difference Report=Difference_Report
+3 Text | Composite Diff=Composite_Diff
+3 Text | Sort Text=SORT_TEXT
+3 Text | Center Line=CENTER_LINE
+3 Text | Change Case=UPPER_CASE
+3 Text | Time/Date=TIME_DATE_STAMP
+3 Text | Ruler=RULER
+3 Text | Page Break=PAGE_BREAK
+3 Text | Reformat Paragraph=REFORMAT_PARAGRAPH
+3 Text | Justify Paragraph=JUSTIFY_PARAGRAPH
+3 Text | Unjustify Paragraph=UNJUSTIFY_PARAGRAPH
+3 Related Text Topics
+4 FAQ: File Compare Not Working=File_Compare_not_working
+2 The Project Menu
+3 The Project Menu=Project_Manager
+3 Project | Set=Project_Set
+3 Project | View=Project_View
+3 Project | Build Release=Project_Build_Release
+3 Project | Build Debug=Project_Build_Debug
+3 Project | Make Release=Project_Make_Release
+3 Project | Make Debug=Project_Make_Debug
+3 Project | Send file by Ftp=Send_ftp
+3 Project | Receive file by Ftp=Receive_ftp
+3 Project | Options=Project_Options
+3 Project | Options | Directories=Project_Options_Directories
+3 Project | Options | FTP=Project_Options_FTP
+3 Project | Options | FTP | URL Association=Project_Options_FTP_URL_Association
+3 Project | Options | Tools=Project_Options_Tools
+3 Project | Options | WebLair=Project_Options_WebLair
+2 The Macro Menu
+3 The Macro Menu=THE_MACRO_MENU
+3 Keystroke Macros=KEYSTROKE_MACROS
+3 Macro | Run=RUN
+3 Macro | Load=LOAD_A_MACRO_FILE
+3 Macro | List All Macros=LIST_ALL_MACROS
+3 Macro | List All Globals=LIST_ALL_GLOBALS
+3 Macro | Record=RECORDING_KEYSTROKE_MACROS
+3 Macro Related Topics
+4 FAQ: Assigning Keys to Macros=Assigning_Keys_to_Macros
+4 FAQ: Converting Macros=Converting_Macros
+4 FAQ: Macros Won't Compile=Macros_Won_t_Compile
+4 Block Macro=Block_Macro
+2 The Tools Menu
+3 The Tools Menu=THE_TOOLS_MENU
+3 Tools | Execute Compiler=EXECUTE_COMPILER
+3 Tools | Background Tasks=Background_Tasks
+3 Tools | Find Next Compiler Error=FIND_NEXT_COMPILER_ERROR
+3 Tools | Find Previous Compiler Error=Find_Previous_Compiler_Error
+3 Tools | Build Template=BUILD_TEMPLATE
+3 Tools | Edit Templates=EDIT_TEMPLATE
+3 Tools | Match Language Structure=MATCH_LANGUAGE_STRUCTURE
+3 Tools | Comment=Auto_Comment
+3 Tools | ASCII Table=ASCII_TABLE
+3 Tools | Spell Check=SPELL_CHECK
+3 Tools | Calculator=CALCULATOR
+3 Tools | Notebook=Notebook
+3 Tools | Linedraw=Linedraw
+3 Tools | Install Add-On Package=Install_Add_On_Package
+3 Tools | Manage Add-On Packages=Manage_Add_On_Packages
+3 Tools | Customize=CUSTOMIZE
+3 Tools | Customize=CUSTOMIZE_MNU_SEL
+3 Tools | Customize | Keys/Commands=KEYS_COMMANDS
+3 Tools | Customize | Menus=MENUS
+3 Tools | Customize | Toolbars/Boxes=TOOLBARS_BOXES
+3 Tools | Customize | Filename Extensions=FILENAME_EXTENSIONS
+3 Tools | Customize | Filename Extensions | Compiler Program Setup=COMPILER_PROGRAM_SETUP
+3 Tools | Customize | Filename Extensions | Compiler Program Setup | Edit/Insert=Advanced_Compiler_Setup
+3 Tools | Customize | Languages=LANGUAGES
+3 Tools | Edit Templates or Tools | Customize | Templates=EDIT_TEMPLATE
+3 Tools | Customize | Colors=COLORS
+3 Tools | Customize | Colors | Custom Colors=Custom_Colors
+3 Tools | Customize | Editing=EDIT_SETTINGS
+3 Tools | Customize | Windowing=Customize_Windowing
+3 Tools | Customize | Files=BACKUPS_TEMP_FILES_AUTOSAVE
+3 Tools | Customize | Blocks=Block_Settings
+3 Tools | Customize | Projects=Customize_Projects
+3 Tools | Customize | WebLair=Customize_WebLair
+3 Vcs | Configure or Tools | Customize | VCS=Using_The_Configure_Dialog
+3 Vcs | Configure | Vcs Pkg or Tools | Customize | VCS | Vcs Pkg=Using_The_VCS_Package_Setup_Dialog
+3 SCC Configure dialog=SCC_Configure_dialog
+3 Tools | Customize | Search=SEARCH_DEFAULTS
+3 Tools | Customize | Search | Find=Search_Defaults_dialog_box
+3 Tools | Customize | Search | Replace=Search_and_Replace_Defaults
+3 Tools | Customize | Search | File Find=Multi_File_Search_Defaults
+3 Tools | Customize | Search | File Replace=Multi_File_Search_and_Replace_Defaults
+3 Tools | Customize | Search | Hilite=Global_Expression_Highlight_Defaults
+3 Tools | Customize | Search | Options or Search | Options=Tools_Customize_Search_Options
+3 Tags | Configure or Tools | Customize | Tagging=Multi_Tags_Configuration
+3 Tools | Customize | File Compare=FILE_COMPARE_SETTINGS
+3 Tools | Customize | Fonts=FONTS
+3 Tools | Customize | Sessions=Session_Manager_Setup
+3 Tools | Customize | User Interface=USER_INTERFACE_SETTINGS
+3 Tools | Spelling | Setup or Tools | Customize | Spelling=SPELL_CHECKER_SETUP
+3 Tools | Customize | Program Execution=PROGRAM_EXECUTION
+3 Related Tools Menu Topics
+4 Adding to / Modifying the Keymap=Adding_Modifying_the_Keymap
+4 FAQ: Assigning Keys to Macros=Assigning_Keys_to_Macros
+4 Adding to / Modifying the Menus=Adding_to_Modifying_the_Menus
+4 Adding to / Modifying the Toolbars=Adding_to_Modifying_the_Toolbars
+4 FAQ: Toolbar Buttons Too Small=Toolbar_Buttons_Too_Small
+4 Adding/Modifying Command Map Entries=Adding_Modifying_Command_Map_Entries
+4 FAQ: Language Sensitive Menu=Language_Sensitive_Menu
+4 Using Custom Buttons on the Toolbars=Using_Custom_Buttons_on_the_Toolbars
+4 FAQ: File Not Found=File_Not_Found
+4 File Open dialog box (Explorer style)=File_Open_dialog_box_Explorer_style
+4 File Open dialog box (Classic style)=File_Open_dialog_box_Classic_style
+4 Add-On Packages Installation Files=Add_On_Packages_Installation
+4 Calculator Setup=Calculator_Setup
+4 Edit Note=Edit_Note
+4 FAQ: Linedraw Character Display=Linedraw_Character_Display
+2 The Window Menu
+3 The Window Menu=THE_WINDOW_MENU
+3 Window | Split=SPLIT
+3 Window | List=LIST
+3 Window | Next=NEXT
+3 Window | Previous=PREVIOUS
+3 Window | Adjacent Window=Adjacent_Window
+3 Window | Hide=HIDE
+3 Window | Zoom=ZOOM
+3 Window | Link=LINK
+3 Window | Unlink=UNLINK
+3 Window | Arrange Icons=ARRANGE_ICONS
+3 Window | Minimize All=MINIMIZE
+3 Window | Cascade=CASCADE
+3 Window | Tile Vertical=TILE_VERTICAL
+3 Window | Tile Horizontal=TILE_HORIZONTAL
+3 Window | "Quick Pick" Window List=THE_QUICK_PICK_WINDOW_LIST
+2 The Tags Menu
+3 Multi-Tags Introduction=Multi_Tags_Introduction
+3 Multi-Tags Language Support=Multi_Tags_Language_Support
+3 Explicit Tags=Explicit_Tags
+3 Tags | Configure=Multi_Tags_Configuration
+3 Tags | Find Tag Under Cursor=Find_Tag_Under_Cursor
+3 Tags | Find Again=Find_Again
+3 Tags | Backtrack=Backtrack
+3 Tags | List Tags=List_Tags
+3 Tags | Prompt for Tag=Prompt_for_Tag
+3 Tags | Browse Current File=Browse_Current_File
+3 Tags | Scan Tags for Current File=Scan_Tags_for_Current_File
+3 Tags | Wildcard Tag Scan=Wildcard_Tag_Scan
+3 Tags | Update Tags for Current File=Update_Tags_for_Current_File
+2 The Vcs Menu
+3 The Vcs Menu=The_Vcs_Menu
+3 Vcs | Associate Directories=Vcs_Associate_Directories
+3 Vcs | Directory Of Archives=Using_The_Directory_Of_Archives_Dialog
+3 Vcs | Extract (Checkout) Current File=Vcs_Extract_Checkout_Current_File
+3 Vcs | History (List) Current File=VCS_History_List
+3 Vcs | Lock Current File=Vcs_Lock_Current_File
+3 Vcs | Multi-Edit Files From Archives=Using_Multi_Edit_Files_From_VCS_Archives_Dialog
+3 Vcs | Properties Current File=Vcs_Properties_Current_File
+3 Vcs | Put (Update) Current File=Vcs_Put_Update_Current_File
+3 Vcs | Refresh (Browse) Current File=Vcs_Refresh_Browse_Current_File
+3 Vcs | Unlock Current File=Vcs_Unlock_Current_File
+3 Vcs | Visual Compare Current File=Vcs_Visual_Compare_Current_File
+3 Vcs | Run VCS Interactively=Vcs_Run_VCS_Interactively
+3 Vcs | Change User ID=Vcs_Change_User_ID
+3 Vcs | Configure or Tools | Customize | VCS=Using_The_Configure_Dialog
+3 Vcs | Configure | Vcs Pkg or Tools | Customize | VCS | Vcs Pkg=Using_The_VCS_Package_Setup_Dialog
+3 SCC Configure dialog=SCC_Configure_dialog
+3 Vcs | Setup Verification=Understanding_Setup_Verification
+3 Vcs | Browse Last Results=Vcs_Browse_Last_Results
+2 The Borland Menu
+2 The Watcom Menu
+2 The Help Menu
+3 Help Menu=Help_Menu
+3 Help | Contents=Help_Contents
+3 Help | Search for Help On=Help_Search_for_Help_On
+3 Help | CMac Language=Help_|_CMac_Language
+3 Help | Quick Overview=Help_Quick_Overview
+3 Help | Frequently Asked Questions=Help_Frequently_Asked_Questions
+3 Help | Technical Support=Help_Technical_Support
+3 Help | Extension-Specific Help=Help_Extension_Specific_Help
+3 Help | Create Bug Report=Help_Create_Bug_Report
+3 Help | Manage Help Path and Files=Help_Manager
+3 Help | Viewer Setup=Help_Viewer_Setup
+3 Help | About=Help_About
+3 Related Help Topics
+4 FAQ: Access External Help Files?=Access_External_Help_Files
+1 Customizing Multi-Edit
+2 Tools | Customize=CUSTOMIZE
+2 Tools | Customize=CUSTOMIZE_MNU_SEL
+2 Adding / Modifying Command Map Entries=Adding_Modifying_Command_Map_Entries
+2 Adding to / Modifying the Keymap=Adding_Modifying_the_Keymap
+2 FAQ: Assigning Keys to Macros=Assigning_Keys_to_Macros
+2 Adding to / Modifying the Menus=Adding_to_Modifying_the_Menus
+2 Adding to / Modifying the Toolbars=Adding_to_Modifying_the_Toolbars
+2 Using Custom Buttons on the Toolbars=Using_Custom_Buttons_on_the_Toolbars
+2 Command Mapping Examples=Command_Mapping_Examples
+2 Special WCMD Identifiers=Special_WCMD_Identifiers
+2 Tools | Customize | Command Set=Command_Set_field
+2 Tools | Customize | Keys/Commands=KEYS_COMMANDS
+2 Tools | Customize | Menus=MENUS
+2 FAQ: Language Sensitive Menu=Language_Sensitive_Menu
+2 Tools | Customize | Toolbars/Boxes=TOOLBARS_BOXES
+2 FAQ: Toolbar Buttons Too Small=Toolbar_Buttons_Too_Small
+2 Tools | Customize | Filename Extensions=FILENAME_EXTENSIONS
+2 Tools | Customize | Filename Extensions | Compiler Program Setup=COMPILER_PROGRAM_SETUP
+2 Tools | Customize | Filename Extensions | Compiler Program Setup | Edit/Insert=Advanced_Compiler_Setup
+2 Tools | Customize | Languages=LANGUAGES
+2 Tools | Edit Templates or Tools | Customize | Templates=EDIT_TEMPLATE
+2 Tools | Customize | Colors=COLORS
+2 FAQ: Change Window Colors=Change_Window_Colors
+2 FAQ: Colors Don't Appear Correctly=Colors_Don_t_Appear_Correctly
+2 Tools | Customize | Colors | Custom Colors=Custom_Colors
+2 Tools | Customize | Editing=EDIT_SETTINGS
+2 Tools | Customize | Windowing=Customize_Windowing
+2 Tools | Customize | Files=BACKUPS_TEMP_FILES_AUTOSAVE
+2 Tools | Customize | Blocks=Block_Settings
+2 Tools | Customize | Projects=Customize_Projects
+2 Tools | Customize | WebLair=Customize_WebLair
+2 Vcs | Configure or Tools | Customize | VCS=Using_The_Configure_Dialog
+2 Vcs | Configure | Vcs Pkg or Tools | Customize | VCS | Vcs Pkg=Using_The_VCS_Package_Setup_Dialog
+2 SCC Configure dialog=SCC_Configure_dialog
+2 Tools | Customize | Search=SEARCH_DEFAULTS
+2 Tools | Customize | Search | Find=Search_Defaults_dialog_box
+2 Tools | Customize | Search | Replace=Search_and_Replace_Defaults
+2 Tools | Customize | Search | File Find=Multi_File_Search_Defaults
+2 Tools | Customize | Search | File Replace=Multi_File_Search_and_Replace_Defaults
+2 Tools | Customize | Search | Hilite=Global_Expression_Highlight_Defaults
+2 Tools | Customize | Search | Options or Search | Options=Tools_Customize_Search_Options
+2 Tags | Configure or Tools | Customize | Tagging=Multi_Tags_Configuration
+2 Tools | Customize | File Compare=FILE_COMPARE_SETTINGS
+2 Tools | Customize | Fonts=FONTS
+2 Tools | Customize | Sessions=Session_Manager_Setup
+2 Tools | Customize | User Interface=USER_INTERFACE_SETTINGS
+2 File Open dialog box (Classic style)=File_Open_dialog_box_Classic_style
+2 File Open dialog box (Explorer style)=File_Open_dialog_box_Explorer_style
+2 FAQ: File Not Found=File_Not_Found
+2 Tools | Customize | Program Execution=PROGRAM_EXECUTION
+1 VCS In Detail
+2 VCS - Version Control Support=VCS_Version_Control_Support
+2 What is VCS?=What_is_VCS
+2 VCS Package Information=VCS_Package_Information
+2 Why have VCS support in MEW?=Why_have_VCS_support_in_MEW
+2 How does the VCS support work?=How_does_the_VCS_support_work
+2 Configuring The VCS System=Configuring_The_VCS_System
+2 Using The VCS Interfaces=Using_The_VCS_Interfaces
+2 Using The Configure Dialog=Using_The_Configure_Dialog
+2 Using the Administer Projects Dialog=Using_The_Associate_Directories_Dialog
+2 Using Multi-Edit Files From VCS Archives Dialog=Using_Multi_Edit_Files_From_VCS_Archives_Dialog
+2 Understanding Setup Verification=Understanding_Setup_Verification
+2 VCS Login Dialog=VCS_Login_Dialog
+2 Additional Information=Additional_Information
+2 VCS History List=VCS_History_List
+2 VCS Errors=VCS_Errors
+2 VCS Difference List=VCS_Difference_List
+2 Supported VCS Aliases (or Metacommands)=Supported_VCS_Aliases_or_Metacommands
+2 Using The Current File Menu/Toolbar Interface=Using_The_Current_File_Menu_Toolbar_Interface
+2 Using The Directory Of Archives Dialog=Using_The_Directory_Of_Archives_Dialog
+2 Using The File Open And Close Interface=Using_The_File_Open_And_Close_Interface
+2 VCS Verify Dialog=VCS_Verify_Dialog
+2 VCS EditStr Dialog=VCS_EditStr_Dialog
+1 Regular Expressions
+2 Regular Expressions=APPENDIX_1_REGULAR_EXPRESSIONS
+2 Regular Expression Aliases=Regular_Expression_Aliases
+2 Understanding Minimal vs. Maximal Closure=Understanding_Minimal_vs_Maximal_Closure
+2 Regular Expression Error Processing=Reg_Exp_Error_Processing
+2 Multi-Edit Classic Style Regular Expressions=Multi_Edit_Classic_Style_Regular_Expressions
+2 Unix Style Regular Expressions=Unix_Style_Regular_Expressions
+2 Regular Expressions Examples=Regular_Expressions_Examples
+2 Regular Expressions Example 1=Regular_Expressions_Example_1
+2 Regular Expressions Example 2=Regular_Expressions_Examples_2
+2 Regular Expressions Example 3=Regular_Expressions_Examples_3
+2 Regular Expressions Example 4=Regular_Expressions_Examples_4
+2 Regular Expressions Example 5=Regular_Expressions_Examples_5
+2 Regular Expressions Example 6=Regular_Expressions_Examples_6
+2 Regular Expressions Example 7=Regular_Expressions_Examples_7
+2 Regular Expressions Example 8=Regular_Expressions_Examples_8
+2 Regular Expressions Example 9=Regular_Expressions_Examples_9
+2 Regular Expressions Example 10=Regular_Expressions_Examples_10
+2 Regular Expressions Example 11=Regular_Expressions_Examples_11
+1 Multi-Edit Metacommands
+2 Multi-Edit Metacommands=APPENDIX_3_MULTI_EDIT_METACOMMANDS
+2 Template Metacommands=Template_Metacommands
+2 Advanced Network Configurations=ADVANCED_NETWORK_CONFIGURATION
+1 Environment Variables
+2 Environment Variables used by Multi-Edit=APPENDIX_4_ENVIRONMENT_VARIABLES_USED_BY_MULTI_EDIT
+2 Advanced Network Configurations=ADVANCED_NETWORK_CONFIGURATION
+1 Network Support
+2 Network Support=APPENDIX_6_NETWORK_SUPPORT
+2 Default Configuration Options=DEFAULT_CONFIGURATION_OPTIONS
+2 Advanced Network Configurations=ADVANCED_NETWORK_CONFIGURATION
+2 File Locking=FILE_LOCKING
+1 Understanding ANSI and OEM Fonts within Multi-Edit
+2 OEM Translation=OEM_Translation
+1 Advanced Compiler Setup
+2 Regular Expression Error Processing=Reg_Exp_Error_Processing
+1 CMACW Macro Language Reference
+2 CMACW Macro Language Reference Guide=CMACW_Macro_Language_Reference_Guide
+1 DDE (Dynamic Data Exchange) Help
+2 Multi-Edit for Windows DDE (Dynamic Data Exchange) Help=Multi_Edit_for_Windows_DDE_Dynamic_Data_Exchange_Help

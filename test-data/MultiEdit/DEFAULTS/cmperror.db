@@ -1,0 +1,3310 @@
+/0=\0/1=\1/2=\2/3=\3/4=\4/5=\5/6=\6/7=\7/8=\8/9=\9/10=\~0/11=\~1/12=\~2/13=\~3/14=\~4/15=\~5/16=\~6/17=\~7/18=\~8/19=\~9
+ Supported Compiler Samples
+PGM=XBase++ CompilerSRE=^(<p>)\((<i>):<i>\) : ((error)|(warning): .@)$RRE=/F=\0/L=\3/M=\4
+PGM=Perl CompilerSRE=^(.@) at (<p>) line (<i>)[.,](.@)$RRE=/F=\1/L=\4/M=\0\5XTR=/X=M+/MP=D1/MS=^(<b1>\(.@\))$/MR=//M=\0
+PGM=ARM C CompilerSRE=^"(<p>)", line (<i>): ((Error)|(Warning)|(Serious error):.(.+))$RRE=/F=\0/L=\3/M=\4
+
+PGM=Lahey Fortran 90 CompilerSRE=^((FATAL)|(WARNING) -- .@)$RRE=/M=\0XTR=/X=FLC/FP=U/FS=^Line (<i>), file (<p>)$/FR=//L=\0//F=\1/CP=U/CS=^(<b0>\|)$/CR=//C=\0
+PGM=Imagecraft HC6811 CompilerSRE=^!E (<p>)\((<i>)\): (.#)$RRE=/F=\0/L=\3/M=\4XTR=
+PGM=UniBench COBOLSRE=^(<p>)<b1>.@ERR <i>: (.@)$RRE=/F=\0/M=\3XTR=/X=L/LP=U1/LS=^(<i>).@$/LR=//L=\0
+PGM=PL/B CompilerSRE=^((.@\*)ERROR\*)|(Undefined execution label: .@)$RRE=/C=\1/CO=-39/M=\2XTR=/X=LM+/LP=U1/LS=^<b0>(<i>)\..@$/LR=//L=\0/MP=D1/MS=^(.@\.)$/MR=//M=\0
+PGM=HUGO CompilerSRE=^(<p>)\((<i>)\) (.#)$RRE=/F=\0/L=\3/M=\4XTR=
+PGM=LinkerSRE=^\*\*\*(.#UNRESOLVED.#)$RRE=/M=\0XTR=/X=M+/MP=D1/MS=^.#SYMBOL(.#)$/MR=//M=\0
+
+PGM=Motorola DSP56000 AssemblerSRE=^\*# <i> \[(<p>) (<i>)\]: (.#)$RRE=/F=\0/L=\3/M=\4
+PGM=Ada CompilerSRE=^<b0><i><b1>\*+(.#)$RRE=/M=\0XTR=/X=FL/FP=U/FS=^Compiling (<p>) into(.#)$/FR=//F=\0/LP=U/LS=^<b1>(<i>)<b1>[^*]+$/LR=//L=\0
+
+PGM=NONE
+PGM=2500 ADSRE=^<b0>\*@ @(<p>) : Line \#@[ \t]@(<i>)[ :\*]*(.@)$RRE=/F=\0/L=\3/M=\4XTR=/X=M/MP=D1/MS=^<b1>(\*+ .+)$/MR=//M=\0
+PGM=2500 AD 68000SRE=^<b0>\*@ @(<p>) : Line \#@[ \t]@(<i>)[ :\*]*(.@)$RRE=/F=\0/L=\3/M=\4XTR=/X=M/MP=D1/MS=^<b1>(\*+ .+)$/MR=//M=\0
+PGM=2500 AD AssemblerSRE=^<b0>\*@ @(<p>) : Line \#@[ \t]@(<i>)[ :\*]*(.@)$RRE=/F=\0/L=\3/M=\4XTR=/X=M/MP=D1/MS=^<b1>(\*+ .+)$/MR=//M=\0
+PGM=2500 AD CSRE=^<b0>\*@ @(<p>) : Line \#@[ \t]@(<i>)[ :\*]*(.@)$RRE=/F=\0/L=\3/M=\4XTR=/X=M/MP=D1/MS=^<b1>(\*+ .+)$/MR=//M=\0
+PGM=AcuCobolSRE=^(<p>),<b0>line (<i>): (.@)$RRE=/F=\0/L=\3/M=\4
+PGM=AMD_HIGHC29KEMAC=ERRMACS^ErrAMD_HighC29K
+PGM=ASM51EMAC=ERRMACS^Err_Intel
+PGM=ASPECTSRE=^((Error)|(Warning) C<i>) Line (<i>): (.+)$RRE=/L=\3/M=\0 \4XTR=/X=F/FP=B/FS=^(<p>):$/FR=//F=\0
+PGM=Alsys ADAACMAC=COMPILE^PostCmpEmptyFile
+PGM=Alsys ADA 4.xACMAC=COMPILE^PostCmpEmptyFile
+PGM=Archimedes 8051 CSRE=^("(<p>)",(<i>).(.+))|((Error)|(Warning)\[.+\]:.(.+))$RRE=/F=\1/L=\4/M=\5\6
+PGM=Archimedes Z80 AssemblerSRE=^("(<p>)",(<i>).(.+))|((Error)|(Warning)\[.+\]:.(.+))$RRE=/F=\1/L=\4/M=\5\6
+PGM=Archimedes Z80 CSRE=^("(<p>)",(<i>).(.+))|((Error)|(Warning)\[.+\]:.(.+))$RRE=/F=\1/L=\4/M=\5\6
+PGM=Arium Z80 AssemblerSRE=^(<p>) \((<i>), (<i>)\): (.+)$RRE=/F=\0/L=\3/C=\4/M=\5
+PGM=Arium Z80 C CompilerSRE=^(<p>)\((<i>)\) : (.+)$RRE=/F=\0/L=\3/M=\4XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+PGM=Avocet 68HC11SRE=^(<p>)(:)|( Line )(<i>)( -)|()(( PREPROC)|() ERROR <i>:.#)$RRE=/F=\0/L=\5/M=\8
+PGM=Avocet AVMAC65EMAC=ERRMACS^Err_AVMAC65
+PGM=Avocet AssemblersSRE=^(<p>)(:)|( Line )(<i>)( - )|( )((PREPROC )|()ERROR .#:.#)$RRE=/F=\0/L=\5/M=\8
+PGM=Avocet C CompilersSRE=^((.#)\^)(.@)$RRE=/C=\0/M=\1\2XTR=/X=FL/FP=U/FS=^(<p>):.@$/FR=//F=\0/LP=U1/LS=^<b1>(<i>).#$/LR=//L=\0
+PGM=Aztec C
+PGM=BatcomEMAC=ERRMACS^ErrBatCom
+PGM=BorlandSRE=^(\*@((Error)|(Warning)|(Fatal))\*@:|(<b1>(<p>)[ \(]+(<i>)[ \):]*))|(((.@Make)|(Link))<b0>:) (.#)$RRE=/F=\6/L=\9/M=\1\~1: \~4
+PGM=Borland CEMAC=ERRMACS^ErrBorland
+PGM=Borland C++EMAC=ERRMACS^ErrBorland
+PGM=Borland GrepSRE=^(<i>)<b1>.@$RRE=/L=\0XTR=/X=FM/FP=B/FS=^File (<p>):$/FR=//F=\0//M= \0
+PGM=Borland PascalSRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+PGM=Borland Pascal 7.0SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+PGM=BytecraftSRE=^((Warning)|(Error))<b1>(<p>) (<i>):(<i>):(.+)$RRE=/F=\3/L=\6/C=7/M=\0 \8
+PGM=CCS Pic 2.03 CompilerSRE=^(Error\[<i>\])<b1>(<p>)<b1>(<i>) (: .@)$RRE=/F=\1/L=\4/M=\0\5XTR=
+PGM=ClarionACMAC=COMPILE^PostCmpEmptyFile
+PGM=Clipper 5EMAC=ERRMACS^ErrMicrosoft
+PGM=Clipper S87EMAC=ERRMACS^Err_C87_FB
+PGM=Cosmic 6805 CSRE=^\#error cp6805 (<p>):(<i>)\((<i>)\+(<i>)\) (.#)$RRE=/F=\0/L=\3/C=\4/CO=\5/M=\6XTR=
+PGM=Crosscode CEMAC=ERRMACS^Err_CrossCode_C
+PGM=DataFlex 2.3bACMAC=COMPILE^PostCmpDataFlexEFILE=<NAME>.PRNSRE=^\x07(Error: .+ on line:(<i>))$RRE=/L=\1/M=\0
+PGM=DataFlexACMAC=COMPILE^PostCmpDataFlexEFILE=<NAME>.PRNSRE=^\x07(Error: .+ on line: (<i>) .+ of File: (<p>))$RRE=/F=\2/L=\1/M=\0
+PGM=DatabusSRE=^(<b0>\*ERROR\*)$RRE=/C=\0/CO=-41XTR=/X=LM/LP=U1/LS=^<b0>(<i>)\..@$/LR=//L=\0/MP=D2/MS=^(.@)$/MR=//M=\0
+PGM=Delphi 1.0SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+PGM=Delphi 2.0SRE=^((<p>)\((<i>)\) )@\*@((Error)|(Warning)|(Fatal):.+)$RRE=/F=\1/L=\4/M=\5
+PGM=EMTeXEMAC=ERRMACS^ErrTeX
+PGM=FoxbaseEMAC=ERRMACS^Err_C87_FB
+PGM=Franklin 8051 C CompilerSRE=^\*@<b1>((error)|(warning) <i>) in line (<i>) of (<p>)(: .@)$RRE=/F=\4/L=\3/M=\0\7
+PGM=GNU CompilersSRE=^(<p>)[:\(](<i>)[:\)](.#)$RRE=/F=\0/L=\3/M=\4
+PGM=Gimpel PC-LintSRE=^(<p>)\((<i>)\) : (.@)$RRE=/F=\0/L=\3/M=\4XTR=/X=C/CP=U2/CS=^(<b0>_)$/CR=//C=\0
+PGM=Gimpel PC-Lint 5EMAC=ERRMACS^ErrGimpelLint5
+PGM=GrokEMAC=ERRMACS^ErrMicrosoft
+PGM=IAR H8/500 CompilerSRE=^("(<p>)",(<i>).(.+))|((Error)|(Warning)\[.+\]:.(.+))$RRE=/F=3D\1/L=3D\4/M=3D\5\6
+PGM=IBM CPPSRE=^(<p>)\((<i>):(<i>)\) :<b1>(error edc<i>:.+)$RRE=/F=\0/L=\3/C=\4/M=\5
+PGM=Intel ASM-86
+PGM=Intel IC-86
+PGM=Intel PLM-86
+PGM=Intermetrics CACMAC=COMPILE^PostCmpEmptyFile
+PGM=IntrolSRE=^(<b0>\*# (<p>) - (<i>)(.*))|(ILD11:(.*))$RRE=/F=\1/L=\4/M=\5\7
+PGM=Introl CC11SRE=^(<p>): (<i>) - (.+)$RRE=/F=\0/L=\3/C=0/M=\4
+PGM=JPI Modula-2
+PGM=Janus ADAEMAC=ERRMACS^ErrJanusAda
+PGM=Javac CompilerSRE=^(<p>)[:(](<i>)\)@\: #(.#)$RRE=/F=\0/L=\3/M=\4XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+PGM=Keil C51 CompilerSRE=^\*@<b1>((error)|(warning)) <i> in line (<i>) of (<p>)(: .@)$RRE=/F=\4/L=\3/M=\0\7
+PGM=Lahey FortranEMAC=ERRMACS^ErrLaheyFortran
+PGM=Lattice C 3.0
+PGM=Logitech Modula-2
+PGM=MCC68000SRE=^(<q>), line (<i>) pos (<i>); (\(E|W\) .+)$RRE=/F=\0/L=\3/C=\4/M=\5
+PGM=MDL CompilerSRE=^(<p>)\((<i>)\) : (.@)$RRE=/F=\0/L=\3/M=\4
+PGM=MS PascalSRE=^<b1>(<i>)<b1>(-*\^)(.+)$RRE=/L=\0/C=\1/M=\2
+PGM=MS Pascal 3.3
+PGM=MSC-51 AssemblerSRE=^\*# ((error)|(warning) .#) IN (LINE (<i>) OF (<p>))|(<i> \((<p>), LINE (<i>)\))(: .#)$RRE=/F=\5\9/L=\4\~2/M=\0\~3
+PGM=Meridian ADASRE=^(<q>), (<i>): (.+)$RRE=/F=\0/L=\3/M=\4
+PGM=MetawareSRE=^(w|e) (<q>),L(<i>)(/C(<i>).@)@:<b1>(.+)$RRE=/F=\1/L=\4/C=\6/M=\0 \7XTR=/X=M+/MP=D1/MS=^\|<b0>( .+)$/MR=//M=\0
+PGM=Micro Focus Unix COBOLSRE=^(<p>)<b0>(<i>)<b0>(<i>):(.#)$RRE=/F=\0/L=\1/M=\3
+PGM=Micro Focus Dos COBOLEMAC=ERRMACS^Err_MFCobol
+PGM=MicrosoftSRE=^(.@make : )|(.@\.(exe)|(obj) : )|((<p>)\((<i>)\) : )((fatal)|(error)|(warning) .@: .@)$RRE=/F=\5/L=\8/M=\0\9XTR=
+PGM=Microsoft CEMAC=ERRMACS^ErrMicrosoft
+PGM=Multi_EditACMAC=COMPILE^PostCmpMultiEditSRE=^(<p>)\((<i>),<b0>(<i>)\): (Error <i>:.#)$RRE=/F=\0/L=\3/C=\4/M=\5
+PGM=PCM C CompilerSRE=^\*@ "(<p>)" Line<b1>(<i>): (Error \#<i>:.@)$RRE=/F=\0/L=\3/M=\4
+PGM=PLM51EMAC=ERRMACS^Err_Intel
+PGM=Power BasicSRE=^(<p>)\((<i>):(<i>)\): ((Error)|(Warning) <i>: .@)$RRE=/F=\0/L=\3/C=\4/M=\5
+PGM=Power CEMAC=ERRMACS^ErrPowerC
+PGM=Power C 1.2.0SRE=^<b1>(<i>: .+)$RRE=/M=\0XTR=/X=FLC/FP=B/FS=^(<p>)\((<i>)\):.+$/FR=//F=\0//L=\3/CP=B/CS=^\*+(<b0>\^).+$/CR=//C=\0
+PGM=Power C 2.0EMAC=ERRMACS^ErrPowerC_20
+PGM=RBASE_5
+PGM=Realia COBOLEMAC=ERRMACS^Err_RealiaCobol
+PGM=RM/COBOL-85 CompilerSRE=^\*@<b1><i>\)<b1><i>: E (.@)$RRE=/M=\0XTR=/X=L/LP=U/LS=^<b1>(<i>) .@$/LR=//L=\0
+PGM=SRE=^\x07File -> (<p>)<b1>((Error)|(Warning) -> .+ at line \#(<i>))$RRE=/F=\0/L=\6/M=\3
+PGM=SQL FileEMAC=ERRMACS^ErrMicrosoft
+PGM=SVS FortranEMAC=ERRMACS^Err_SVS_Fortran
+PGM=Salford FTN77EMAC=ERRMACS^ErrSalfordFTN7
+PGM=SoftoolsSRE=^(<p>)\[(<i>)\] - ((Warning)|(Error)|(Fatal).+)$RRE=/F=\0/L=\3/M=\4
+PGM=Stonybrook Modula-2EFILE=<NAME>.ERREMAC=ERRMACS^ErrStonyBrookM2
+PGM=Symantec C, C++EMAC=ERRMACS^ErrMicrosoft
+PGM=TDBSEMAC=ERRMACS^ErrTDBS
+PGM=TI CSRE=^(<q>), line (<i>): (.+)$RRE=/F=\0/L=\3/M=\4
+PGM=TI370 Assembler
+PGM=Table Assembler
+PGM=TeXEFILE=<NAME>.LOGEMAC=ERRMACS^ErrTeX
+PGM=Telxon Tcal V3.3EMAC=ERRMACS^ErrTelxonTCal
+PGM=TestSRE=^/M=(.@)/F=(<p>)/L=(<i>)/C=(<i>)$RRE=/M=\0/F=\1/L=\4/C=\5
+PGM=Tst Borland PascalSRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+PGM=Turbo AssemblerSRE=^(\*\**(Error)|(Warning)|(Fatal)\**) (<p>)\((<i>)\) (.+)$RRE=/F=\4/L=\7/M=\0 \8
+PGM=Turbo C++EMAC=ERRMACS^ErrBorland
+PGM=Turbo CEMAC=ERRMACS^ErrBorland
+PGM=Turbo PascalSRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+PGM=Turbo Pascal 5.0SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+PGM=Turbo Pascal 5.5SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+PGM=Turbo Pascal 6.0SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+PGM=Virtual PascalSRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(\.@\^)$/CR=//C=\0
+PGM=Visual C++SRE=^(.@make : )|(.@\.(exe)|(obj) : )|((<p>)\((<i>)\) : )((fatal)|(error)|(warning) .@: .@)$RRE=/F=\5/L=\8/M=\0\9
+PGM=Watcom CSRE=^(<p>)\((<i>)\): ((Error)|(Warning)! E|W<i>:.+)$RRE=/F=\0/L=\3/M=\4
+PGM=Watcom C++SRE=^\((<i>),(<i>)\): ((Error)|(Warning)! E|W<i>:.+)$RRE=/L=\0/C=\1/M=\2XTR=/X=F/FP=B/FS=^File: (<p>)$/FR=//F=\0
+PGM=Watcom C/C++SRE=^((<p>)\((<i>)\)|(,(<i>)\)): )@((Error)|(Warning)(\(|(! )E|W|F<i>:|(\):))|:.+)$RRE=/F=\1/L=\4/C=\6/M=\7XTR=/X=F/FP=B/FS=^File: (<p>)$/FR=//F=\0
+PGM=Zilog Z8 AssemblerSRE=^(asm)|((<p>): (<i>)): (.#)$RRE=/F=\2/L=\5/M=\6
+PGM=Zortech C++
+PGM=Zortech C++ 2.0
+PGM=Zortech C++ 3.0EMAC=ERRMACS^ErrMicrosoft
+XBase++ Compiler
+
+  PGM=XBase++ Compiler
+  SRE=^(<p>)\((<i>):<i>\) : ((error)|(warning): .@)$
+  RRE=/F=\0/L=\3/M=\4
+  XTR=
+
+d:\arnew\x_out1.prg(1:0) : error: XBT0507E: Preprocessor: Include file not found sunrise.ch
+d:\arnew\x_out1.prg(39:0) : error: Syntax Error
+d:\arnew\x_out1.prg(109:0) : warning: Function xScrnovl does not end with RETURN
+
+Perl Compiler
+
+  PGM=Perl Compiler
+  SRE=^(.@) at (<p>) line (<i>)[.,](.@)$
+  RRE=/F=\1/L=\4/M=\0\5
+  XTR=/X=M+/MP=D1/MS=^(<b1>\(.@\))$/MR=//M=\0
+
+Name "main::range" used only once: possible typo at C:\Perl\eg\excel1.pl line 33.
+Name "main::chart" used only once: possible typo at C:\Perl\eg\excel1.pl line 34.
+Can't modify constant item in scalar assignment at C:\Perl\eg\excel1.pl line 22, near "$!;"
+syntax error at C:\Perl\eg\excel1.pl line 24, near "} :"
+Can't modify constant item in addition at C:\Perl\eg\excel2.pl line 73, near "10)
+"
+
+Scalar found where operator expected at U:\perl\PL_SCR~1\plates.pl line 47, near "/~/ $inputline"
+  (Missing operator before  $inputline?)
+
+syntax error at U:\perl\PL_SCR~1\plates.pl line 47, near "/~/ $inputline"
+Scalar value @parts[0] better written as $parts[0] at U:\perl\PL_SCR~1\plates.pl line 55.
+Execution of U:\perl\PL_SCR~1\plates.pl aborted due to compilation errors.
+
+Lahey Fortran 90 Compiler
+
+  PGM=Lahey Fortran 90 Compiler
+  SRE=^((FATAL)|(WARNING) -- .@)$
+  RRE=/M=\0
+  XTR=/X=FLC/FP=U/FS=^Line (<i>), file (<p>)$/FR=//L=\0//F=\1/CP=U/CS=^(<b0>\|)$/CR=//C=\0
+
+Lahey Fortran 90 Compiler Release 4.00a  S/N: F9359291
+Copyright (C) 1994-1997 Lahey Computer Systems.  All rights reserved.
+Copyright (C) 1985-1997 Intel Corp.  All rights reserved.
+Registered to:	Charles W. Leggette
+		Leggette Actuaries,Inc.
+Compiling file D:\Src\Mew32\Compiler\test4dan.for.
+Compiling program unit TEST4DAN at line 1.
+Line 3, file D:\Src\Mew32\Compiler\test4dan.for
+	primt *,'Hello dan'
+	   |
+FATAL -- Syntax error.
+
+Line 4, file D:\Src\Mew32\Compiler\test4dan.for
+	integer*4 x
+	          |
+WARNING -- INTEGER scalar (X) is never used.
+
+Line 5, file D:\Src\Mew32\Compiler\test4dan.for
+	double www=3
+	|
+WARNING -- ILLEGAL scalar (DOUBLEWWW) is never used.
+FATAL -- (DOUBLEWWW) does not appear in a type statement.
+
+Line 6, file D:\Src\Mew32\Compiler\test4dan.for
+	do i=1,
+	   |
+FATAL -- DO variable must be a named scalar variable of type INTEGER, default
+REAL, or double precision REAL (see "DO Construct" in the Lahey Fortran 90
+Language Reference).
+FATAL -- (I) does not appear in a type statement.
+
+Compiling program unit SSS at line 11.
+Line 12, file D:\Src\Mew32\Compiler\test4dan.for
+	double d
+	       |
+FATAL -- Syntax error.
+
+Line 16, file D:\Src\Mew32\Compiler\test4dan.for
+	if (d.eq.i) then
+	    |
+WARNING -- Floating-point comparisons for equality may produce inconsistent
+results.
+
+Encountered 5 errors, 3 warnings in file D:\Src\Mew32\Compiler\test4dan.for.
+
+Imagecraft HC6811 Compiler
+
+  PGM=Imagecraft HC6811 Compiler
+  SRE=^!E (<p>)\((<i>)\): (.#)$
+  RRE=/F=\0/L=\3/M=\4
+  XTR=
+
+!E foo.c(2): undeclared identifier `SCIMAXBUF'
+!E foo.c(2): integer expression must be constant
+!E foo.c(6): warning: missing return value
+
+UniBench COBOL
+
+	PGM=UniBench COBOL
+	SRE=^(<p>)<b1>.@ERR <i>: (.@)$
+	RRE=/F=\0/M=\3
+	XTR=/X=L/LP=U1/LS=^(<i>).@$/LR=//L=\0
+
+600080     05  MASK-ACCOUNT-NO-R REDEFINES MASK-ACCOUNT-NO.
+D:\$$$\$LIBS\LIBGEN.ORG                      01203 43 ERR 230: Illegal redefined item length
+600162     05  MASK-ACCOUNT-NO-RR REDEFINES MASK-ACCOUNT-NO
+D:\$$$\$LIBS\LIBGEN.ORG                      01212 44 ERR 230: Illegal redefined item length
+600380   03  MASK-OUT-R1 REDEFINES MASK-OUT.
+D:\$$$\$LIBS\LIBGEN.ORG                      01235 35 ERR 230: Illegal redefined item length
+600492   03  MASK-OUT-R2 REDEFINES MASK-OUT.
+D:\$$$\$LIBS\LIBGEN.ORG                      01255 35 ERR 230: Illegal redefined item length
+PL/B Compiler
+
+	PGM=PL/B Compiler
+	SRE=^((.@\*)ERROR\*)|(Undefined execution label: .@)$
+	RRE=/C=\1/CO=-39/M=\2
+	XTR=/X=LM+/LP=U1/LS=^<b0>(<i>)\..@$/LR=//L=\0/MP=D1/MS=^(.@\.)$/MR=//M=\0
+
+
+
+PAGE    1      C:\PLBWIN\WORK\SK1.PLS                                                                         11-19-97 20:35:46
+
+
+PL/B COMPILER   Version 8.1H   15 Oct 97
+COMMAND LINE WAS: PLBCMP C:\PLBWIN\WORK\SK1,,c:\plbwin\work\meerr.tmp -ZGpe""
+
+   40.                                AVOPENQ  FORM      6        6      OPEN ORDERS         172-177
+                                                          *ERROR*
+Duplicate definition of label on this statement.
+   65.                                $N2            FORM           a2
+                                                                     *ERROR*
+Invalid numeric literal format.
+   81.    INCLUDE  A: SKAVINQ2.PLF
+   84.    INCLUDE  B: SKAVINQ4.PLF
+   90.    1                                          ADD            x"1",DataListRecNo
+                                                                      *ERROR*
+Invalid OPERAND: Undefined variable.
+                                                                      *ERROR*
+Prepostion or comma expected.
+Undefined execution label: XNEXT_STYLE
+Undefined execution label: XGOTSTYLE
+
+   Output: SK1.PLC
+       295 LINES;      6 ERRORS;      0 WARNINGS;  Start/Stop: 20:35:46 20:35:47
+  00001498 DATA;  0000035C  CODE;   SYMBOL TABLE USAGE:  UDA:   0% EXE:   0%
+HUGO Compiler
+
+	PGM=HUGO Compiler
+	SRE=^(<p>)\((<i>)\) (.#)$
+	RRE=/F=\0/L=\3/M=\4
+	XTR=
+
+HUGO COMPILER v2.4b by Kent Tessman (c) 1995-1997
+The General Coffee Company Film Productions
+Compiling   132 lines of C:\HUGOPROG\VERBSTUB.G
+Compiling   376 lines of C:\HUGOPROG\GRAMMAR.G
+Compiling    12 lines of STDVERBS.G
+Compiling  1997 lines of C:\HUGOPROG\OBJLIB.H
+Compiling   164 lines of C:\HUGOPROG\VERBSTUB.H
+Compiling  5288 lines of C:\HUGOPROG\HUGOLIB.H
+Compiling   482 lines of STDSTUFF.HH
+Compiling   130 lines of TIERMESS.HH
+Compiling  2133 lines of WRLDTIER.HUG
+
+WRLDTIER.HUG(315) object connectingroom1:  Error:  Syntax error:  anteroom
+WRLDTIER.HUG(329) object connectingroom2:  Error:  Syntax error:  anteroom
+
+===============================================================================
+HUGO COMPILER v2.4 STATISTICS FOR:  WRLDTIER.HUG
+===============================================================================
+Total lines compiled:  10714
+
+Objects:      155 (maximum  1024)      Routines:   178 (maximum   320)
+Attributes:    42 (maximum   128)      Events:       4 (maximum   256)
+Properties:    61 (maximum   254)      Labels:       8 (maximum   256)
+Aliases:       23 (maximum   256)      Globals:     73 (maximum   240)
+Constants:     62 (maximum   256)      Arrays:       7 (maximum   256)
+
+Words in dictionary:   556    Special words:    27    Verbs:    91
+
+Object file:  WRLDTIER.HEX (81727 bytes)
+List file:    WRLDTIER.LST
+
+Elapsed compile time:  2 seconds
+
+ERRORS:  2
+===============================================================================
+
+Linker
+	PGM=Linker
+	SRE=^\*\*\*(.#UNRESOLVED.#)$
+	RRE=/M=\0
+	XTR=/X=M+/MP=D1/MS=^.#SYMBOL(.#)$/MR=//M=\0
+
+*** WARNING 1: UNRESOLVED EXTERNAL SYMBOL
+  SYMBOL:  KBINTRHAND
+  MODULE:  HWTIMERS.OBJ (HWTIMERS)
+
+Motorola DSP56000 Assembler
+
+	PGM=Motorola DSP56000 Assembler
+	SRE=^\*# <i> \[(<p>) (<i>)\]: (.#)$
+	RRE=/F=\0/L=\3/M=\4
+	XTR=
+
+
+C:\DEVELOP\DAGAR\56KTEST\ALTPROT2>REM - Assemble the program
+
+C:\DEVELOP\DAGAR\56KTEST\ALTPROT2>asm56000 -b -l -v C:\DEVELOP\DAGAR\56KTEST\ALTPROT2\TEMP
+Motorola DSP56000 Assembler  Version 6.1.0
+Copyright Motorola, Inc. 1987-1996.  All rights reserved.
+ASM56000: Beginning pass 1
+ASM56000: Opening source file C:\DEVELOP\DAGAR\56KTEST\ALTPROT2\TEMP
+ASM56000: Beginning pass 2
+ASM56000: Opening source file C:\DEVELOP\DAGAR\56KTEST\ALTPROT2\TEMP
+**** 23 [E:\SRC\MEW\USER\COMPILER\ASM56K.asm 23]: ERROR --- Unrecognized mnemonic: ERROR
+**** 23 [C:\DEVELOP\DAGAR\56KTEST\ALTPROT2\TEMP.asm 23]: ERROR --- Unrecognized mnemonic: ERROR
+
+C:\DEVELOP\DAGAR\56KTEST\ALTPROT2>REM - Link the program
+
+C:\DEVELOP\DAGAR\56KTEST\ALTPROT2>dsplnk -m C:\DEVELOP\DAGAR\56KTEST\ALTPROT2\TEMP
+Motorola DSP Linker  Version 6.1.0
+(C) Copyright Motorola, Inc. 1987-1996.  All rights reserved.
+DSPLNK: Cannot open object file: C:\DEVELOP\DAGAR\56KTEST\ALTPROT2\TEMP.cln
+
+C:\DEVELOP\DAGAR\56KTEST\ALTPROT2>REM - Create Motorola S-Record Byte-wise output file
+
+C:\DEVELOP\DAGAR\56KTEST\ALTPROT2>srec -b C:\DEVELOP\DAGAR\56KTEST\ALTPROT2\TEMP
+Motorola DSP S-Record Conversion Utility  Version 6.1
+(C) Copyright Motorola, Inc. 1987-1996.  All rights reserved.
+
+C:\DEVELOP\DAGAR\56KTEST\ALTPROT2>
+
+Ada Compiler
+
+	PGM=Ada Compiler
+	SRE=^<b0><i><b1>\*+(.#)$
+	RRE=/M=\0
+	XTR=/X=FL/FP=U/FS=^Compiling (<p>) into(.#)$/FR=//F=\0/LP=U/LS=^<b1>(<i>)<b1>[^*]+$/LR=//L=\0
+
+      ********************EXAMPLE ERROR LISTING FOLLOWS*******************
+Compiling D:\SRC\CODE\ADA\TAGS.ADA into library J:\ATP\SS\TCSS\SW\ADA_LIB\H53\CODETEST\DENVER
+Phase 1  Phase 2  Phase 3
+Unit  2  Phase 2  Phase 3  Phase 4  Phase 5  Phase 6  Phase 7  Phase 8
+Unit  3  Phase 2  Phase 3
+Unit  4  Phase 2  Listing
+       51             Data_Bytes   : DATA_TYPE;
+                                     <---1--->
+ 1   **IDE No declaration having this name is visible at this point - RM 8.3.
+
+       55     Empty_HDLC_Frame : constant HDLC_FRAME_TYPE
+                                          <------1------>
+ 1   **IDE The declaration of this item contained an error. It cannot be fully identified.
+
+       65     Msg_Data      : DDCU_Type.DATA_ARRAY_TYPE;
+                                        <------1------>
+ 1   **IDE No legal identifier can be referenced by the prefix given for this selected name - RM 4.1.3.
+
+      115                 DDCU_Type.Params_Valid := FALSE;
+                                    <----1----->
+ 1   **IDE No legal identifier can be referenced by the prefix given for this selected name - RM 4.1.3.
+
+      119                 Common.Params_Valid := TRUE
+                                 <----2----->       1
+ 1   **SYN ";" is inserted after "TRUE".
+
+ 2   **IDE No legal identifier can be referenced by the prefix given for this selected name - RM 4.1.3.
+
+      134                 DDCU_Type.LEDs_States(Name) := Status;
+                                    <----1---->
+ 1   **IDE No legal identifier can be referenced by the prefix given for this selected name - RM 4.1.3.
+
+      137     function Get_LEDs return Common.LEDS_TYPE
+                       <--1--->
+ 1   **SEM A return statement containing a return value is missing in the function body GET_LEDS - RM 6.5 (1).
+
+      139             return DDCU_Type.LEDs_States;
+                                       <----1---->
+ 1   **IDE No legal identifier can be referenced by the prefix given for this selected name - RM 4.1.3.
+
+      153 procedure Get_Msg_To_DDCU (Msg     : out DDCU_Type.DDCU_MSG_TYPE;
+                    <------1------>
+ 1  ***CTX The unit to be compiled is not a known subunit of DDCU.
+
+10 errors detected. No warnings issued. Compilation failed.
+     ***********************END OF EXAMPLE ERROR LISTING*******************
+
+2500 AD
+
+	PGM=2500 AD
+	SRE=^<b0>\*@ @(<p>) : Line \#@[ \t]@(<i>)[ :\*]*(.@)$
+	RRE=/F=\0/L=\3/M=\4
+	XTR=/X=M/MP=D1/MS=^<b1>(\*+ .+)$/MR=//M=\0
+
+  454  0006   0C 00 04                                brset   6,tcs,rti         ;TEST FOR realtime interrupt
+        ***** timer.asm : Line 53 *****
+        ***** UNDEFINED SYMBOL *****
+  455  0009                                           brse   7,tcsr,to          ;TEST FOR timer overflow
+        ***** timer.asm : Line 54 *****
+        ***** ILLEGAL MNEMONIC *****
+  466  0015                                           ta     cop
+        ***** timer.asm : Line 65 *****
+        ***** ILLEGAL MNEMONIC *****
+  467  0015   3C 49                                   inc                  ;INCREMENT COUNTER
+        ***** timer.asm : Line 66 *****
+        ***** SYNTAX ERROR *****
+
+D:\TMP\LOP.c : Line #    49 : Undefined Symbol -> l_temp_long_2
+D:\TMP\LOP.c : Line #    49 : Syntax Error
+D:\TMP\LOP.c : Line #    51 : Incorrect # of Function Arguments
+D:\TMP\LOP.c : Line #    58 : Multiple Defined Symbol -> b
+D:\TMP\LOP.c : Line #    59 : Warning : 'b' Hasn't Been Assigned a Value
+D:\TMP\LOP.c : Line #    60 : Warning : 'b' Hasn't Been Assigned a Value
+D:\TMP\LOP.c : Line #    61 : Warning : 'b' Hasn't Been Assigned a Value
+D:\TMP\LOP.c : Line #    63 : Syntax Error
+D:\TMP\LOP.c : Errors : 8  Warnings : 3
+2500 AD 68000
+
+	PGM=2500 AD 68000
+	SRE=^<b0>\*@ @(<p>) : Line \#@[ \t]@(<i>)[ :\*]*(.@)$
+	RRE=/F=\0/L=\3/M=\4
+	XTR=/X=M/MP=D1/MS=^<b1>(\*+ .+)$/MR=//M=\0
+
+  454  0006   0C 00 04                                brset   6,tcs,rti         ;TEST FOR realtime interrupt
+        ***** timer.asm : Line 53 *****
+        ***** UNDEFINED SYMBOL *****
+  455  0009                                           brse   7,tcsr,to          ;TEST FOR timer overflow
+        ***** timer.asm : Line 54 *****
+        ***** ILLEGAL MNEMONIC *****
+  466  0015                                           ta     cop
+        ***** timer.asm : Line 65 *****
+        ***** ILLEGAL MNEMONIC *****
+  467  0015   3C 49                                   inc                  ;INCREMENT COUNTER
+        ***** timer.asm : Line 66 *****
+        ***** SYNTAX ERROR *****
+2500 AD Assembler
+
+	PGM=2500 AD Assembler
+	SRE=^<b0>\*@ @(<p>) : Line \#@[ \t]@(<i>)[ :\*]*(.@)$
+	RRE=/F=\0/L=\3/M=\4
+	XTR=/X=M/MP=D1/MS=^<b1>(\*+ .+)$/MR=//M=\0
+
+  454  0006   0C 00 04                                brset   6,tcs,rti         ;TEST FOR realtime interrupt
+        ***** timer.asm : Line 53 *****
+        ***** UNDEFINED SYMBOL *****
+  455  0009                                           brse   7,tcsr,to          ;TEST FOR timer overflow
+        ***** timer.asm : Line 54 *****
+        ***** ILLEGAL MNEMONIC *****
+  466  0015                                           ta     cop
+        ***** timer.asm : Line 65 *****
+        ***** ILLEGAL MNEMONIC *****
+  467  0015   3C 49                                   inc                  ;INCREMENT COUNTER
+        ***** timer.asm : Line 66 *****
+        ***** SYNTAX ERROR *****
+2500 AD C
+
+	PGM=2500 AD C
+	SRE=^<b0>\*@ @(<p>) : Line \#@[ \t]@(<i>)[ :\*]*(.@)$
+	RRE=/F=\0/L=\3/M=\4
+	XTR=/X=M/MP=D1/MS=^<b1>(\*+ .+)$/MR=//M=\0
+
+D:\TMP\LOP.c : Line #    49 : Undefined Symbol -> l_temp_long_2
+D:\TMP\LOP.c : Line #    49 : Syntax Error
+D:\TMP\LOP.c : Line #    51 : Incorrect # of Function Arguments
+D:\TMP\LOP.c : Line #    58 : Multiple Defined Symbol -> b
+D:\TMP\LOP.c : Line #    59 : Warning : 'b' Hasn't Been Assigned a Value
+D:\TMP\LOP.c : Line #    60 : Warning : 'b' Hasn't Been Assigned a Value
+D:\TMP\LOP.c : Line #    61 : Warning : 'b' Hasn't Been Assigned a Value
+D:\TMP\LOP.c : Line #    63 : Syntax Error
+D:\TMP\LOP.c : Errors : 8  Warnings : 3
+AcuCOBOL
+
+	PGM=AcuCOBOL
+	SRE=^(<p>),<b0>line (<i>): (.@)$
+	RRE=/F=\0/L=\3/M=\4
+	XTR=
+
+CALC3.CBL, line 4: PROCEDURE expected, SS found
+CALC3.CBL, line 4: Warning: '.' expected, SS found
+CALC3.CBL, line 4: Warning: '.' expected, DATE-WRITTEN found
+CALC3.CBL, line 4: Warning: Area A should be blank
+CALC3.CBL, line 4: Verb expected, DATE-WRITTEN found
+CALC3.CBL, line 4: Verb expected, 25-JUN-1989 found
+CALC3.CBL, line 5: Verb expected, 03-FEB-1991 found
+CALC3.CBL, line 6: Verb expected, 29-NOV-1995 found
+CALC3.CBL, line 33: Can't recover from earlier error, Good bye!
+CALC3.CBL, line 33: Compilation aborted
+AMD_HIGHC29K
+
+	PGM=AMD_HIGHC29K
+	EMAC=ERRMACS^ErrAMD_HighC29K
+	SRE=
+	RRE=
+	XTR=
+
+E "src\command.c",L259/C4:	(syntactic)  unexpected symbol:'}'
+REPAIR:   ';' was inserted before '}'@"src\command.c",L259/C4
+1 user error   No warnings
+E "src\command.c",L346/C24:	"JUNK"
+|    Type "char[5]" is not assignment compatible with type "BBOX*".
+E "src\command.c",L370/C12:	rear_view_mirror: Identifier is undeclared.
+E "src\command.c",L372/C19:	rear_view_mirror: Identifier is undeclared.
+w "src\command.c",L549/C5:	disable_ints: Function called but not defined.
+w "src\command.c",L556/C5:	enable_ints: Function called but not defined.
+w "src\command.c",L1483/C7:	abs: Function called but not defined.
+3 user errors   3 warnings
+w "src\testmem.c",L570/C9:	SHARED_BASE: Previous definition of macro superseded
+|    (defined at "game.pro",L42/C9).
+w "src\testmem.c",L571/C9:	SHARED_TOP: Previous definition of macro superseded
+|    (defined at "game.pro",L43/C9).
+w "src\testmem.c",L80: Variable "index" is never referenced.
+
+E ".\include/command.h",L130/C5:	(syntactic)  unexpected symbol:'int'
+REPAIR:   Member_list-nnt47@".\include/command.h",L129/C5 up to but not including 'int'@".\include/command.h",L130/C5 was replaced with '_Bound'
+1 user error   No warnings
+
+E ".\include/ioprocs.h",L450/C1:	(syntactic)  unexpected symbol:'}'
+REPAIR:   ';' was inserted before '}'@".\include/ioprocs.h",L450/C1
+1 user error   No warnings
+ARM C Compiler
+
+	PGM=ARM C Compiler
+  SRE=^"(<p>)", line (<i>): ((Error)|(Warning)|(Serious error):.(.+))$
+  RRE=/F=\0/L=\3/M=\4
+	XTR=
+
+Microsoft (R) Program Maintenance Utility   Version 1.61.6038
+Copyright (C) Microsoft Corp 1988-1996. All rights reserved.
+
+   d:\arm211\bin\armcc -fc -apcs 3/32bit/noswst/nofp/softfp -li -fff -c -g
+ -processor ARM7TM -arch 4T -fv -ffa -zps1 -o obj\NVMCTRLR.o .\NVMCTRLR.C
+"nvmctrlr.h", line 42: Warning: ANSI C forbids bit field type 'unsigned char'
+"nvmctrlr.h", line 43: Warning: ANSI C forbids bit field type 'unsigned char'
+"NVMCTRLR.C", line 1291: Warning: implicit cast from (void *), C++ forbids
+"NVMCTRLR.C", line 1444: Error: undeclared name, inventing 'extern int inty'
+"NVMCTRLR.C", line 1444: Warning: no side effect in void context: <variable>
+"NVMCTRLR.C", line 1444: Serious error: expected ';' after command - inserted before 'a'
+"NVMCTRLR.C", line 1444: Error: undeclared name, inventing 'extern int a'
+"NVMCTRLR.C", line 1444: Warning: no side effect in void context: <variable>
+"NVMCTRLR.C", line 1454: Serious error: expected ';' after command - inserted before 'if'
+"NVMCTRLR.C", line 1464: Warning: variable 'a' declared but not used
+"NVMCTRLR.C", line 1464: Warning: variable 'inty' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'SerialPortConstructor' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'NVMControllerConstructor' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'fmod' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'floor' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function '__d_abs' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'fabs' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'ceil' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'sqrt' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'pow' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'modf' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'log10' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'log' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'ldexp' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'frexp' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'exp' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'tanh' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'sinh' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'cosh' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'tan' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function '__d_cos' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function '__d_sin' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'sin' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'cos' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'atan2' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function '__d_atan' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'atan' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'asin' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function 'acos' declared but not used
+"NVMCTRLR.C", line 1464: Warning: variable '__huge_val' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function '___assert' declared but not used
+"NVMCTRLR.C", line 1464: Warning: function '_word' declared but not used
+NVMCTRLR.C: 38 warnings (+ 12 suppressed), 2 errors, 2 serious errors
+NMAKE : fatal error U1077: 'd:\arm211\bin\armcc' : return code '0x1'
+Stop.
+
+"testex.c", line 133: Warning: extern 'asdf' not declared in header
+"testex.c", line 133: Error: declaration lacks type/storage-class (assuming 'int'): 'asdf'
+"testex.c", line 133: Error: expected ';' or ',' - inserted ';' before 'typedef'
+"testex.c", line 249: Warning: extern 's_displayTestHeader' not declared in header
+"testex.c", line 367: Warning: extern 's_displayFaults' not declared in header
+"testex.c", line 390: Warning: implicit cast from (void *), C++ forbids
+"testex.c", line 482: Warning: extern 's_displayLoopDescription' not declared in header
+"testex.c", line 643: Warning: extern 's_getGroupNumber' not declared in header
+"testex.c", line 748: Warning: extern 's_checkScreenPosition' not declared in header
+"testex.c", line 1236: Warning: extern 's_updateBoardInfo' not declared in header
+"testex.c", line 1296: Warning: extern 's_openSubComponent' not declared in header
+"testex.c", line 1359: Warning: extern 's_closeSubComponent' not declared in header
+"testex.c", line 1723: Warning: extern 's_openGroup' not declared in header
+"testex.c", line 1787: Warning: extern 's_closeGroup' not declared in header
+"testex.c", line 1841: Warning: extern 's_closeBoard' not declared in header
+"testex.c", line 1911: Warning: extern 's_openBoard' not declared in header
+"testex.c", line 2219: Warning: extern 's_changeSubComponent' not declared in header
+"testex.c", line 2278: Warning: extern 's_changeComponent' not declared in header
+"testex.c", line 2359: Warning: extern 's_changeTest' not declared in header
+"testex.c", line 2460: Warning: extern 's_changeGroup' not declared in header
+"testex.c", line 2531: Warning: extern 's_changeBoard' not declared in header
+"testex.c", line 2593: Warning: extern 's_getNextBoard' not declared in header
+"testex.c", line 2707: Warning: extern 's_executeLoops' not declared in header
+"testex.c", line 2831: Warning: extern 's_executeGroup' not declared in header
+"testex.c", line 3025: Warning: unused earlier static declaration of 's_executeTester'
+"testex.c", line 3500: Warning: implicit narrowing cast: <function argument>
+"testex.c", line 3885: Warning: static s_execTestPhase declared but not used
+testex.c: 25 warnings, 2 errors, 0 serious errors
+
+ASM51
+
+	PGM=ASM51
+	EMAC=ERRMACS^Err_Intel
+	SRE=
+	RRE=
+	XTR=
+
+ASPECT
+
+	PGM=ASPECT
+	SRE=^((Error)|(Warning) C<i>) Line (<i>): (.+)$
+	RRE=/L=\3/M=\0 \4
+	XTR=/X=F/FP=B/FS=^(<p>):$/FR=//F=\0
+
+ASPECT (tm) Compiler Version 1.0
+Copyright (C) 1990 DATASTORM TECHNOLOGIES, INC.  All rights reserved.
+
+REMOTE.ASP:
+Error C023 Line 28: Invalid string constant (quotes missing) ==> Error
+
+ARRAY.ASP:
+Error C006 Line 243: Missing token Warning
+
+REMOTE.ASP:
+Error C006 Line 30: Missing token
+Error C006 Line 35: Missing token
+Error C002 Line 42: Unexpected token ==> 1
+Error C021 Line 44: Invalid numeric variable or constant ==> 3
+Error C023 Line 46: Invalid string constant (quotes missing) ==> .
+Error C034 Line 56: Invalid expression token ==> THEN
+Error C006 Line 58: Missing token
+Error C020 Line 65: Invalid command or expression token ==> Error sending file to remote
+Error C021 Line 68: Invalid numeric variable or constant ==> 10000000
+Error C003 Line 77: Unexpected command ==> ELSE
+Error C021 Line 79: Invalid numeric variable or constant ==> 0J
+Error C014 Line 79: Missing ENDPROC command
+Warning C203 Line 79: Unreferenced local variable ==> TEST1
+Warning C203 Line 79: Unreferenced local variable ==> TEST2
+Error C015 Line 79: Missing procedure MAIN
+Alsys ADA
+
+	PGM=Alsys ADA
+	ACMAC=COMPILE^PostCmpEmptyFile
+	SRE=
+	RRE=
+	XTR=
+
+Alsys ADA 4.x
+
+	PGM=Alsys ADA 4.x
+	ACMAC=COMPILE^PostCmpEmptyFile
+	SRE=
+	RRE=
+	XTR=
+
+Archimedes 8051 C
+
+	PGM=Archimedes 8051 C
+  SRE=^("(<p>)",(<i>).(.+))|((Error)|(Warning)\[.+\]:.(.+))$
+  RRE=/F=\1/L=\4/M=\5\6
+  XTR=
+
+x//  Filename:   CEPA2.C         Copyright 1994     K & N Co.
+^
+"c:\aei\cepa2\cepa2.c",1  Warning[14]: Type specifier missing; assumed "int"
+
+MEMORY_ATTRIBUTE void *memcpy(void *s1, const void *s2, size_t n);
+----------------^
+"c:\iar\string.h",32  Error[44]: ';' expected
+
+    do ClrBusyLED ();
+-----------------^
+"c:\aei\cepa2\cepa2.c",14  Warning[23]: Undeclared function 'ClrBusyLED'; assumed "extern" "int"
+
+    map_regs (0);               //  Map internal RAM & registers to page zero;
+------------^
+"c:\aei\cepa2\cepa2.c",20  Warning[23]: Undeclared function 'map_regs'; assumed "extern" "int"
+
+    OPTION = CME + 3;           //  Enable Clock Monitor; Set max COP timeout;
+----------^
+"c:\aei\cepa2\cepa2.c",21  Error[100]: Undeclared identifier: 'OPTION'
+
+    OPTION = CME + 3;           //  Enable Clock Monitor; Set max COP timeout;
+----------------^
+"c:\aei\cepa2\cepa2.c",21  Error[100]: Undeclared identifier: 'CME'
+
+    TMSK2 = PR10;               //  Set prescaler for ~8 (8.6805+) usec per timer tic
+---------^
+"c:\aei\cepa2\cepa2.c",22  Error[100]: Undeclared identifier: 'TMSK2'
+
+    TMSK2 = PR10;               //  Set prescaler for ~8 (8.6805+) usec per timer tic
+----------------^
+"c:\aei\cepa2\cepa2.c",22  Error[100]: Undeclared identifier: 'PR10'
+
+#if DEMO
+-------^
+"c:\aei\cepa2\cepa2.c",25  Warning[5]: Undefined symbol 'DEMO' in #if or #elif; assumed zero
+
+    BAR     *pBar;
+-------^
+"c:\aei\cepa2\cepa2.c",42  Error[100]: Undeclared identifier: 'BAR'
+
+    BAR     *pBar;
+-----------------^
+"c:\aei\cepa2\cepa2.c",42  Error[100]: Undeclared identifier: 'pBar'
+
+    ubyte   n;
+------------^
+"c:\aei\cepa2\cepa2.c",43  Error[30]: Identifier 'n' unexpected
+
+    DDRD = 0x0F;                //  PORTD bits 0-3 are outputs (except RxD);
+--------^
+"c:\aei\cepa2\cepa2.c",45  Error[100]: Undeclared identifier: 'DDRD'
+
+    PORTD |= 3;                 //  Set PD0-1 hi when Rx/Tx not enabled;
+---------^
+"c:\aei\cepa2\cepa2.c",46  Error[100]: Undeclared identifier: 'PORTD'
+
+    TCTL2 = 0x14;               //  Detect rising edges on IC1 & IC2
+---------^
+"c:\aei\cepa2\cepa2.c",47  Error[100]: Undeclared identifier: 'TCTL2'
+
+    RunRelay (0);
+------------^
+"c:\aei\cepa2\cepa2.c",49  Warning[23]: Undeclared function 'RunRelay'; assumed "extern" "int"
+
+    validate_setup ();
+------------------^
+"c:\aei\cepa2\cepa2.c",50  Warning[23]: Undeclared function 'validate_setup'; assumed "extern" "int"
+
+    StitchReload = ONE_RACK;
+----------------^
+"c:\aei\cepa2\cepa2.c",51  Error[100]: Undeclared identifier: 'StitchReload'
+
+    StitchReload = ONE_RACK;
+---------------------------^
+"c:\aei\cepa2\cepa2.c",51  Error[100]: Undeclared identifier: 'ONE_RACK'
+
+    for ( n=4 ; n-- ; ) {
+-----------^
+"c:\aei\cepa2\cepa2.c",53  Error[100]: Undeclared identifier: 'n'
+
+        pBar = Bar + n;
+------------------^
+"c:\aei\cepa2\cepa2.c",54  Error[100]: Undeclared identifier: 'Bar'
+
+        pBar->enable = bit (n+4);
+--------------------------^
+"c:\aei\cepa2\cepa2.c",55  Warning[23]: Undeclared function 'bit'; assumed "extern" "int"
+
+        pBar->alarm = FALSE;
+---------------------------^
+"c:\aei\cepa2\cepa2.c",57  Error[100]: Undeclared identifier: 'FALSE'
+
+        pBar->no_data = TRUE;
+----------------------------^
+"c:\aei\cepa2\cepa2.c",58  Error[100]: Undeclared identifier: 'TRUE'
+
+    #if DEMO
+-----------^
+"c:\aei\cepa2\cepa2.c",63  Warning[5]: Undefined symbol 'DEMO' in #if or #elif; assumed zero
+
+    task_begin (&DebounceTask);
+--------------^
+"c:\aei\cepa2\cepa2.c",72  Warning[23]: Undeclared function 'task_begin'; assumed "extern" "int"
+
+    task_begin (&DebounceTask);
+-----------------------------^
+"c:\aei\cepa2\cepa2.c",72  Error[100]: Undeclared identifier: 'DebounceTask'
+
+    task_begin (&DisplayTask);
+----------------------------^
+"c:\aei\cepa2\cepa2.c",73  Error[100]: Undeclared identifier: 'DisplayTask'
+
+    task_begin (&KeypadTask);
+---------------------------^
+"c:\aei\cepa2\cepa2.c",74  Error[100]: Undeclared identifier: 'KeypadTask'
+
+    task_begin (&RunnerTask);
+---------------------------^
+"c:\aei\cepa2\cepa2.c",75  Error[100]: Undeclared identifier: 'RunnerTask'
+
+    check_host ();
+--------------^
+"c:\aei\cepa2\cepa2.c",76  Warning[23]: Undeclared function 'check_host'; assumed "extern" "int"
+
+    #if !DEMO
+------------^
+"c:\aei\cepa2\cepa2.c",78  Warning[5]: Undefined symbol 'DEMO' in #if or #elif; assumed zero
+
+    task_begin (&ControlTask);
+----------------------------^
+"c:\aei\cepa2\cepa2.c",79  Error[100]: Undeclared identifier: 'ControlTask'
+
+    mainshaft ();
+-------------^
+"c:\aei\cepa2\cepa2.c",80  Warning[23]: Undeclared function 'mainshaft'; assumed "extern" "int"
+
+^(<q>,<i><b1>(Error)|(Warning)\[<i>\]:)|(Error in)|(Error\[<i>\])|(Errors:<b1>(<i>)|(none))|(Fatal!)
+
+Archimedes Z80 Assembler
+
+	PGM=Archimedes Z80 Assembler
+  SRE=^("(<p>)",(<i>).(.+))|((Error)|(Warning)\[.+\]:.(.+))$
+  RRE=/F=\1/L=\4/M=\5\6
+  XTR=
+
+      Archimedes Z80/64180 Assembler V1.96/MD2
+      (c) Copyright Archimedes Software Inc. 1988
+
+
+    Errors:  None          ##########
+    Bytes:   2066          # manual #
+    CRC:     50B8          ##########
+
+
+
+
+
+      Archimedes Z80/64180 Assembler V1.96/MD2
+      (c) Copyright Archimedes Software Inc. 1988
+
+Could not open "hello.inc"   code: 10
+Error in 6: No such file
+$hello.inc
+^
+
+    End of pass 1
+Could not open "hello.inc"   code: 10
+Error in 6: No such file
+$hello.inc
+^
+
+    Errors:  2             #########
+    Bytes:   0             # error #
+    CRC:     BEFA          #########
+
+
+
+
+
+
+
+
+      Archimedes Z80/64180 Assembler V1.96/MD2
+      (c) Copyright Archimedes Software Inc. 1988
+
+Error in 3: Invalid instruction
+                error.S01                     ;
+                ^
+Error in 25: Syntax error
+        BIT , A
+            ^
+Error in 49: Missing END-statement
+
+^
+
+    End of pass 1
+Error in 8: Undefined label: errkey
+                PUBLIC  rdchr,getchar,getc, errkey
+                                            ^
+Error in 23: Undefined label: STAT1
+        IN0 A,(STAT1)   ;CHECK BUFFER STATUS
+               ^
+Error in 38: Undefined label: STAT1
+        IN0 A,(STAT1)
+               ^
+
+    Errors:  6             #########
+    Bytes:   32            # error #
+    CRC:     97B5          #########
+
+
+
+
+
+
+         Archimedes Z80/64180 C-Compiler V2.22B/MD2
+       (c) Copyright Archimedes Software Inc. 1988
+
+Errors: none
+Warnings: none
+Code size: 22
+
+
+
+
+
+         Archimedes Z80/64180 C-Compiler V2.22B/MD2
+       (c) Copyright Archimedes Software Inc. 1988
+"error.c",7  Error[2]: Failed to open #include file 'stdio.h'
+
+Fatal! Execution terminated...
+
+
+
+
+
+         Archimedes Z80/64180 C-Compiler V2.22B/MD2
+       (c) Copyright Archimedes Software Inc. 1988
+"error.c",30  Error[100]: Undeclared identifier: 'MEM_BASE'
+"error.c",34  Error[100]: Undeclared identifier: 'c'
+
+Errors: 2
+Warnings: none
+
+
+
+
+
+         Archimedes Z80/64180 C-Compiler V2.22B/MD2
+       (c) Copyright Archimedes Software Inc. 1988
+"error.c",34  Error[100]: Undeclared identifier: 'g'
+"error.c",38  Error[130]: Incompatible operands of '=' operator
+"error.c",39  Error[130]: Incompatible operands of '=' operator
+"error.c",40  Error[44]: ';' expected
+"error.c",41  Warning[6]: Unknown escape sequnce ('\c'); assumed 'c'
+"error.c",62  Error[100]: Undeclared identifier: 'i'
+"error.c",68  Error[44]: ';' expected
+"error.c",75  Error[76]: "break" outside "switch" or iteration statement
+"error.c",90  Error[123]: Function argument number mismatch
+
+Errors: 8
+Warnings: 1
+
+
+
+           Archimedes Universal Linker V3.12A/MD2
+       (c) Copyright Archimedes Software Inc. 1987
+
+Errors: none
+Warnings: none
+
+
+
+
+
+
+           Archimedes Universal Linker V3.12A/MD2
+       (c) Copyright Archimedes Software Inc. 1987
+
+            * * *   L I N K E R   O U T   O F   M E M O R Y   * * *
+
+                    Dynamic memory used: 200000 bytes
+
+
+
+
+
+
+
+Error[12]: Unable to open file hello.xcl
+
+
+
+
+
+
+
+           Archimedes Universal Linker V3.12A/MD2
+       (c) Copyright Archimedes Software Inc. 1987
+Error[12]: Unable to open file hello.r01
+
+
+
+
+
+
+
+           Archimedes Universal Linker V3.12A/MD2
+       (c) Copyright Archimedes Software Inc. 1987
+Error[46]: Undefined external COM referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external PGM referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external MEM referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external SPK referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external EXE referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external DFT referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external CKS referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external MAINFRAME referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external USERIF referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external mf_transmit referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external uif_transmit referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external init_lan referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external lan_listen referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external transmit_ACK referred in intruder ( d:\intruder\intruder.r01 )
+
+Errors: 14
+Warnings: none
+
+
+
+
+
+
+           Archimedes Universal Linker V3.12A/MD2
+       (c) Copyright Archimedes Software Inc. 1987
+Error[46]: Undefined external uif_op_1 referred in command ( d:\intruder\command.r01 )
+Error[46]: Undefined external init_keypad referred in command ( d:\intruder\command.r01 )
+Error[46]: Undefined external get_key referred in command ( d:\intruder\command.r01 )
+Error[46]: Undefined external encoder_flag referred in configure ( d:\intruder\configure.r01 )
+Error[46]: Undefined external encoder_reading referred in configure ( d:\intruder\configure.r01 )
+Error[46]: Undefined external put_encoder_reading referred in configure ( d:\intruder\configure.r01 )
+Error[46]: Undefined external KP_COLS referred in configure ( d:\intruder\configure.r01 )
+
+Errors: 7
+Warnings: none
+Archimedes Z80 C
+
+	PGM=Archimedes Z80 C
+  SRE=^("(<p>)",(<i>).(.+))|((Error)|(Warning)\[.+\]:.(.+))$
+  RRE=/F=\1/L=\4/M=\5\6
+  XTR=
+
+      Archimedes Z80/64180 Assembler V1.96/MD2
+      (c) Copyright Archimedes Software Inc. 1988
+
+
+    Errors:  None          ##########
+    Bytes:   2066          # manual #
+    CRC:     50B8          ##########
+
+
+
+
+
+      Archimedes Z80/64180 Assembler V1.96/MD2
+      (c) Copyright Archimedes Software Inc. 1988
+
+Could not open "hello.inc"   code: 10
+Error in 6: No such file
+$hello.inc
+^
+
+    End of pass 1
+Could not open "hello.inc"   code: 10
+Error in 6: No such file
+$hello.inc
+^
+
+    Errors:  2             #########
+    Bytes:   0             # error #
+    CRC:     BEFA          #########
+
+
+
+
+
+
+
+
+      Archimedes Z80/64180 Assembler V1.96/MD2
+      (c) Copyright Archimedes Software Inc. 1988
+
+Error in 3: Invalid instruction
+                error.S01                     ;
+                ^
+Error in 25: Syntax error
+        BIT , A
+            ^
+Error in 49: Missing END-statement
+
+^
+
+    End of pass 1
+Error in 8: Undefined label: errkey
+                PUBLIC  rdchr,getchar,getc, errkey
+                                            ^
+Error in 23: Undefined label: STAT1
+        IN0 A,(STAT1)   ;CHECK BUFFER STATUS
+               ^
+Error in 38: Undefined label: STAT1
+        IN0 A,(STAT1)
+               ^
+
+    Errors:  6             #########
+    Bytes:   32            # error #
+    CRC:     97B5          #########
+
+
+
+
+
+
+         Archimedes Z80/64180 C-Compiler V2.22B/MD2
+       (c) Copyright Archimedes Software Inc. 1988
+
+Errors: none
+Warnings: none
+Code size: 22
+
+
+
+
+
+         Archimedes Z80/64180 C-Compiler V2.22B/MD2
+       (c) Copyright Archimedes Software Inc. 1988
+"error.c",7  Error[2]: Failed to open #include file 'stdio.h'
+
+Fatal! Execution terminated...
+
+
+
+
+
+         Archimedes Z80/64180 C-Compiler V2.22B/MD2
+       (c) Copyright Archimedes Software Inc. 1988
+"error.c",30  Error[100]: Undeclared identifier: 'MEM_BASE'
+"error.c",34  Error[100]: Undeclared identifier: 'c'
+
+Errors: 2
+Warnings: none
+
+
+
+
+
+         Archimedes Z80/64180 C-Compiler V2.22B/MD2
+       (c) Copyright Archimedes Software Inc. 1988
+"error.c",34  Error[100]: Undeclared identifier: 'g'
+"error.c",38  Error[130]: Incompatible operands of '=' operator
+"error.c",39  Error[130]: Incompatible operands of '=' operator
+"error.c",40  Error[44]: ';' expected
+"error.c",41  Warning[6]: Unknown escape sequnce ('\c'); assumed 'c'
+"error.c",62  Error[100]: Undeclared identifier: 'i'
+"error.c",68  Error[44]: ';' expected
+"error.c",75  Error[76]: "break" outside "switch" or iteration statement
+"error.c",90  Error[123]: Function argument number mismatch
+
+Errors: 8
+Warnings: 1
+
+
+
+           Archimedes Universal Linker V3.12A/MD2
+       (c) Copyright Archimedes Software Inc. 1987
+
+Errors: none
+Warnings: none
+
+
+
+
+
+
+           Archimedes Universal Linker V3.12A/MD2
+       (c) Copyright Archimedes Software Inc. 1987
+
+            * * *   L I N K E R   O U T   O F   M E M O R Y   * * *
+
+                    Dynamic memory used: 200000 bytes
+
+
+
+
+
+
+
+Error[12]: Unable to open file hello.xcl
+
+
+
+
+
+
+
+           Archimedes Universal Linker V3.12A/MD2
+       (c) Copyright Archimedes Software Inc. 1987
+Error[12]: Unable to open file hello.r01
+
+
+
+
+
+
+
+           Archimedes Universal Linker V3.12A/MD2
+       (c) Copyright Archimedes Software Inc. 1987
+Error[46]: Undefined external COM referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external PGM referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external MEM referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external SPK referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external EXE referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external DFT referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external CKS referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external MAINFRAME referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external USERIF referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external mf_transmit referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external uif_transmit referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external init_lan referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external lan_listen referred in intruder ( d:\intruder\intruder.r01 )
+Error[46]: Undefined external transmit_ACK referred in intruder ( d:\intruder\intruder.r01 )
+
+Errors: 14
+Warnings: none
+
+
+
+
+
+
+           Archimedes Universal Linker V3.12A/MD2
+       (c) Copyright Archimedes Software Inc. 1987
+Error[46]: Undefined external uif_op_1 referred in command ( d:\intruder\command.r01 )
+Error[46]: Undefined external init_keypad referred in command ( d:\intruder\command.r01 )
+Error[46]: Undefined external get_key referred in command ( d:\intruder\command.r01 )
+Error[46]: Undefined external encoder_flag referred in configure ( d:\intruder\configure.r01 )
+Error[46]: Undefined external encoder_reading referred in configure ( d:\intruder\configure.r01 )
+Error[46]: Undefined external put_encoder_reading referred in configure ( d:\intruder\configure.r01 )
+Error[46]: Undefined external KP_COLS referred in configure ( d:\intruder\configure.r01 )
+
+Errors: 7
+Warnings: none
+Arium Z80 Assembler
+
+	PGM=Arium Z80 Assembler
+  SRE=^(<p>) \((<i>), (<i>)\): (.+)$
+  RRE=/F=\0/L=\3/C=\4/M=\5
+	XTR=
+
+ASZ80h 17.00.00.00 Copyright (c)1991 American Automation, ALL RIGHTS RESERVED
+asm_err.s (12, 22): Syntax error        :         and     a,,3Fh
+ Pass 1 complete: 98 lines assembled
+No object file created
+ABORT: Program aborted after Pass 1 due to 1 error
+Arium Z80 C Compiler
+
+	PGM=Arium Z80 C Compiler
+  SRE=^(<p>)\((<i>)\) : (.+)$
+  RRE=/F=\0/L=\3/M=\4
+	XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+
+ccz80h C Cross Compiler Version 17.01.03
+ Copyright (c) American Automation, 1985-1992. All rights reserved.
+cee_err.c(14) : Warning: Void function returning a value
+return(i);
+         ^
+cee_err.c(22) : Missing semicolon
+ for (lpctr = 0, lpctr < max; ++lpctr)
+                                     ^
+cee_err.c(24) : Warning: No function prototype
+ printf("%d..%d", numb_1, numb_2);
+        ^
+1 error found
+Compile time: 0 min, 0 sec
+Avocet 68HC11
+
+	PGM=Avocet 68HC11
+	SRE=^(<p>)(:)|( Line )(<i>)( -)|()(( PREPROC)|() ERROR <i>:.#)$
+	RRE=/F=\0/L=\5/M=\8
+	XTR=
+
+Avocet Macro Preprocessor v1.0
+Copyright (c) 1985,1986,1987 Avocet Systems, Inc. All rights reserved.
+
+Source file    : D:\MEW\SRC\test.asm
+Macro expansion: D:\MEW\SRC\test.asm
+D:\MEW\SRC\test.asm:3757 PREPROC ERROR 49:Badly placed ENDM.
+D:\MEW\SRC\test.asm:3765 PREPROC ERROR 51:Bad preprocessor directive.
+-------------------------------------------------------------------
+Avocet AVMAC                                      68HC11 Assembler.
+Copyright (c) 1986-1989  Avocet Systems, Inc.  All rights reserved.
+Avocet Master Copy.                        Version: 2.27 OS: MS/DOS
+-------------------------------------------------------------------
+
+
+Assembling   : D:\MEW\SRC\test.asm
+Object File  : D:\MEW\SRC\test.asm
+List File    : D:\MEW\SRC\test.asm
+Cros Ref File: (none)
+
+D:\MEW\SRC\test.asm Line 3751 - ERROR 8: Unrecognized instruction
+D:\MEW\SRC\test.asm Line 3962 - ERROR 14: Undefined Symbol: LROUT1X
+D:\MEW\SRC\test.asm Line 3962 - ERROR 42: Undefined Value
+2 Lines Contained Errors
+error in assembly--no linking done
+Avocet AVMAC65
+
+	PGM=Avocet AVMAC65
+	EMAC=ERRMACS^Err_AVMAC65
+	SRE=
+	RRE=
+	XTR=
+
+Avocet Assemblers
+
+	PGM=Avocet Assemblers
+	SRE=^(<p>)(:)|( Line )(<i>)( - )|( )((PREPROC )|()ERROR .#:.#)$
+	RRE=/F=\0/L=\5/M=\8
+	XTR=
+
+Avocet Macro Preprocessor v1.0
+Copyright (c) 1985,1986,1987 Avocet Systems, Inc. All rights reserved.
+
+Source file    : D:\MEW\SRC\test.asm
+Macro expansion: D:\MEW\SRC\test.asm
+D:\MEW\SRC\test.asm:3757 PREPROC ERROR 49:Badly placed ENDM.
+D:\MEW\SRC\test.asm:3765 PREPROC ERROR 51:Bad preprocessor directive.
+-------------------------------------------------------------------
+Avocet AVMAC                                      68HC11 Assembler.
+Copyright (c) 1986-1989  Avocet Systems, Inc.  All rights reserved.
+Avocet Master Copy.                        Version: 2.27 OS: MS/DOS
+-------------------------------------------------------------------
+
+
+Assembling   : D:\MEW\SRC\test.asm
+Object File  : D:\MEW\SRC\test.asm
+List File    : D:\MEW\SRC\test.asm
+Cros Ref File: (none)
+
+D:\MEW\SRC\test.asm Line 3751 - ERROR 8: Unrecognized instruction
+D:\MEW\SRC\test.asm Line 3962 - ERROR 14: Undefined Symbol: LROUT1X
+D:\MEW\SRC\test.asm Line 3962 - ERROR 42: Undefined Value
+2 Lines Contained Errors
+error in assembly--no linking done
+
+
+Avocet Macro Preprocessor v1.0
+Copyright (c) 1985,1986,1987 Avocet Systems, Inc. All rights reserved.
+
+Source file    : asm_err.asm
+Macro expansion: asm_err.mxp
+-------------------------------------------------------------------
+Avocet AVMAC                                     Z80/180 Assembler.
+Copyright (c) 1986,1987  Avocet Systems, Inc.  All rights reserved.
+Ver.2.24 OS:MS/DOS  #01429                 By: Avocet Systems, Inc.
+-------------------------------------------------------------------
+
+
+Assembling     : asm_err.mxp
+Object File    : asm_err.obj
+List File      : asm_err.prn
+Cross Ref File : (none)
+
+filename.asm Line 1 - ERROR X: XXXXXXXX already defined
+filename.asm Line 9 - ERROR XX: Unrecoginzed junk...
+filename.asm Line 10 - ERROR X: XXXXX...
+filename.asm Line 34 - ERROR XX: ditto, ditto, etc.
+4 Lines Contained Errors
+
+Avocet C Compilers
+
+	PGM=Avocet C Compilers
+	SRE=^((.#)\^)(.@)$
+	RRE=/C=\0/M=\1\2
+	XTR=/X=FL/FP=U/FS=^(<p>):.@$/FR=//F=\0/LP=U1/LS=^<b1>(<i>).#$/LR=//L=\0
+
+D:\AVOCETZ\cpp.exe -DAVOCET_C -DZ80 -ID:\AVOCETZ\ CEE_ERR.C d:$ctmp1.$$$
+D:\AVOCETZ\p1.exe -S d:$ctmp1.$$$ d:$ctmp2.$$$ d:$ctmp3.$$$
+CEE_ERR.C: dummy()
+    14:	return(i);
+	         ^ void function cannot return value
+CEE_ERR.C: main()
+    20:	int	lap = 1.001, lpctr, numb_1 = 1, numb_2 = 2, max = 20;
+	                   ^ implicit conversion of float to integer (warning)
+    22:		for (lpctr = 0, lpctr < max; ++lpctr)
+	                                 ; expected ^
+    24:		     printf("%d..%d", numb_1, numb_2);
+	                           expression syntax ^
+	                                  ) expected ^
+    26:		    }
+	            ^ unused variable definition: numb_1 (warning)
+	            ^ unused variable definition: numb_2 (warning)
+	            ^ unused variable definition: lap (warning)
+CEE_ERR.C:
+    27:	return;
+	^ no identifier in declaration
+	^ ; expected
+    28:	}
+	^ no identifier in declaration
+	^ ; expected
+nsym = 0, ntnode = 0, nswit = 0, narglist = 0, nstrings = 1
+del d:$ctmp1.$$$
+del d:$ctmp2.$$$
+del d:$ctmp3.$$$
+Aztec C
+
+	PGM=Aztec C
+	SRE=
+	RRE=
+	XTR=
+
+Batcom
+
+	PGM=Batcom
+	EMAC=ERRMACS^ErrBatCom
+	SRE=
+	RRE=
+	XTR=
+
+Borland
+
+  PGM=Borland
+  SRE=^(\*@((Error)|(Warning)|(Fatal))\*@:|(<b1>(<p>)[ \(]+(<i>)[ \):]*))|(((.@Make)|(Link))<b0>:) (.#)$
+  RRE=/F=\6/L=\9/M=\1\~1: \~4
+	XTR=
+
+  // Old
+	SRE=^\*@((Error)|(Warning)|(Fatal)|(.@Make<b0>)|(Link<b0>))\*@:|(<b1>(<p>)[ \(]+(<i>)[ \):]*) (.+)$
+	RRE=/F=\7/L=\~0/M=\0: \~1
+	XTR=
+
+
+MAKE Version 3.6  Copyright (c) 1992 Borland International
+
+Available memory 532672 bytes
+
+        tlink /v iwhereis+iparam+ifindbyt+ ibytecpy+ifindrep+ilocstrg+iwriteps +iskpwhit+iasciizs+iparsefn+ifindfil+idelchar+iexecdos
+
+Turbo Link  Version 5.1 Copyright (c) 1992 Borland International
+Fatal: Bad object file record in iasciizs.obj near module file offset 0x00000000
+
+** error 2 ** deleting whereis.exe
+
+MAKE Version 3.6  Copyright (c) 1992 Borland International
+Error makefile 25: Command syntax error
+
+Available memory 549904 bytes
+
+*** 1 errors during make ***
+
+link ,test.exe,, ;
+
+Microsoft (R) Segmented-Executable Linker  Version 5.10.005
+Copyright (C) Microsoft Corp 1984-1989.  All rights reserved.
+
+LINK : fatal error L1020: no object modules specified
+
+OPUS MAKE: *** Error code 2
+
+Turbo Assembler  Version 2.0  Copyright (c) 1988, 1990 Borland International
+
+Assembling file:   C:\SRC\ESTEST.ASM  to  ESTEST.OBJ
+**Error** header.inc(1) Name must come first
+**Error** header.inc(2) Code or data emission to undeclared segment
+**Error** header.inc(3) Can't use this outside macro
+**Error** C:\SRC\ESTEST.ASM(33) Undefined symbol: QQ
+*Warning* C:\SRC\ESTEST.ASM(38) Reserved word used as symbol: STACK
+
+Turbo C  Version 2.0  Copyright (c) 1987, 1988 Borland International
+c:\mazedit\mazedit.c:
+Error c:\mazedit\mazedit.c 224: Expression syntax in function compress
+Error c:\mazedit\mazedit.c 284: Expression syntax in function compress
+Error c:\mazedit\mazedit.c 297: Expression syntax in function compress
+Error c:\mazedit\mazedit.c 297: Unterminated string or character constant in function compress
+Error c:\mazedit\mazedit.c 297: Character constant too long in function compress
+Error c:\mazedit\mazedit.c 302: Expression syntax in function compress
+Error c:\mazedit\mazedit.c 302: Undefined symbol 'pad' in function compress
+Warning c:\mazedit\mazedit.c 302: Code has no effect in function compress
+Error c:\mazedit\mazedit.c 302: Statement missing ; in function compress
+Error c:\mazedit\mazedit.c 306: Expression syntax in function compress
+Warning c:\mazedit\mazedit.c 311: 'c' is assigned a value which is never used in function compress
+Warning c:\mazedit\mazedit.c 311: Parameter 'fptr' is never used in function compress
+Error c:\mazedit\mazedit.c 345: Declaration syntax error
+Error c:\mazedit\mazedit.c 345: Unterminated string or character constant
+Error c:\mazedit\mazedit.c 345: Character constant too long
+Error c:\mazedit\mazedit.c 347: Declaration syntax error
+Error c:\mazedit\mazedit.c 348: Character constant too long
+Error c:\mazedit\mazedit.c 421: Unterminated string or character constant
+Error c:\mazedit\mazedit.c 421: Character constant too long
+Error c:\mazedit\mazedit.c 423: Declaration syntax error
+Error c:\mazedit\mazedit.c 424: Character constant too long
+Error c:\mazedit\mazedit.c 524: Declaration syntax error
+Error c:\mazedit\mazedit.c 526: Declaration syntax error
+Error c:\mazedit\mazedit.c 527: Declaration syntax error
+Error c:\mazedit\mazedit.c 529: Declaration syntax error
+Error c:\mazedit\mazedit.c 530: Declaration syntax error
+Error c:\mazedit\mazedit.c 533: Declaration syntax error
+*** 24 errors in Compile ***
+
+
+        Available memory 303910
+
+Borland C
+
+	PGM=Borland C
+	EMAC=ERRMACS^ErrBorland
+	SRE=
+	RRE=
+	XTR=
+
+Borland C++
+
+	PGM=Borland C++
+	EMAC=ERRMACS^ErrBorland
+	SRE=
+	RRE=
+	XTR=
+
+Borland Pascal
+
+	PGM=Borland Pascal
+	SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$
+	RRE=/F=\1/L=\4/M=\5
+	XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+
+Borland Pascal  Version 7.0  Copyright (c) 1983,92 Borland International
+D:\ERROR.PAS(1)
+D:\ERROR.PAS(1)
+D:\ERROR.PAS(7): Error 3: Unknown identifier.
+ j := 0;
+ ^
+Error 3: Unknown identifier.
+Borland Pascal 7.0
+
+	PGM=Borland Pascal 7.0
+	SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$
+	RRE=/F=\1/L=\4/M=\5
+	XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+
+Borland Pascal  Version 7.0  Copyright (c) 1983,92 Borland International
+D:\ERROR.PAS(1)
+D:\ERROR.PAS(1)
+D:\ERROR.PAS(7): Error 3: Unknown identifier.
+ j := 0;
+ ^
+Error 3: Unknown identifier.
+ByteCraft
+
+	PGM=Bytecraft
+	SRE=^((Warning)|(Error))<b1>(<p>) (<i>):(<i>):(.+)$
+	RRE=/F=\3/L=\6/C=7/M=\0 \8
+	XTR=
+
+WARNING D:\C6805\KEYPROC.05c 24:20:Function not called as declared
+WARNING D:\C6805\KEYPROC.05c 83:26:Function not called as declared
+ERROR   D:\tmpfiles\DYNEX.05C 152:24:EXPECTED .'([@
+ERROR   D:\tmpfiles\DYNEX.05C 152:24:EXPECTED .'([@
+Clarion
+
+	PGM=Clarion
+	ACMAC=COMPILE^PostCmpEmptyFile
+	SRE=
+	RRE=
+	XTR=
+
+Clipper 5
+
+	PGM=Clipper 5
+	EMAC=ERRMACS^ErrMicrosoft
+	SRE=
+	RRE=
+	XTR=
+
+Clipper S87
+
+	PGM=Clipper S87
+	EMAC=ERRMACS^Err_C87_FB
+	SRE=
+	RRE=
+	XTR=
+
+Crosscode C
+
+	PGM=Crosscode C
+	EMAC=ERRMACS^Err_CrossCode_C
+	SRE=
+	RRE=
+	XTR=
+
+Microsoft (R) Program Maintenance Utility  Version 4.06
+Copyright (C) Microsoft Corp 1984-1987.  All rights reserved.
+
+
+MAKE : warning U4000: 'meas_asm.o' : target does not exist
+  as68000 -F optas -D _CFG=cfg.h -D _MODEL_500 -D _TYPE_0 meas_asm.332
+aspre: termination: unbalanced #ifdef/#ifndef/#endif
+cheetah(59) : fatal error U1013: 'as68000 -F optas -D _CFG=cfg.h -D_MODEL_500 -D _TYPE_0 meas_asm.332' : error 1
+Error during make! (2)
+
+
+DataFlex 2.3b
+
+	PGM=DataFlex 2.3b
+	ACMAC=COMPILE^PostCmpDataFlex
+	EFILE=<NAME>.PRN
+	SRE=^\x07(Error: .+ on line:(<i>))$
+	RRE=/L=\1/M=\0
+
+DataFlex
+
+	PGM=DataFlex
+	ACMAC=COMPILE^PostCmpDataFlex
+	EFILE=<NAME>.PRN
+	SRE=^\x07(Error: .+ on line: (<i>) .+ of File: (<p>))$
+	RRE=/F=\2/L=\1/M=\0
+	XTR=
+
+em_kcat.frm (em_kcat.frm): 06/28/95 13:19:44                             PAGE 12
+===============================================================================
+2186>     clear kwrdmstr
+ERROR: 162 TYPE CHECK ERROR IN ARGUMENT: KWRDMSTR.RECNUM, MUST BE DEFINED ON LINE: 545 (2186) of File: em_kcat.frm
+ERROR: 111 UNDEFINED SYMBOL "KWRDMSTR.RECNUM" IN ARGUMENT ON LINE: 545 (2186) of File: em_kcat.frm
+2187>     move kwrd_exp.1& to kwrdmstr.keyword
+ERROR: 162 TYPE CHECK ERROR IN ARGUMENT: KWRDMSTR.KEYWORD, MUST BE DEFINED ON LINE: 546 (2187) of File: em_kcat.frm
+ERROR: 111 UNDEFINED SYMBOL "KWRDMSTR.KEYWORD" IN ARGUMENT ON LINE: 546 (2187) of File: em_kcat.frm
+2188>     find eq kwrdmstr by index.1
+ERROR: 162 TYPE CHECK ERROR IN ARGUMENT: KWRDMSTR.RECNUM, MUST BE DEFINED ON LINE: 547 (2188) of File: em_kcat.frm
+ERROR: 52 Bad format of expression (operator)  ON LINE: 547 (2188) of File: em_kcat.frm
+2189>     return
+2190>
+2190>buffer_to_line!g:
+2190>     move kwrdmstr.keyword to kwrd_exp.1&
+ERROR: 162 TYPE CHECK ERROR IN ARGUMENT: KWRDMSTR.KEYWORD, MUST BE DEFINED ON LINE: 551 (2190) of File: em_kcat.frm
+ERROR: 111 UNDEFINED SYMBOL "KWRDMSTR.KEYWORD" IN ARGUMENT ON LINE: 551 (2190) of File: em_kcat.frm
+2191>     return
+2192>
+2192>initialize_find!g:
+2192>     clear kwrdmstr
+ERROR: 162 TYPE CHECK ERROR IN ARGUMENT: KWRDMSTR.RECNUM, MUST BE DEFINED ON LINE: 555 (2192) of File: em_kcat.frm
+ERROR: 111 UNDEFINED SYMBOL "KWRDMSTR.RECNUM" IN ARGUMENT ON LINE: 555 (2192) of File: em_kcat.frm
+2193>     [ begin_expand] begin
+2195>          indicate begin_expand false
+2196>          move s1_keyword to kwrdmstr.keyword
+ERROR: 162 TYPE CHECK ERROR IN ARGUMENT: KWRDMSTR.KEYWORD, MUST BE DEFINED ON LINE: 558 (2196) of File: em_kcat.frm
+ERROR: 111 UNDEFINED SYMBOL "KWRDMSTR.KEYWORD" IN ARGUMENT ON LINE: 558 (2196) of File: em_kcat.frm
+2197>          move s1_keyword to exp$msg$line!g:
+2198>     end
+2198>     return
+2199>
+2199>exp_jump!g:
+2199>
+2199>    gosub initialize_find!g
+2200>
+2200>    left init$key to init$key 20
+2202>    movestr init$key to kwrdmstr.keyword
+ERROR: 162 TYPE CHECK ERROR IN ARGUMENT: KWRDMSTR.KEYWORD, MUST BE DEFINED ON LINE: 568 (2202) of File: em_kcat.frm
+ERROR: 111 UNDEFINED SYMBOL "KWRDMSTR.KEYWORD" IN ARGUMENT ON LINE: 568 (2202) of File: em_kcat.frm
+2203>
+2203>    move init$key to exp$msg$line!g
+2204>
+2204>    end_expand
+2205>
+2205>//=============================================================================
+2205>//                           S U B R O U T I N E S
+2205>//=============================================================================
+2205>
+2205>CLEAR_ALL:
+2205>    clearform S1
+2206>    clear category
+2207>    clear kwrdcat
+2208>    clear kwrdmstr
+ERROR: 162 TYPE CHECK ERROR IN ARGUMENT: KWRDMSTR.RECNUM, MUST BE DEFINED ON LINE: 583 (2208) of File: em_kcat.frm
+ERROR: 111 UNDEFINED SYMBOL "KWRDMSTR.RECNUM" IN ARGUMENT ON LINE: 583 (2208) of File: em_kcat.frm
+2209>    return
+^L
+em_kcat.frm (em_kcat.frm): 06/28/95 13:19:44                             PAGE 13
+===============================================================================
+2210>
+2210>
+2210>PREFIND:
+2210>    ifwindow eq s1_priority indicate no$find true
+2213>return
+2214>POSTFIND:
+2214>    if status category entdisplay category  //move category.category_# to s1_category_#
+2218>     if status kwrdcat entdisplay kwrdcat
+2222>return
+2223>
+2223>//=============================================================================
+2223>//                        E R R O R    T R A P P I N G
+2223>//=============================================================================
+2223>
+2223>ERRTRAP:
+2223>    indicate err false
+2224>    if lasterr eq 75 gosub TRAP_FILES   // return label should be executed
+2227>                                       // for custom modifications of trap_files
+2227>    CLEAR_KEYBOARD                     // buffer out any input characters
+2229>    OTM_ERROR LASTERR
+2263>return
+2264>
+2264>TRAP_FILES:
+2264>    if errline lt (OPEN_GL) indicate sec_open false
+2267>    if errline ge (OPEN_GL)  if errline lt (OPEN_AR)  indicate gl_open  false
+2272>    if errline ge (OPEN_AR)  if errline lt (OPEN_AP)  indicate ar_open  false
+2277>    if errline ge (OPEN_AP)  if errline lt (OPEN_OE)  indicate ap_open  false
+2282>    if errline ge (OPEN_OE)  if errline lt (OPEN_PO)  indicate oe_open  false
+2287>    if errline ge (OPEN_PO)  if errline lt (OPEN_SYS) indicate po_open  false
+2292>    if errline ge (OPEN_SYS) if errline lt (OPEN_PAY) indicate sys_open false
+2297>    if errline ge (OPEN_PAY) if errline lt (OPEN_IC)  indicate pay_open false
+2302>    if errline ge (OPEN_IC)  if errline lt (END_OPEN) indicate ic_open false
+2307>    if errline ge (OPEN_BOM)  if errline lt (END_OPEN) indicate bom_open  false
+2312>//  [~gl_open]  FATAL_OPEN "General Ledger"     gl_drive
+2312>//  [~ar_open]  FATAL_OPEN "Accts Receivable"  ar_drive
+2312>//  [~ap_open]  FATAL_OPEN "Accts Payable"     ap_drive
+2312>//  [~oe_open]  FATAL_OPEN "Order Entry"        ord_drive
+2312>//  [~po_open]  FATAL_OPEN "Purchase Order"     po_drive
+2312>    [~sys_open] FATAL_OPEN "Systems Admin"      flex_drive
+2348>//  [~pay_open] FATAL_OPEN "Payroll"            payroll_drive
+2348>    [~ic_open]  FATAL_OPEN "Inventory"          inv_drive
+2384>//  [~bom_open]  FATAL_OPEN "Bill of Materials"          inv_drive
+2384>
+2384>//  [~bom_open]  return END_OPEN
+2384>//  [~ic_open]  return OPEN_BOM
+2384>//  [~pay_open] return OPEN_IC
+2384>//  [~po_open]  return OPEN_SYS
+2384>//  [~oe_open]  return OPEN_PO
+2384>//  [~ap_open]  return OPEN_OE
+2384>//  [~ar_open]  return OPEN_AP
+2384>//  [~gl_open]  return OPEN_AR
+2384>return
+2385>
+2385>//=============================================================================
+2385>//                          M O R E  I N C L U D E S
+^L
+em_kcat.frm (em_kcat.frm): 06/28/95 13:19:44                             PAGE 14
+===============================================================================
+2385>//=============================================================================
+2385>
+INCLUDING FILE: HELP.INC
+2411>
+ERROR: 157 FORWARD REFERENCE "RE_#" NOT RESOLVED ON LINE: 645 (339) of File: em_kcat.frm
+ERROR: 157 FORWARD REFERENCE "RE_#" NOT RESOLVED ON LINE: 645 (353) of File: em_kcat.frm
+ERROR: 157 FORWARD REFERENCE "RE_#" NOT RESOLVED ON LINE: 645 (358) of File: em_kcat.frm
+
+SUMMARY
+MEMORY AVAILABLE: 162332
+Total Errors  : 71
+Total Symbols : 1224
+Total Commands: 2410
+Total Windows : 53
+Total Pages   : 7
+Static Data   : 7973
+Message area  : 1
+Total Blocks  : 322
+Databus
+
+	PGM=Databus
+	EMAC=ERRMACS^ErrDataBus
+	SRE=
+	RRE=
+	XTR=
+
+Delphi 1.0
+
+	PGM=Delphi 1.0
+	SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$
+	RRE=/F=\1/L=\4/M=\5
+	XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+
+Delphi 2.0
+
+	PGM=Delphi 2.0
+	SRE=^((<p>)\((<i>)\) )@\*@((Error)|(Warning)|(Fatal):.+)$
+	RRE=/F=\1/L=\4/M=\5
+	XTR=
+
+Delphi for Win32  Version 9.0  Copyright (c) 1983,96 Borland International
+
+E:\PAS\SYSTOOLS\TEST\tassign.dpr(1)
+E:\PAS\SYSTOOLS\TEST\tassign.dpr(25) Fatal: File not found: 'StBase.pas'
+
+Delphi for Win32  Version 9.0  Copyright (c) 1983,96 Borland International
+
+E:\PAS\SYSTOOLS\TEST\tassign.dpr(1)
+E:\PAS\SYSTOOLS\TEST\tassign.dpr(25)
+E:\PAS\SYSTOOLS\TEST\tassign.dpr(37) Error: Undeclared identifier: 'Data1'
+
+E:\PAS\SYSTOOLS\TEST\tassign.dpr(273)
+
+EMTeX
+
+	PGM=EMTeX
+	EMAC=ERRMACS^ErrTeX
+	SRE=
+	RRE=
+	XTR=
+
+Foxbase
+
+	PGM=Foxbase
+	EMAC=ERRMACS^Err_C87_FB
+	SRE=
+	RRE=
+	XTR=
+
+Franklin 8051 C Compiler
+
+	PGM=Franklin 8051 C Compiler
+	SRE=^\*@<b1>((error)|(warning) <i>) in line (<i>) of (<p>)(: .@)$
+	RRE=/F=\4/L=\3/M=\0\7
+	XTR=
+
+MS-DOS C51 COMPILER V3.20 - Serial Number 50203359
+Copyright (c) Franklin Software, Inc. 1988 - 1991
+*** ERROR 103 IN LINE 6 OF D:\SRC\MEW\SRC\TEST.C: '<string>': unclosed string
+*** WARNING 206 IN LINE 7 OF D:\SRC\MEW\SRC\TEST.C: 'print': missing function-prototype
+*** ERROR 267 IN LINE 7 OF D:\SRC\MEW\SRC\TEST.C: 'print': requires ANSI-style prototype
+*** ERROR 141 IN LINE 7 OF D:\SRC\MEW\SRC\TEST.C: syntax error near '}'
+
+C51 COMPILATION COMPLETE.  1 WARNING(S),  3 ERROR(S)
+GNU Compilers
+
+	PGM=GNU Compilers
+	SRE=^(<po>(<f>))[:\(](<i>)[:\)](.#)$
+	RRE=/F=\0/L=\4/M=\5
+	XTR=
+
+MAKE Version 3.6  Copyright (c) 1992 Borland International
+
+Available memory 394928 bytes
+
+        ccpsx -O1 -c -DPSX -fsigned-char -comments-c++ -DTEST -DDEBUG_JTS
+-G0 -Wa,smenu logo.c
+
+/test/logo.C:238: warning: initialization makes pointer from integer without a cast
+/test/logo.C:238: warning: initialization makes pointer from integer without a cast
+/test/test1/test2/logo.c:616: syntax error before `static'
+logo.c:238: warning: initialization makes pointer from integer without a cast
+logo.c:616: syntax error before `static'
+logo.c: In function `logo':
+logo.c:647: `music' undeclared (first use this function)
+logo.c:647: (Each undeclared identifier is reported only once
+logo.c:647: for each function it appears in.)
+logo.c: In function `menufresh':
+logo.c:988: `music' undeclared (first use this function)
+
+** error 1 ** deleting logo.obj
+MAKE Version 3.6  Copyright (c) 1992 Borland International
+
+Available memory 394928 bytes
+
+        ccpsx -O1 -c -DPSX -fsigned-char -comments-c++ -DTEST -DDEBUG_JTS
+-G0 -Wa,smenu logo.c
+
+logo.c:238: warning: initialization makes pointer from integer without a cast
+logo.c: In function `logo':
+logo.c:875: warning: assignment makes pointer from integer without a cast
+logo.c:878: warning: assignment makes pointer from integer without a cast
+        psylink /c /m /z @tdd.lnk,tdd.cpe,tdd.sym,tdd.map
+
+
+PSYLINK version 2.35
+
+LOGO.OBJ : Error : Symbol 'MenuHandler' not defined
+
+Linking completed.
+1 error(s) in 3.19 seconds
+
+** error 3 ** deleting tdd.cpe
+MAKE Version 3.6  Copyright (c) 1992 Borland International
+
+Available memory 394928 bytes
+
+        ccpsx -O1 -c -DPSX -fsigned-char -comments-c++ -DTEST -DDEBUG_JTS
+-G0 -Wa,smenu logo.c
+
+        psylink /c /m /z @tdd.lnk,tdd.cpe,tdd.sym,tdd.map
+
+
+PSYLINK version 2.35
+
+
+Linking completed.
+0 error(s) in 3.24 seconds
+MAKE Version 3.6  Copyright (c) 1992 Borland International
+
+Available memory 394928 bytes
+
+[ Assemble ...muldiv.s ]
+        asmpsx /l muldiv,muldiv
+
+
+Psy-Q PSX version 2.07
+
+C:\PSX\!GAME\MULDIV.S(66) : Error : Illegal addressing mode
+ mfhi a1x
+Errors during pass 1 - pass 2 aborted
+Assembly completed.
+1 error(s) from 192 lines in 0.5 seconds
+
+** error 3 ** deleting muldiv.obj
+
+
+Gimpel PC-Lint
+
+	PGM=Gimpel PC-Lint
+	SRE=^(<p>)\((<i>)\) : (.@)$
+	RRE=/F=\0/L=\3/M=\4
+	XTR=/X=C/CP=U2/CS=^(<b1>_)$/CR=//C=\0
+
+ --- Module:   linkmsg.c
+                                             _
+#endif                                       /* #ifndef _NV800LIB_            */
+e:\lang\include\nv800.h(824) : Info 783: Line does not end with new-line
+                                           _
+#endif                                       /* __NV_MSG__                    */
+linkmsg.h(40) : Info 783: Line does not end with new-line
+  _
+  NULL};
+linkmsg.c(170) : Info 785: Too few initializers for aggregate
+  _
+  NULL};
+linkmsg.c(199) : Info 785: Too few initializers for aggregate
+                            _
+  event_nr = evt->event_type;
+linkmsg.c(358) : Info 713: Loss of precision (assignment) (unsigned int to int)
+          _
+   sprintf(string + strlen(string), " %3d", evt->event_info);
+linkmsg.c(378) : Warning 525: Negative indentation from line 374
+
+--- Module:   velapcidec.c
+         _
+#include <ntddk.h>			// the NT world, including PCI data structures.
+velapcidec.c(28) : Error 322: Unable to open include file: ntddk.h
+
+
+PC-lint for C/C++ (NT) Ver. 7.00c, Copyright Gimpel Software
+1995
+--- Module:   D:\Projects\scsi2\Driver\VelaScsi.c
+
+--- Module:   D:\Projects\scsi2\Driver\VelaScsi.c
+         _
+#include <ntddk.h>      // the NT world, including PCI data structures.
+D:\Projects\scsi2\Driver\VelaScsi.c(25) : Error 322: Unable to open include file: ntddk.h
+Gimpel PC-Lint 5
+
+	PGM=Gimpel PC-Lint 5
+	EMAC=ERRMACS^ErrGimpelLint5
+	SRE=
+	RRE=
+	XTR=
+
+--- Module:   ldarm.c
+_
+}
+ldarm.c  105  Warning 550: q_err (line 72) not accessed
+ldarm.c  105  Info 715: arg (line 70) not referenced
+                  _
+            alarm(AL_SV403, 2);
+ldarm.c  252  Error 64: Type mismatch (arg. no. 1) (int/enum)
+      _
+      pal_xy_move(diff_x, diff_y);
+ldarm.c  615  Info 718: pal_xy_move undeclared, assumed to return int
+_
+ldarm.c  653  Warning 401: redefining the storage class of symbol
+    pal_stop_check, conflicts with line 616
+ldarm.c  653  Error 18: pal_stop_check redeclared (int/enum) conflicts with
+    line 616
+                      _
+
+    --- Wrap-up for Module: ldarm.c
+
+Warning 528: pad_stop_check (line 680, file ldarm.c) not referenced
+Info 728: pal_y_pulse (line 59, file ldarm.c) not explicitly initialized
+
+--- Module:   align.c
+_
+}
+:align.c  88  Warning 550: q_err (line 58) not accessed
+align.c  88  Info 715: arg (line 56) not referenced
+                                     _
+            return (int)AL_PM3061 + i;     /* starting alarm number */
+align.c  401  Error 64: Type mismatch (return) (int/enum)
+                                      _
+.            return  (int)AL_SM301X + i;     /* starting alarm number */
+align.c  417  Error 64: Type mismatch (return) (int/enum)
+_
+}
+align.c  445  Info 715: x_pulse (line 443) not referenced
+align.c  445  Info 715: y_pulse (line 443) not referenced
+
+    --- Wrap-up for Module: align.c
+
+Info 728: st1_x_pulse (line 47, file align.c) not explicitly initialized
+Info 749: local enumeration constant AL_PM3062 (line 10, file align.c) not
+    referenced
+
+
+
+           This a non-error output
+
+
+--- Module:   iosend.c
+
+File c:\bc\include\dos.h, Line 318
+void        _Cdecl          __int__( int __interruptnum );
+				     ^
+    Warning 579: parameter preceding ellipsis has invalid type
+File c:\bc\include\dos.h, Line 500
+void        _Cdecl          __int__( int __interruptnum );
+				     ^
+    Error 104: parameter preceding ellipsis has invalid type
+File c:\mazedit\mazedit.c, Line 425
+void        _Cdecl          __int__( int __interruptnum );
+				     ^
+    Info 579: parameter preceding ellipsis has invalid type
+Grok
+
+	PGM=Grok
+	EMAC=ERRMACS^ErrMicrosoft
+	SRE=
+	RRE=
+	XTR=
+
+IAR H8/500 Compiler
+
+  PGM=IAR H8/500 Compiler
+  SRE=^("(<p>)",(<i>).(.+))|((Error)|(Warning)\[.+\]:.(.+))$
+  RRE=/F=\1/L=\4/M=\5\6
+  XTR=
+
+icch8500 -mp -e -v0 -s -C -K -P -I..\inc\ -gA -w -L -q control -o ..\obj\control.r21
+
+
+    Micro Series H8/500 C-Compiler V2.92C/DXT
+       (c) Copyright Hitachi Ltd 1994
+       (c) Copyright IAR Systems 1994
+
+
+        foru (usI = 4; usI>0; usI--)
+---------------------^
+"control.c",440  Error[48]: ')' expected
+
+        foru (usI = 4; usI>0; usI--)
+-----------------------------------^
+"control.c",440  Error[44]: ';' expected
+Errors: 2
+Warnings: none
+
+xlink -f ip -x -l ..\src\ip.map -o ip.hex
+
+
+    Micro Series Universal Linker V4.46L/DXT
+       (c) Copyright IAR Systems 1994
+       (c) Copyright Hitachi Ltd. 1994
+Error[46]: Undefined external conUpdateSyste referred in control ( control.r21 )
+
+Errors: 1
+Warnings: none
+
+CCS Pic 2.03 Compiler
+
+  PGM=CCS Pic 2.03 Compiler
+  SRE=^(Error\[<i>\])<b1>(<p>)<b1>(<i>) (: .@)$
+  RRE=/F=\1/L=\4/M=\0\5
+  XTR=
+
+CCS pic compiler version 2.03
+new compiler error output:
+Error[48]   C:\BLIND\B110\B110.C 134 : Expecting a (
+
+Cosmic 6805 C
+
+  PGM=Cosmic 6805 C
+  SRE=^\#error cp6805 (<p>):(<i>)\((<i>)\+(<i>)\) (.#)$
+  RRE=/F=\0/L=\3/C=\4/CO=\5/M=\6
+  XTR=
+
+  SRE=^\#error cp6805 (<p>):(<i>)\((<i>)\+<i>\) (.#)$
+  RRE=/F=\0/L=\3/C=\4/M=\5
+
+C:\COMPILER\CXEVAL\ACIA.c:
+cp6805 -o\2.cx1 -ic:\compiler\cxeval\h6805 -m0x1024 -u -l
+C:\COMPILER\CXEVAL\ACIA.c
+#error cp6805 C:\COMPILER\CXEVAL\ACIA.c:69(20+6) bit_11 not a member
+#error cp6805 C:\COMPILER\CXEVAL\ACIA.c:71(19+2) missing ;
+
+
+  SRE=^\#error cp6805 (<p>):(<i>)(\((<i>)(\+<i>)@\))@ (.#)$
+  RRE=/F=\0/L=\3/C=\5/M=\7
+  RRE=/F=\0/L=\3/C=\5/M=\7/CO=\6
+
+#error cp6805 ci_man.c:98(16+7) bad struct/union operand
+                           ^ use the 16
+
+#error cp6805 ci_man.c:113 bad real constant 15seconds
+                          ^ there is no '(' or ')'
+
+#error cp6805 ci_man.c:113(46) missing expression
+
+IBM CPP
+
+	PGM=IBM CPP
+	SRE=^(<p>)\((<i>):(<i>)\) :<b1>(error edc<i>:.+)$
+	RRE=/F=\0/L=\3/C=\4/M=\5
+	XTR=
+
+d:\tmp\test.c(29:2) : error edc0350: syntax error
+d:\tmp\test.c(40:5) : error edc0370: syntax error
+d:\tmp\blarg.c(37:10) : error edc0504: unable to find #include file "os2.h"
+Intel ASM-86
+
+	PGM=Intel ASM-86
+	SRE=
+	RRE=
+	XTR=
+
+Intel IC-86
+
+	PGM=Intel IC-86
+	SRE=
+	RRE=
+	XTR=
+
+Intel PLM-86
+
+	PGM=Intel PLM-86
+	SRE=
+	RRE=
+	XTR=
+
+Intermetrics C
+
+	PGM=Intermetrics C
+	ACMAC=COMPILE^PostCmpEmptyFile
+	SRE=
+	RRE=
+	XTR=
+
+Introl
+
+  PGM=Introl
+  SRE=^(<b0>\*# (<p>) - (<i>)(.*))|(ILD11:(.*))$
+  RRE=/F=\1/L=\4/M=\5\7
+	XTR=
+
+     12 00008000                        	ldyy	#ConfigTable			; dest for move
+ ***** as11test.asm - 12 illegal opcode
+c:/idemo11/as11.exe: 1 errors detected.
+
+C:\Firmware\AmsCU>\idemo11\as11 -a -l \Firmware\AmsCu\as11-1.asm
+    108 00009000                        	ldy	#$10000
+ ***** \Firmware\AmsCu\as11-1.asm - 108 expression out of range
+c:/idemo11/as11.exe: 1 errors detected.
+
+ILD11: Can't open as11test.o11
+ILD11: Can't open as11-1.o11
+ILD11: errors occured, no output file created
+Introl CC11
+
+	PGM=Introl CC11
+	SRE=^(<p>): (<i>) - (.+)$
+	RRE=/F=\0/L=\3/C=0/M=\4
+	XTR=
+
+d:\tmp\tmp\bullshit.c: 50 - some stupid error messagee - ';'
+d:\tmp\tmp\bullshit.c: 60 - some other stupid error messagee - ';'
+d:\tmp\tmp\bullshit.c: 75 - ha ha
+d:\tmp\tmp\bullshit.c: 80 - warning - this is obviously not some error message
+d:\tmp\tmp\bullshit.c: 90 - some error message that doesnt make sense - ';'
+icc: 3.06 Copyright 1986,1989 Introl Corp.
+CC11: errors in input, aborting.
+JPI Modula-2
+
+	PGM=JPI Modula-2
+	SRE=
+	RRE=
+	XTR=
+
+Janus ADA
+
+	PGM=Janus ADA
+	EMAC=ERRMACS^ErrJanusAda
+	SRE=
+	RRE=
+	XTR=
+
+Javac Compiler
+
+	PGM=Javac Compiler
+	SRE=^(<p>)[:(](<i>)\)@\: #(.#)$
+	RRE=/F=\0/L=\3/M=\4
+	XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+
+blink.java:13: Warning: Public class Blink must be defined in a file called "Blink.java".
+public class Blink extends java.applet.Applet implements Runnable {
+             ^
+1 error
+
+
+Symantec Visual Cafe 2.0
+
+blink.java(13): Warning: Public class Blink must be defined in a file called "Blink.java".
+public class Blink extends java.applet.Applet implements Runnable {
+             ^
+1 error
+Keil C51 Compiler
+
+	PGM=Keil C51 Compiler
+	SRE=^\*@<b1>((error)|(warning)) <i> in line (<i>) of (<p>)(: .@)$
+	RRE=/F=\4/L=\3/M=\0\7
+	XTR=
+
+MS-DOS C51 COMPILER V3.20 - Serial Number 50203359
+Copyright (c) Franklin Software, Inc. 1988 - 1991
+*** ERROR 103 IN LINE 6 OF D:\SRC\MEW\SRC\TEST.C: '<string>': unclosed string
+*** WARNING 206 IN LINE 7 OF D:\SRC\MEW\SRC\TEST.C: 'print': missing function-prototype
+*** ERROR 267 IN LINE 7 OF D:\SRC\MEW\SRC\TEST.C: 'print': requires ANSI-style prototype
+*** ERROR 141 IN LINE 7 OF D:\SRC\MEW\SRC\TEST.C: syntax error near '}'
+
+C51 COMPILATION COMPLETE.  1 WARNING(S),  3 ERROR(S)
+Lahey Fortran
+
+	PGM=Lahey Fortran
+	EMAC=ERRMACS^ErrLaheyFortran
+	SRE=
+	RRE=
+	XTR=
+
+F77L-EM/32 - FORTRAN 77, Version 4.01;
+(C) Copyright 1988 through 1991; Lahey Computer Systems, Inc.
+
+Compiling line     1:       PROGRAM TEST
+File TEST1.FOR, line     4:       INTEGER ROW,COL,LENGTH,IRM,IRD,
+                                                                ^
+WARNING - Superfluous comma ignored.
+
+File TEST1.FOR, line     8:       CALL RDDATE(ROW,COL,LENGTH,IRM,IRD,IRY)
+                                                                       ^
+FATAL - INTEGER UNKNOWN (IRY) does not appear in a type statement (See
+Section 6.2 in Lahey Language Reference Manual).
+
+F77L-EM/32 - FORTRAN 77, Version 4.01;
+(C) Copyright 1988 through 1991; Lahey Computer Systems, Inc.
+
+Compiling line     1:       PROGRAM TEST
+WARNING - INTEGER VARIABLE (ERM) is declared but never used, File TEST2.FOR,
+ line 4.
+
+F77L-EM/32 - FORTRAN 77, Version 4.01;
+(C) Copyright 1988 through 1991; Lahey Computer Systems, Inc.
+
+Compiling line     1:       PROGRAM TEST
+File C:\DBPSYS\INCLUDE\CMNVR.INS, line     2:       INCLUDE 'C:\DBPSYS\INCLUDE\
+CMNVR.INS'
+
+          ^
+ABORT - Cannot OPEN source file (See Section 3.1.2 in Lahey Programmer's
+Reference Manual).
+
+F77L-EM/32 - FORTRAN 77, Version 4.01;
+(C) Copyright 1988 through 1991; Lahey Computer Systems, Inc.
+
+Compiling line     1:       PROGRAM TEST
+Lattice C 3.0
+
+	PGM=Lattice C 3.0
+	SRE=
+	RRE=
+	XTR=
+
+Logitech Modula-2
+
+	PGM=Logitech Modula-2
+	SRE=
+	RRE=
+	XTR=
+
+MCC68000
+
+	PGM=MCC68000
+	SRE=^(<q>), line (<i>) pos (<i>); (\(E|W\) .+)$
+	RRE=/F=\0/L=\3/C=\4/M=\5
+	XTR=
+
+"bios68k.c", line 9 pos 22; (E) syntax error; unexpected symbol: "="
+"./psos.h", line 159 pos 1; (E) [ANSI] parameter declaration outside() in a prototype definition
+"bios68k.c", line 68 pos 22; (E) syntax error; unexpected symbol: "/"
+"bios68k.c", line 68 pos 31; (E) syntax error; unexpected symbol: "off"
+"bios68k.c", line 69 pos 17; (E) syntax error; unexpected symbol: ";"
+"bios68k.c", line 68 pos 24; (E) undeclared identifier "cursor"
+"bios68k.c", line 68 pos 35; (E) undeclared identifier "mode"
+"bios68k.c", line 88 pos 17; (E) undeclared identifier "j"
+"bios68k.c", line 89 pos 14; (E) syntax error; unexpected symbol: "]"
+"bios68k.c", line 217 pos 16; (W) [ANSI] argument is incompatible with formal parameter type
+"bios68k.c", line 233 pos 4; (E) inconsistent redeclaration of "snsofw"
+ 9 Errors	  1 Warning   27 Informationals (suppressed)
+MDL Compiler
+
+	PGM=MDL Compiler
+	SRE=^(<p>)\((<i>)\) : (.@)$
+	RRE=/F=\0/L=\3/M=\4
+	XTR=
+
+MicroStation Resource Compiler 05.05.02
+   Generating header file (c:\progra~1\ustation\mdl\objects\msmline.h) ...
+done.
+MicroStation Resource Compiler 05.05.02
+MicroStation Resource Compiler 05.05.02
+MicroStation Development Language Compiler 05.05.02
+..\msmline.mc(52) : warning: mdlParse_loadCommandTable does not have an ANSI function declaration
+..\msmline.mc(53) : warning: mdlOutput_error does not have an ANSI function declaration
+..\msmline.mc(55) : warning: mdlResource_openFile does not have an ANSI function declaration
+..\msmline.mc(56) : warning: mdlState_registerStringIds does not have an ANSI function declaration
+..\msmline.mc(57) : warning: mdlDialog_open does not have an ANSI function declaration
+..\msmline.mc(68) : warning: mdlState_startPrimitive does not have an ANSI function declaration
+..\msmline.mc(79) : warning: mdlState_setFunction does not have an ANSI function declaration
+..\msmline.mc(80) : warning: mdlState_dynamicUpdate does not have an ANSI function declaration
+..\msmline.mc(81) : warning: mdlOutput_rscPrintf does not have an ANSI function declaration
+..\msmline.mc(91) : warning: mdlLine_create does not have an ANSI function declaration
+..\msmline.mc(102) : warning: mdlElement_display does not have an ANSI function declaration
+..\msmline.mc(103) : warning: mdlElement_add does not have an ANSI function declaration
+MicroStation Development Language Linker  05.05.02
+MicroStation Resource Librarian 05.05.02
+Bentley Systems Make Utility. Version 5.99, 1994
+Tue Dec 10 23:41:08 1996
+
+[== Building c:\progra~1\ustation\mdl\objects\msmline.h, (.\msmline.r) ==]
+c:\progra~1\ustation\mdl\bin\rcomp @c:\progra~1\ustation\mdl\objects\temp.cmd
+
+[== Building c:\progra~1\ustation\mdl\objects\msmline.rsc, (.\msmline.r) ==]
+c:\progra~1\ustation\mdl\bin\rcomp @c:\progra~1\ustation\mdl\objects\temp.cmd
+
+[== Building c:\progra~1\ustation\mdl\objects\msmlndlg.rsc, (.\msmlndlg.r) ==]
+c:\progra~1\ustation\mdl\bin\rcomp @c:\progra~1\ustation\mdl\objects\temp.cmd
+
+[== Building c:\progra~1\ustation\mdl\objects\msmline.mo, (.\msmline.mc) ==]
+c:\progra~1\ustation\mdl\bin\mcomp @c:\progra~1\ustation\mdl\objects\temp.cmd
+
+[== Building c:\progra~1\ustation\mdl\objects\msmline.mp,
+(c:\progra~1\ustation\mdl\objects\msmline.mo) ==]
+c:\progra~1\ustation\mdl\bin\mlink @c:\progra~1\ustation\mdl\objects\temp.cmd
+
+[== Building c:\progra~1\ustation\mdlapps\msmline.ma,
+(c:\progra~1\ustation\mdl\objects\msmline.mp) ==]
+c:\progra~1\ustation\mdl\bin\rlib @c:\progra~1\ustation\mdl\objects\make.opt
+Tue Dec 10 23:41:24 1996, elapsed time: 0:16
+Meridian ADA
+
+	PGM=Meridian ADA
+	SRE=^(<q>), (<i>): (.+)$
+	RRE=/F=\0/L=\3/M=\4
+	XTR=
+
+Meridian Ada Compiler [v4.1.4E Oct 21, 1992] Target 80386
+"C:\GUARD\GUITEST.ada", 11: identifier not found "terminal_io" [LRM 4.1/3]
+"C:\GUARD\GUITEST.ada", 11: identifier not found "terminal_io" [LRM 4.1/3]
+"C:\GUARD\GUITEST.ada", 25: missing ")"
+"C:\GUARD\GUITEST.ada", 25: missing ")"
+Metaware
+
+	PGM=Metaware
+	SRE=^(w|e) "(<p>)",L(<i>)(:)|(/C(<i>)(.@):)<b1>(.@)$
+	RRE=/F=\1/L=\4/C=\7/M=\0\8: \9
+	XTR=/X=M+/MP=D1/MS=^\|<b0>( .+)$/MR=//M=\0
+
+Metaware Make Utility  Version 1.0
+(c) Copyright 1992, MetaWare Incorporated
+
+Hc386 @Hcc.opt -c llhmain.c
+w "llhmisc.c",L215/C50(#88):     "from ISO routine"
+|    Expression has no side effects
+w "llhmisc.c",L347: variable "c00" is never referenced.
+e "llhmisc.c",L349/C20: Just testing this
+No errors   1 Warning
+
+E "C:\PRJ\SRC\TEST.c",L606/C16(#237):    b: Identifier is undeclared.
+E "C:\PRJ\SRC\TEST.c",L613:    GSM_DED_CNTRL_CHAN
+|    switch() (at "C:\PRJ\SRC\TEST.c",L571/C4) to this case skips ...
+Micro Focus COBOL
+
+	PGM=Micro Focus COBOL
+	EMAC=ERRMACS^Err_MFCobol
+	SRE=
+	RRE=
+	XTR=
+
+Microsoft
+
+  PGM=Microsoft
+  SRE=^(.@make : )|(.@\.(exe)|(obj) : )|((<p>)\((<i>)\) : )((fatal)|(error)|(warning) .@: .@)$
+  RRE=/F=\5/L=\8/M=\0\9XTR=
+
+Microsoft (R) Program Maintenance Utility   Version 1.63.7305
+Copyright (C) Microsoft Corp 1988-1997. All rights reserved.
+
+	cl -c -W3 -DCRTAPI1=_cdecl -DCRTAPI2=_cdecl -nologo -D_X86_=1 -D_WINNT -D_WIN32_WINNT=0x0400 -D_WIN32_IE=0x0400 -DWINVER=0x0400 -DWIN32  -D_WIN32 -Z7 -Od reversi.c
+reversi.c
+reversi.c(153) : error C2146: syntax error : missing ';' before identifier 'curpoint'
+reversi.c(464) : warning C4028: formal parameter 4 different from declaration
+rev.obj : error LNK2001: unresolved external symbol _finalscore
+reversi.exe : fatal error LNK1120: 1 unresolved externals
+NMAKE : fatal error U1077: 'D:\MICROS~1\MICROS~1\VC98\BIN\cl.exe' : return code '0x2'
+Stop.
+Microsoft C
+
+	PGM=Microsoft C
+	EMAC=ERRMACS^ErrMicrosoft
+	SRE=
+	RRE=
+	XTR=
+
+MS Pascal
+
+	PGM=MS Pascal
+	SRE=^<b1>(<i>)<b1>(-*\^)(.+)$
+	RRE=/L=\0/C=\1/M=\2
+	XTR=
+
+Microsoft (R) Pascal Compiler
+Version 4.00
+(C) Copyright Microsoft Corp 1987-1988. All rights reserved.
+    10      3   begin
+    11      4     writeln ('Hello
+	    4   ----------------^Warning 105 End Of String Not Found
+	    4   -----------------^Warning 238 Assumed OUTPUT
+	    4   -----------------^Warning 169 Insert )
+    00      5   end;
+	    5   ---^185 Invalid Symbol Begin Skip
+ Pass One   3 Warning Detected
+ Pass One     1 Errors Detected
+noddy.pas
+MS Pascal 3.3
+
+	PGM=MS Pascal 3.3
+	SRE=
+	RRE=
+	XTR=
+
+MSC-51 Assembler
+
+	PGM=MSC-51 Assembler
+	SRE=^\*# ((error)|(warning) .#) IN (LINE (<i>) OF (<p>))|(<i> \((<p>), LINE (<i>)\))(: .#)$
+	RRE=/F=\5\9/L=\4\~2/M=\0\~3
+	XTR=
+
+MS-DOS MSC-51 MACRO ASSEMBLER A51 X4.97
+(C) REIL ELEKTRONIK GmbM / Franklin Software Inc. 1988-1994
+
+ASSEMBLY COMPLETE.  0 WARNING(S). 0 ERROR(S)
+
+MS-DOS MSC-51 MACRO ASSEMBLER A51 X4.97
+(C) REIL ELEKTRONIK GmbM / Franklin Software Inc. 1988-1994
+
+ASSEMBLY COMPLETE.  0 WARNING(S). 0 ERROR(S)
+
+MS-DOS MSC-51 MACRO ASSEMBLER A51 X4.97
+(C) REIL ELEKTRONIK GmbM / Franklin Software Inc. 1988-1994
+
+
+DOS MACRO ASSEMBLER A51 X4.97
+
+NO OBJECT MODULE REQUESTED
+
+ASSEMBLER INVOKED BY: C:\A51\BIN\A51.EXE E:\DLBASE\CODE\BACKGND.SRC DEBUG SET(DOECHO=0 ERRORPRINT
+
+
+LOC  OBJ            LINE      SOURCE
+
+
+C130                 186                     call    lc dcmd
+*** _________________________________________^
+*** ____________________________________________________^
+*** ERROR #39 IN 186 (E:\DLBASE\CODE\BACKGND.SRC, LINE 186): NUMBER OF OPERANDS DOES NOT MATCH INSTRUCTION
+*** ERROR #10 IN 186 (E:\DLBASE\CODE\BACKGND.SRC, LINE 186): SYNTAX ERROR
+
+ASSEMBLY COMPLETE.  0 WARNING(S). 2 ERROR(S)
+
+
+MS-DOS MSC-51 MACRO ASSEMBLER A51 X4.97
+(C) REIL ELEKTRONIK GmbM / Franklin Software Inc. 1988-1994
+
+ASSEMBLY COMPLETE.  0 WARNING(S). 0 ERROR(S)
+
+MS-DOS MSC-51 MACRO ASSEMBLER A51 X4.97
+(C) REIL ELEKTRONIK GmbM / Franklin Software Inc. 1988-1994
+
+ASSEMBLY COMPLETE.  0 WARNING(S). 0 ERROR(S)
+
+MS-DOS MSC-51 MACRO ASSEMBLER A51 X4.97
+(C) REIL ELEKTRONIK GmbM / Franklin Software Inc. 1988-1994
+
+ASSEMBLY COMPLETE.  0 WARNING(S). 0 ERROR(S)
+
+MS-DOS MCS-51 MACRO ASSEMBLER A51 V5.02
+Copyright (c) 1995 Archimedes Software, Inc.  All rights reserved.
+
+
+DOS MACRO ASSEMBLER A51 V5.02
+
+NO OBJECT MODULE REQUESTED
+
+ASSEMBLER INVOKED BY: K:\LANG\ARCHIMED\BIN\A51.EXE DASMAIN.ASM
+
+
+
+LOC  OBJ            LINE     SOURCE
+
+
+
+                      12     *****************************************************************************
+
+*** _________________________^
+
+*** ERROR #10 IN 12 (DASMAIN.ASM, LINE 12): SYNTAX ERROR
+
+                     307             PUBLIC          ERRCTR, FLSHMS, DISSGN, RESPON, RESPOF, STATEA, MAPBT0
+
+*** _________________________________________________________________________^
+
+*** ERROR #46 IN 307 (DASMAIN.ASM, LINE 58): UNDEFINED SYMBOL (PASS-2)
+
+                     318             PUBLIC          DEFDLY,
+
+*** _______________________________________________________^
+
+*** ERROR #10 IN 318 (DASMAIN.ASM, LINE 69): SYNTAX ERROR
+
+                     400     RESPON  EQXU    02H             ;"CTRL" BYTE - BIT 1 - RESPONSE MESSAGE WANTED
+
+*** _________________________^
+
+*** _________________________________^
+
+*** ERROR #10 IN 400 (DASMAIN.ASM, LINE 151): SYNTAX ERROR
+
+*** ERROR #10 IN 400 (DASMAIN.ASM, LINE 151): SYNTAX ERROR
+
+                     522             XUSING  0               ;ASSEMBLER USES REGISTER BANK 0
+
+*** _________________________________^
+
+*** _________________________________________^
+
+*** ERROR #10 IN 522 (DASMAIN.ASM, LINE 273): SYNTAX ERROR
+
+*** ERROR #10 IN 522 (DASMAIN.ASM, LINE 273): SYNTAX ERROR
+
+0026                 523     START:  PUSH    AR0
+
+*** _________________________________________^
+
+*** ERROR #54 IN 523 (DASMAIN.ASM, LINE 274): MISSING 'USING' INFORMATION
+
+02BF                 946     TST99B: PUSH    AR0             ;SAVE INDICATOR LED POINTER
+
+*** _________________________________________^
+
+*** ERROR #54 IN 946 (DASMAIN.ASM, LINE 659): MISSING 'USING' INFORMATION
+
+02C2                 948             POP     AR0             ;RESTORE INDICATOR LED POINTER
+
+*** _________________________________________^
+
+*** ERROR #54 IN 948 (DASMAIN.ASM, LINE 661): MISSING 'USING' INFORMATION
+
+0387                1098     TST96B: PUSH    AR0             ;SAVE INDICATOR LED POINTER
+
+*** _________________________________________^
+
+*** ERROR #54 IN 1098 (DASMAIN.ASM, LINE 805): MISSING 'USING' INFORMATION
+
+038A                1100             POP     AR0             ;RESTORE INDICATOR LED POINTER
+
+*** _________________________________________^
+
+*** ERROR #54 IN 1100 (DASMAIN.ASM, LINE 807): MISSING 'USING' INFORMATION
+
+
+ASSEMBLY COMPLETE.  0 WARNING(S), 12 ERROR(S)
+
+
+MS-DOS MCS-51 MACRO ASSEMBLER A51 V5.02
+Copyright (c) 1995 Archimedes Software, Inc.  All rights reserved.
+
+
+DOS MACRO ASSEMBLER A51 V5.02
+
+OBJECT MODULE PLACED IN COMMS.OBJ
+
+ASSEMBLER INVOKED BY: K:\LANG\ARCHIMED\C51\BIN\A51.EXE COMMS.A51
+
+
+
+LOC  OBJ            LINE     SOURCE
+
+
+
+0000 7811            343     MOV     R0,#1111H
+
+*** _____________________________________^
+
+*** WARNING #53 IN 343 (COMMS.A51, LINE 102): VALUE HAS BEEN TRUNCATED TO 8 BITS
+
+
+ASSEMBLY COMPLETE.  1 WARNING(S), 0 ERROR(S)
+
+
+ASSEMBLY COMPLETE.  1 WARNING(S), 0 ERROR(S)
+-----------------------------------------------------------------------
+
+***************************************************************************************
+                  COMPILE with ERRORS
+***************************************************************************************
+
+MS-DOS C51 COMPILER V5.02
+Copyright (c) 1995 Archimedes Software, Inc.  All rights reserved.
+*** WARNING 280 IN LINE 907 OF D20.C51: 'data_ptr': unreferenced local variable
+*** WARNING 280 IN LINE 908 OF D20.C51: 'shortlong': unreferenced local variable
+*** WARNING 280 IN LINE 910 OF D20.C51: 'j': unreferenced local variable
+*** ERROR 129 IN LINE 47 OF D20.C51: missing ';' before 'ADDR_HI_REG'
+
+C51 COMPILATION COMPLETE.  3 WARNING(S), 1 ERROR(S)
+
+***************************************************************************************
+                   COMPILE w/o ERRORS
+***************************************************************************************
+
+MS-DOS C51 COMPILER V5.02
+Copyright (c) 1995 Archimedes Software, Inc.  All rights reserved.
+
+C51 COMPILATION COMPLETE.  0 WARNING(S),  0 ERROR(S)
+
+ MS-DOS C51 COMPILER V5.10
+Copyright (c) 1995 Archimedes Software, Inc.  All rights reserved.
+*** ERROR 318 IN LINE 14 OF a51c.h: can't open file 'io51.h'
+*** ERROR 318 IN LINE 20 OF APP20051.C51: can't open file 'arcdef.h'
+*** ERROR 141 IN LINE 21 OF APP20051.C51: syntax error near ';'
+*** ERROR 141 IN LINE 22 OF APP20051.C51: syntax error near ';'
+*** ERROR 318 IN LINE 25 OF APP20051.C51: can't open file 'net20051.h'
+*** ERROR 141 IN LINE 31 OF APP20051.C51: syntax error near 'unsigned'
+*** ERROR 202 IN LINE 64 OF APP20051.C51: 'PCON': undefined identifier
+*** ERROR 202 IN LINE 65 OF APP20051.C51: 'TH1': undefined identifier
+*** ERROR 202 IN LINE 66 OF APP20051.C51: 'SCON': undefined identifier
+*** ERROR 202 IN LINE 67 OF APP20051.C51: 'TMOD': undefined identifier
+*** ERROR 202 IN LINE 68 OF APP20051.C51: 'TCON': undefined identifier
+*** WARNING 209 IN LINE 80 OF APP20051.C51: '_gets': too few actual
+parameters
+*** WARNING 209 IN LINE 101 OF APP20051.C51: '_gets': too few actual
+parameters
+*** WARNING 209 IN LINE 151 OF APP20051.C51: '_gets': too few actual
+parameters
+*** WARNING 209 IN LINE 190 OF APP20051.C51: '_gets': too few actual
+parameters
+*** WARNING 209 IN LINE 195 OF APP20051.C51: '_gets': too few actual
+parameters
+
+C51 COMPILATION COMPLETE.  10 WARNING(S),  13 ERROR(S)
+
+Multi_Edit
+
+	PGM=Multi_Edit
+	ACMAC=COMPILE^PostCmpMultiEdit
+	SRE=^(<p>)\((<i>),<b0>(<i>)\): (Error <i>:.#)$
+	RRE=/F=\0/L=\3/C=\4/M=\5
+	XTR=
+
+Multi-Edit for Windows CMACW Macro Language Compiler V7.10d
+D:\SRC\MEW\WATCOM\WATCOM.S(53, 3): ERROR 2: ";" Expected
+PCM C Compiler
+
+	PGM=PCM C Compiler
+	SRE=^\*@ "(<p>)" Line<b1>(<i>): (Error \#<i>:.@)$
+	RRE=/F=\0/L=\3/M=\4
+	XTR=
+
+C:\BLIND\B104>\pic_c\pcm -c b104.c
+PCM C Compiler, Copyright (C) 1994-95, CCS,  Version 1.984
+Licensed for use on one PC to:
+Tom Rafferty, Data Industrial Corp
+
+*** "b104.C" Line  40: Error #52: Undefined identifier
+
+C:\BLIND\B104>
+
+BTW, the compiler's manufacturer is
+Custom Computer Services
+PO Box 11191
+Milwaukee, WI
+53211
+414-781-2794 x30
+
+web: (found off of the 3rd party microchip page)
+http://execpc.com/~ccs/picc.html
+
+lemme know if you can see what the problem is,
+
+thanks,
+
+John H. Waygan
+Computer Engineer
+
+===============================================
+Data Industrial Corporation
+PO Box 740
+11 Industrial Drive
+Mattapoisett, Massachusetts
+02739-0740
+
+508-758-6390
+fax - 508-758-4057
+
+dic@dataindus.com
+http://www.dataindus.com/
+================================================
+PLM51
+
+	PGM=PLM51
+	EMAC=ERRMACS^Err_Intel
+	SRE=
+	RRE=
+	XTR=
+
+Power Basic
+
+	PGM=Power Basic
+	SRE=^(<p>)\((<i>):(<i>)\): ((Error)|(Warning) <i>: .@)$
+	RRE=/F=\0/L=\3/C=\4/M=\5
+	XTR=
+
+Power C
+
+	PGM=Power C
+	EMAC=ERRMACS^ErrPowerC
+	SRE=
+	RRE=
+	XTR=
+
+Power C 1.2.0
+
+	PGM=Power C 1.2.0
+	SRE=^<b1>(<i>: .+)$
+	RRE=/M=\0
+	XTR=/X=FLC/FP=B/FS=^(<p>)\((<i>)\):.+$/FR=//F=\0//L=\3/CP=B/CS=^\*+(<b0>\^).+$/CR=//C=\0
+
+Power C - Version 2.2.0
+(C) Copyright 1989-1992 by Mix Software
+name.C(4):main(int argc, char argv[*])
+*********                           ^ 50,187
+       50: Constant expected
+      187: Array subscript must be int
+------------------------------------------------------------
+name.C(10):          else name=argv[0];
+**********          ^ 14             ^ 30
+       14: ';' expected
+       30: Invalid type in assignment
+Power C 2.0
+
+	PGM=Power C 2.0
+	EMAC=ERRMACS^ErrPowerC_20
+	SRE=
+	RRE=
+	XTR=
+
+RBASE_5
+
+	PGM=RBASE_5
+	SRE=
+	RRE=
+	XTR=
+
+Realia COBOL
+
+	PGM=Realia COBOL
+	EMAC=ERRMACS^Err_RealiaCobol
+	SRE=
+	RRE=
+	XTR=
+
+RM/COBOL-85 Compiler
+
+	PGM=RM/COBOL-85 Compiler
+	SRE=^\*@<b1><i>\)<b1><i>: E (.@)$
+	RRE=/M=\0
+	XTR=/X=L/LP=U/LS=^<b1>(<i>) .@$/LR=//L=\0
+
+
+RM/COBOL-85 Compiler - Version 5.01.01 for DOS 2.00+.
+Configured for 001 user.
+Copyright (c) 1985, 1990 by Ryan McFarland Corp.  All rights reserved.
+Registration number: GK-0000-00287-01
+
+RM/COBOL-85 (Version 5.01.01) for DOS 2.00+    12/05/96  09:21:52    Page 1
+Source file: D:\ARC\AUTOARC             Options: C T Y O=D:\INS
+
+ LINE   DEBUG     PG/LN -A 1 B..+....2....+....3....+....4....+....5....+....6.
+
+    1                    IDENTIFICATION DIVISION.
+    2                    PROGRAM-ID.  AUTOARC.
+    3                   *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*
+    4                   * PURPOSE:  MONTHLY PURGE AND ARCHIVE FOR POLICIES
+    5                   *           THAT HAVE BEEN EXPIERED MORE THAN 1 YEAR.
+    6                   *
+    7                   * SPECIAL:  FIRST RUN LOOKS FOR ACTIVE RECORDS AND BUIL
+    8                   *           NEW QUOTE FILES FIRST TO SAVE TIME.
+    9                   *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*
+   10                   *  DATE     BY  VER  DESC.
+   11                   *------------------------------------------------------
+   12                   * 09/26/96  RH  001  NEW PROGRAM,  MODIFIED FROM AIA
+   13                   * 10/04/96  RH  002  CHANGE TO 6 MO.
+   14                   * 10/30/96  RH  003  START ON EX DATE. READ THRU ARCHIV
+   15                   * 11/14/96  RH  004  SUB DEVIDE PROGRAM. GIVE ABILITY T
+   16                   *                    STAGES TO ACCOMODATE TIME CONSTRAI
+   17                   *-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*
+   18                    ENVIRONMENT DIVISION.
+   19                    CONFIGURATION SECTION.
+   20                    SOURCE-COMPUTER.  MSDOS.
+   21                    OBJECT-COMPUTER.  MSDOS.
+   22                    INPUT-OUTPUT SECTION.
+   23                    FILE-CONTROL.
+   24                     COPY SQTECAR.
+   32                     COPY SQUOTE.
+   44                     COPY SQTE.
+   51                     COPY SPOLP.
+   58                     COPY SENDORS.
+Open error for file SAQTECR.
+   64          +1+                  FILE STATUS IS J-STAT.
+   65
+   66                   *-ARCHIVE FILES
+Open error for file SAQUOTE.
+   67                     COPY SAQTECR.
+                               $      $
+*****   1) 0133: E Text-name or file-name in COPY statement is not accessible t
+*****   2) 0005: I Scan resumed.
+
+Open error for file SAQTE.
+   68                     COPY SAQUOTE.
+                               $      $
+*****   1) 0133: E Text-name or file-name in COPY statement is not accessible t
+*****   2) 0005: W Scan resumed.
+*****Previous diagnostic message occurred at line 67.
+
+
+ 1574    000031   004        IF F-CHOICE = '2'
+                             $  $
+*****   1) 0005: I Scan resumed.
+*****   2) 0263: E Identifier is not defined. (scan suppressed).
+*****Previous diagnostic message occurred at line 1573.
+
+ 1575    000034   004           MOVE '         ARCHIVE ONLY' TO F-TITLE
+                                $                               $
+*****   1) 0005: I Scan resumed.
+*****   2) 0263: E Identifier is not defined. (scan suppressed).
+*****Previous diagnostic message occurred at line 1574.
+SASM
+
+	PGM=SASM
+	SRE=^\x07File -> (<p>)<b1>((Error)|(Warning) -> .+ at line \#(<i>))$
+	RRE=/F=\0/L=\6/M=\3
+	XTR=
+
+MAKE Version 3.6  Copyright (c) 1992 Borland International
+
+Available memory 1817136 bytes
+
+        SASM -b -r main.asm
+
+SASM Version 1.33d - Copyright 1989, 1990, 1991, 1992 Sculptured Software Inc.
+------------------------------------------------------------------------------
+File -> rs232.asm   Warning -> Ind. long address generated at line #190
+File -> sprites.asm   Error -> Illegal addressing mode at line #361
+File -> sprites.asm   Warning -> Ind. long address generated at line #362
+File -> sprites.asm   Error -> Illegal addressing mode at line #368
+File -> sprites.asm   Error -> Illegal addressing mode at line #371
+File -> actors.asm   Warning -> Ind. long address generated at line #79
+File -> actors.asm   Warning -> Ind. long address generated at line #81
+File -> actors.asm   Warning -> Ind. long address generated at line #84
+File -> actors.asm   Warning -> Ind. long address generated at line #97
+File -> actors.asm   Warning -> Ind. long address generated at line #101
+File -> actors.asm   Warning -> Ind. long address generated at line #105
+File -> actors.asm   Warning -> Ind. long address generated at line #114
+File -> actors.asm   Warning -> Ind. long address generated at line #118
+File -> actors.asm   Warning -> Ind. long address generated at line #120
+File -> actors.asm   Warning -> Ind. long address generated at line #184
+File -> actors.asm   Error -> Illegal addressing mode at line #185
+File -> actors.asm   Warning -> Ind. long address generated at line #222
+File -> actors.asm   Error -> Illegal addressing mode at line #223
+File -> actors.asm   Warning -> Ind. long address generated at line #372
+File -> actors.asm   Warning -> Ind. long address generated at line #376
+File -> main.asm   Warning -> Ind. long address generated at line #123
+File -> main.asm   Warning -> Ind. long address generated at line #125
+File -> main.asm   Error -> Illegal addressing mode at line #130
+File -> main.asm   Error -> Illegal addressing mode at line #132
+File -> main.asm   Warning -> Ind. long address generated at line #500
+
+Assembly Statistics
+-------------------
+Total number of symbol definitions= 903
+6073 lines processed in 1.4 seconds
+4338 lines per second,  260271 lines per minute
+7 error(s), 18 warning(s) in assembly
+memory left = 238512
+SQL File
+
+	PGM=SQL File
+	EMAC=ERRMACS^ErrMicrosoft
+	SRE=
+	RRE=
+	XTR=
+
+SVS Fortran
+
+	PGM=SVS Fortran
+	EMAC=ERRMACS^Err_SVS_Fortran
+	SRE=
+	RRE=
+	XTR=
+
+Salford FTN77
+
+	PGM=Salford FTN77
+	EMAC=ERRMACS^ErrSalfordFTN7
+	SRE=
+	RRE=
+	XTR=
+
+Softools
+
+	PGM=Softools
+	SRE=^(<p>)\[(<i>)\] - ((Warning)|(Error)|(Fatal).+)$
+	RRE=/F=\0/L=\3/M=\4
+	XTR=
+
+Softools, Inc. ** Advanced Macro Assembler ** Version 2.23
+Copyright (c) 1988 - 1993 Softools, Inc. ** All rights reserved.
+Supports: 8085 Z80 Z18x HD64180 HD647180 Z280
+
+Writing: C:\UHAUL2\UTEST.OBJ
+Writing: C:\UHAUL2\UTEST.LST
+
+Pass  1: C:\UHAUL2\UTEST.ASM
+  163						INCLUDE	"ASCII.INC"	;STANDARD ASCII EQUATES
+UTEST.ASM[163] - Warning 177: Extra or illegal characters on source line.
+
+  354 0001'					LD	NOPRN),A	;SAVE PRINT FLAG
+UTEST.ASM[354] - Error 22: Parenthesis mismatch in expression.
+
+Softools, Inc. ** Control Cross-C Compiler ** Version 1.59e
+Copyright 1989 - 1993, Softools, Inc.  All rights reserved.
+Supports: Z80 Z180/HD64180 HD647180
+
+Reading: C:\CBASE20\CTEST.C
+CTEST.C[53] - Warning 770: Initializer is partially bracketed.
+CTEST.C[60] - Warning 770: Initializer is partially bracketed.
+CTEST.C[85] - Error 425 'get_bank ()': 'g' is not a structure or union member
+	identifier.
+Stonybrook Modula-2
+
+	PGM=Stonybrook Modula-2
+	EFILE=<NAME>.ERR
+	EMAC=ERRMACS^ErrStonyBrookM2
+	SRE=
+	RRE=
+	XTR=
+
+Symantec C, C++
+
+	PGM=Symantec C, C++
+	EMAC=ERRMACS^ErrMicrosoft
+	SRE=
+	RRE=
+	XTR=
+
+TDBS
+
+	PGM=TDBS
+	EMAC=ERRMACS^ErrTDBS
+	SRE=
+	RRE=
+	XTR=
+
+TDBS Compiler [1.10], Copyright 1990 by Philip L. Becker, Ltd.
+
+Compiling [AMER-CYB.PRG] (main)...   41 records
+Compiling [AMER-CYB.PRG] SYSOP...
+[  69][1030] Invalid operator
+[ 196][1045] Missing ENDIFs
+  154 records
+Compiling [AMER-CYB.PRG] DISPREC...  104 records
+Compiling [AMER-CYB.PRG] MYBROWSE...   56 records
+Compiling [AMER-CYB.PRG] EXPBROWS...
+[ 379][1013] Unknown verb
+   60 records
+Compiling [AMER-CYB.PRG] NUBROWSE...   60 records
+Compiling [AMER-CYB.PRG] BACKBROW...
+[ 504][1026] Missing quote
+[ 562][1046] Missing ENDDOs
+   86 records
+Compiling [AMER-CYB.PRG] EDITREC...   64 records
+Compiling [AMER-CYB.PRG] TOPRNTR...   57 records
+Compiling [AMER-CYB.PRG] NOPRNTR...   25 records
+
+*Missing Procedures*
+MYPRINT
+DISPRECW
+
+PASS 1 Aborted!
+-- Aborted during PASS 1 --
+TI C
+
+	PGM=TI C
+	SRE=^(<q>), line (<i>): (.+)$
+	RRE=/F=\0/L=\3/M=\4
+	XTR=
+
+OPUS MAKE Version 6.03
+Copyright OPUS Software. All rights reserved.
+
+dspcl -q -v50 -s -ft d:/ -c DSP.c
+[dsp.c]
+"dsp.c", line 30: [F092] 'f' undefined
+"dsp.c", line 30: [F001] syntax error at or near symbol 'Fast_Loop'
+"dsp.c", line 99: [F092] 'L' undefined
+"dsp.c", line 99: [F001] syntax error at or near symbol '}'
+"dsp.c", line 104: [F001] syntax error at or near symbol 'void'
+TI370 Assembler
+
+	PGM=TI370 Assembler
+	SRE=
+	RRE=
+	XTR=
+
+Table Assembler
+
+	PGM=Table Assembler
+	SRE=
+	RRE=
+	XTR=
+
+TeX
+
+	PGM=TeX
+	EFILE=<NAME>.LOG
+	EMAC=ERRMACS^ErrTeX
+	SRE=
+	RRE=
+	XTR=
+
+Telxon Tcal V3.3
+
+	PGM=Telxon Tcal V3.3
+	EMAC=ERRMACS^ErrTelxonTCal
+	SRE=
+	RRE=
+	XTR=
+
+Turbo Assembler
+
+	PGM=Turbo Assembler
+	SRE=^(\*\**(Error)|(Warning)|(Fatal)\**) (<p>)\((<i>)\) (.+)$
+	RRE=/F=\4/L=\7/M=\0 \8
+	XTR=
+
+Turbo Assembler  Version 2.0  Copyright (c) 1988, 1990 Borland International
+
+Assembling file:   C:\SRC\ESTEST.ASM  to  ESTEST.OBJ
+**Error** header.inc(1) Name must come first
+**Error** header.inc(2) Code or data emission to undeclared segment
+**Error** header.inc(3) Can't use this outside macro
+**Error** C:\SRC\ESTEST.ASM(33) Undefined symbol: QQ
+*Warning* C:\SRC\ESTEST.ASM(38) Reserved word used as symbol: STACK
+Turbo Pascal
+
+	PGM=Turbo Pascal
+	SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$
+	RRE=/F=\1/L=\4/M=\5
+	XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+
+Borland Pascal  Version 7.0  Copyright (c) 1983,92 Borland International
+D:\ERROR.PAS(1)
+D:\ERROR.PAS(1)
+D:\ERROR.PAS(7): Error 3: Unknown identifier.
+ j := 0;
+ ^
+Turbo Pascal 5.0
+
+	PGM=Turbo Pascal 5.0
+	SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$
+	RRE=/F=\1/L=\4/M=\5
+	XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+
+Borland Pascal  Version 7.0  Copyright (c) 1983,92 Borland International
+D:\ERROR.PAS(1)
+D:\ERROR.PAS(1)
+D:\ERROR.PAS(7): Error 3: Unknown identifier.
+ j := 0;
+ ^
+Turbo Pascal 5.5
+
+	PGM=Turbo Pascal 5.5
+	SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$
+	RRE=/F=\1/L=\4/M=\5
+	XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+
+Borland Pascal  Version 7.0  Copyright (c) 1983,92 Borland International
+D:\ERROR.PAS(1)
+D:\ERROR.PAS(1)
+D:\ERROR.PAS(7): Error 3: Unknown identifier.
+ j := 0;
+ ^
+Turbo Pascal 6.0
+
+	PGM=Turbo Pascal 6.0
+	SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$
+	RRE=/F=\1/L=\4/M=\5
+	XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+
+Borland Pascal  Version 7.0  Copyright (c) 1983,92 Borland International
+D:\ERROR.PAS(1)
+D:\ERROR.PAS(1)
+D:\ERROR.PAS(7): Error 3: Unknown identifier.
+ j := 0;
+ ^
+Virtual Pascal
+
+	PGM=Virtual Pascal
+	SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$
+	RRE=/F=\1/L=\4/M=\5
+	XTR=/X=C/CP=D2/CS=^(\.@\^)$/CR=//C=\0
+
+Virtual Pascal  Version 1.10 Copyright (C) 1996 fPrint UK Ltd
+
+E:\PAS\SYSTOOLS\TEST\XTCOLL2.PAS(1)
+E:\PAS\SYSTOOLS\STDEFINE.INC(1)
+E:\PAS\SYSTOOLS\STDEFINE.INC(160)
+
+E:\PAS\SYSTOOLS\TEST\XTCOLL2.PAS(10)
+E:\PAS\SYSTOOLS\TEST\XTCOLL2.PAS(83): Error 3: Unknown identifier 'randomx'
+      l := randomx(Nodes);
+...........^
+Visual C++
+
+	PGM=Visual C++
+  SRE=^(.@make : )|(.@\.(exe)|(obj) : )|((<p>)\((<i>)\) : )((fatal)|(error)|(warning) .@: .@)$
+  RRE=/F=\5/L=\8/M=\0\9
+	XTR=
+
+Microsoft (R) Program Maintenance Utility   Version 1.63.7305
+Copyright (C) Microsoft Corp 1988-1997. All rights reserved.
+
+	cl -c -W3 -DCRTAPI1=_cdecl -DCRTAPI2=_cdecl -nologo -D_X86_=1 -D_WINNT -D_WIN32_WINNT=0x0400 -D_WIN32_IE=0x0400 -DWINVER=0x0400 -DWIN32  -D_WIN32 -Z7 -Od reversi.c
+reversi.c
+reversi.c(153) : error C2146: syntax error : missing ';' before identifier 'curpoint'
+reversi.c(464) : warning C4028: formal parameter 4 different from declaration
+rev.obj : error LNK2001: unresolved external symbol _finalscore
+reversi.exe : fatal error LNK1120: 1 unresolved externals
+NMAKE : fatal error U1077: 'D:\MICROS~1\MICROS~1\VC98\BIN\cl.exe' : return code '0x2'
+Stop.
+Watcom C
+
+	PGM=Watcom C
+	SRE=^(<p>)\((<i>)\): ((Error)|(Warning)! E|W<i>:.+)$
+	RRE=/F=\0/L=\3/M=\4
+	XTR=
+
+WATCOM Make Version 3.0
+Copyright by WATCOM Systems Inc. 1988, 1990.  All rights reserved.
+WATCOM is a trademark of WATCOM Systems Inc.
+	wcc386p /d2 /3s /OD /w3 /dDEBUG nuc.c
+WATCOM C/SQL 386 Optimizing Compiler Version 8.0
+Copyright by WATCOM Systems Inc. 1989, 1990.  All rights reserved.
+WATCOM is a trademark of WATCOM Systems Inc.
+c:\wcc.800\include\sys\types.h(7): Error! E1009: Expecting ';' but found 'typedef'
+..\stat.h(18): Error! E1022: Missing or misspelled data type near 'silly'
+..\stat.h(19): Error! E1009: Expecting ';' but found 'struct'
+..\stat.h(20): Error! E1009: Expecting ';' but found '{'
+..\stat.h(29): Error! E1022: Missing or misspelled data type near 'time_t'
+..\stat.h(30): Error! E1022: Missing or misspelled data type near 'time_t'
+..\stat.h(31): Error! E1022: Missing or misspelled data type near 'time_t'
+..\stat.h(33): Error! E1022: Missing or misspelled data type near 'time_t'
+..\stat.h(40): Error! E1061: Expecting data or function declaration, but found '}'
+..\stat.h(40): Error! E1026: Invalid declarator
+..\stat.h(99): Error! E1015: 'stat' is already defined as a variable
+nuc.c(141): Error! E1011: Symbol 'tempEntryNumberPtr' has not been declared
+nuc.c(104): Warning! W202: Symbol 'fileHandle' has been defined, but not referenced
+nuc.c(105): Warning! W202: Symbol 'volumeNumber' has been defined, but not referenced
+nuc.c(103): Warning! W202: Symbol 'tempEntryNumber' has been defined, but not referenced
+nuc.c: 217 lines, included 1794, 3 warnings, 12 errors
+Watcom C++
+
+	PGM=Watcom C++
+	SRE=^\((<i>),(<i>)\): ((Error)|(Warning)! E|W<i>:.+)$
+	RRE=/L=\0/C=\1/M=\2
+	XTR=/X=F/FP=B/FS=^File: (<p>)$/FR=//F=\0
+
+WATCOM C/C++ 386 Compile and Link Utility Version 9.01
+Copyright by WATCOM International Corp. 1988, 1992. All rights reserved.
+WATCOM is a trademark of WATCOM International Corp.
+       wpp386 d:\watcom\dave\sample.cpp  -d2
+WATCOM C++ 386 Optimizing Compiler  Version 0.9
+Copyright by WATCOM International Corp. 1989, 1992. All rights reserved.
+WATCOM is a trademark of WATCOM International Corp.
+********* CONFIDENTIAL - Preliminary software **************
+File: d:\watcom\dave\sample.cpp
+(46,18): Warning! W604: must look ahead to determine whether construct is a declaration/type or an expression
+(46,27): Warning! W595: construct resolved as an expression
+(46,33): Error! E121: syntax error
+(47,18): Warning! W604: must look ahead to determine whether construct is a declaration/type or an expression
+(47,20): Warning! W594: construct resolved as a declaration/type
+(108,11): Error! E067: ending " missing for string literal
+d:\watcom\dave\sample.cpp: 111 lines, included 174, 4 warnings, 2 errors
+Error: Compiler returned a bad status compiling 'd:\watcom\dave\sample.cpp'
+Error(E38): Make error message
+Watcom C/C++
+
+	PGM=Watcom C/C++
+	SRE=^((<p>)\((<i>)\)|(,(<i>)\)): )@((Error)|(Warning)(\(|(! )E|W|F<i>:|(\):))|:.+)$
+	RRE=/F=\1/L=\4/C=\6/M=\7
+	XTR=/X=F/FP=B/FS=^File: (<p>)$/FR=//F=\0
+
+WATCOM Make Version 3.0
+Copyright by WATCOM Systems Inc. 1988, 1990.  All rights reserved.
+WATCOM is a trademark of WATCOM Systems Inc.
+	wcc386p /d2 /3s /OD /w3 /dDEBUG nuc.c
+WATCOM C/SQL 386 Optimizing Compiler Version 8.0
+Copyright by WATCOM Systems Inc. 1989, 1990.  All rights reserved.
+WATCOM is a trademark of WATCOM Systems Inc.
+c:\wcc.800\include\sys\types.h(7): Error! E1009: Expecting ';' but found 'typedef'
+..\stat.h(18): Error! E1022: Missing or misspelled data type near 'silly'
+..\stat.h(19): Error! E1009: Expecting ';' but found 'struct'
+..\stat.h(20): Error! E1009: Expecting ';' but found '{'
+..\stat.h(29): Error! E1022: Missing or misspelled data type near 'time_t'
+..\stat.h(30): Error! E1022: Missing or misspelled data type near 'time_t'
+..\stat.h(31): Error! E1022: Missing or misspelled data type near 'time_t'
+..\stat.h(33): Error! E1022: Missing or misspelled data type near 'time_t'
+..\stat.h(40): Error! E1061: Expecting data or function declaration, but found '}'
+..\stat.h(40): Error! E1026: Invalid declarator
+..\stat.h(99): Error! E1015: 'stat' is already defined as a variable
+nuc.c(141): Error! E1011: Symbol 'tempEntryNumberPtr' has not been declared
+nuc.c(104): Warning! W202: Symbol 'fileHandle' has been defined, but not referenced
+nuc.c(105): Warning! W202: Symbol 'volumeNumber' has been defined, but not referenced
+nuc.c(103): Warning! W202: Symbol 'tempEntryNumber' has been defined, but not referenced
+nuc.c: 217 lines, included 1794, 3 warnings, 12 errors
+
+WATCOM C/C++ 386 Compile and Link Utility Version 9.01
+Copyright by WATCOM International Corp. 1988, 1992. All rights reserved.
+WATCOM is a trademark of WATCOM International Corp.
+       wpp386 d:\watcom\dave\sample.cpp  -d2
+WATCOM C++ 386 Optimizing Compiler  Version 0.9
+Copyright by WATCOM International Corp. 1989, 1992. All rights reserved.
+WATCOM is a trademark of WATCOM International Corp.
+********* CONFIDENTIAL - Preliminary software **************
+File: d:\watcom\dave\sample.cpp
+(46,18): Warning! W604: must look ahead to determine whether construct is a declaration/type or an expression
+(46,27): Warning! W595: construct resolved as an expression
+(46,33): Error! E121: syntax error
+(47,18): Warning! W604: must look ahead to determine whether construct is a declaration/type or an expression
+(47,20): Warning! W594: construct resolved as a declaration/type
+(108,11): Error! E067: ending " missing for string literal
+d:\watcom\dave\sample.cpp: 111 lines, included 174, 4 warnings, 2 errors
+Error: Compiler returned a bad status compiling 'd:\watcom\dave\sample.cpp'
+
+WATCOM Make Version 10.5
+Copyright by WATCOM International Corp. 1988, 1995. All rights reserved.
+WATCOM is a trademark of WATCOM International Corp.
+Warning(W39): Target (x) not mentioned in any makefile
+Error(F38): (x) does not exist and cannot be made from existing files
+Error(E02): Make execution terminated
+
+Zilog Z8 Assembler
+
+	PGM=Zilog Z8 Assembler
+	SRE=^(asm)|((<p>): (<i>)): (.#)$
+	RRE=/F=\2/L=\5/M=\6
+	XTR=
+
+E:\SRC\ZILOG\SAMPLE\LOADER.s: 26: opcode expected
+E:\SRC\ZILOG\SAMPLE\LOADER.s: 37: opcode expected
+asm: 2 errors detected in pass 1
+asm: unknown undefined.
+asm: x undefined.
+asm: y undefined.
+asm: .baddirect undefined.
+asm: 6 errors detected
+Zortech C++
+
+	PGM=Zortech C++
+	SRE=
+	RRE=
+	XTR=
+
+Zortech C++ 2.0
+
+	PGM=Zortech C++ 2.0
+	SRE=
+	RRE=
+	XTR=
+
+Zortech C++ 3.0
+
+	PGM=Zortech C++ 3.0
+	EMAC=ERRMACS^ErrMicrosoft
+	SRE=
+	RRE=
+	XTR=

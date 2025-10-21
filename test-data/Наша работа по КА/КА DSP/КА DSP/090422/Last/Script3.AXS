@@ -1,0 +1,4 @@
+CurrentDS DS1a;
+B1a=B1;B2a=B2;B3a=B3;B4a=B4;B5a=B5;B6a=B6;B7a=B7;B8a=B8;
+V1a=V1-4; V2a=V2-4; V3a=V3-4; V4a=V4-4; V5a=V5-4; V6a=V6-4; V7a=V7-4; V8a=V8-4;
+R1a=R1-8; R2a=R2-8; R3a=R3-8; R4a=R4-8; R5a=R5-8; R6a=R6-8; R7a=R7-8; R8a=R8-8;

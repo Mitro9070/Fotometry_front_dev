@@ -1,0 +1,559 @@
+; $Header: $
+;
+; Update file for the new Compile macros
+;
+Set Log On
+
+;
+; Update pages in MECONFIG.DB
+;
+Set File MECONFIG.DB
+;
+; Update/Add regular expression aliases to MECONFIG.DB
+;
+Set Page REALIAS.DB
+Set Create True
+
+Set Update Dat DS=Alphanumeric
+Dat DS=AlphanumericAS=<a>CS=[A-Za-z0-9]US=[A-Za-z0-9]
+Set Update Dat DS=Blank
+Dat DS=BlankAS=<b>CS=[ @t@xFF]US=[ \t\xFF]
+Set Update Dat DS=Blanks (0+)
+Dat DS=Blanks (0+)AS=<b0>CS=[ @t@xFF]*US=[ \t\xFF]*
+Set Update Dat DS=Blanks (1+)
+Dat DS=Blanks (1+)AS=<b1>CS=[ @t@xFF]+US=[ \t\xFF]+
+Set Update Dat DS=Character
+Dat DS=CharacterAS=<c>CS=[A-Za-z]US=[A-Za-z]
+Set Update Dat DS=Digit
+Dat DS=DigitAS=<d>CS=[0-9]US=[0-9]
+Set Update Dat DS=Filename
+Dat DS=FilenameAS=<f>CS=[~\]\[\\:/<>|=;, @t]*US=[^\]\[\\:/<>|=;, \t]*
+Set Update Dat DS=Function C
+Dat	DS=Function CAS=<fc>CS={int}|{str}|{void}<b1><vc><b0>(US=(int)|(str)|(void)<b1><vc><b0>\(
+Set Update Dat DS=Function CMAC
+Dat	DS=Function CMACAS=<fcm>CS={int}|{str}|{void}|{real}<b1><vc><b0>(US=(int)|(str)|(void)|(real)<b1><vc>[ \t\xFF\(]
+Set Update Dat DS=Function Pascal
+Dat	DS=Function PascalAS=<fp>US=(^[ \t]@(function)|(procedure)|(constructor)|(destructor))|([^a-zA-Z](record)|(object)|(class)[^a-zA-Z]|$)
+Set Update Dat DS=Hex number
+Dat DS=Hex numberAS=<h>CS={0x}|{\$}[0-9A-Fa-f]+US=(0x)|(\$)[0-9A-Fa-f]+
+Set Update Dat DS=Integer
+Dat DS=IntegerAS=<i>CS=[0-9]+US=[0-9]+
+Set Update Dat DS=Macro File
+Dat	DS=Macro FileAS=<mf>CS=macro_file<b1><vc>[ ;]US=macro_file<b1><vc>[ ;]
+Set Update Dat DS=Macro function
+Dat DS=Macro functionAS=<m>CS=macro<b1><vc>US=macro<b1><vc>
+Set Update Dat DS=Path Only
+Dat DS=Path OnlyAS=<po>CS={[A-Za-z]:\|/}*{<f>\|/}*US=([A-Za-z]:\\|/)*(<f>\\|/)*
+Set Update Dat DS=Path
+Dat DS=PathAS=<p>CS={[A-Za-z]:\|/}*{<f>\|/}*<f>US=([A-Za-z]:\\|/)*(<f>\\|/)*<f>
+Set Update Dat DS=Quoted string
+Dat DS=Quoted stringAS=<q>CS={"?*"}|{'?*'}US=(".@")|('.@')
+Set Update Dat DS=Quoted 'string'
+Dat DS=Quoted 'string'AS=<q'>CS='?*'US='.@'
+Set Update Dat DS=Quoted "string"
+Dat DS=Quoted "string"AS=<q">CS="?*"US=".@"
+Set Update Dat DS=Tag CMac
+Dat	DS=Tag CMacAS=<TCM>CS=%{<fcm>}|{<m>}US=^( *macro)|(int)|(str)|(void)|(real) +(.*)[^;]*$
+Set Update Dat DS=Variable C
+Dat DS=Variable CAS=<vc>CS=[A-Za-z_$][A-Za-z0-9_$]*US=[A-Za-z_$][A-Za-z0-9_$]*
+;
+; Delete Function C/CMAC
+;
+Set Func Delete
+Dat DS=Function C/CMACAS=<fc>CS={int}|{str}|{void}|{real}<b1><vc><b0>(US=(int)|(str)|(void)|(real)<b1><vc><b0>\(
+
+
+;
+; Update/Add PGM.DB
+;
+Set Page PGM.DB
+Set Create True
+
+Set Update Dat PGM=NONE
+Dat PGM=NONE
+Set Update Dat PGM=2500 AD
+Dat PGM=2500 ADSRE=^<b0>\*@ @(<p>) : Line \#@[ \t]@(<i>)[ :\*]*(.@)$RRE=/F=\0/L=\3/M=\4XTR=/X=M/MP=D1/MS=^<b1>(\*+ .+)$/MR=//M=\0
+Set Update Dat PGM=2500 AD 68000
+Dat PGM=2500 AD 68000SRE=^<b0>\*@ @(<p>) : Line \#@[ \t]@(<i>)[ :\*]*(.@)$RRE=/F=\0/L=\3/M=\4XTR=/X=M/MP=D1/MS=^<b1>(\*+ .+)$/MR=//M=\0
+Set Update Dat PGM=2500 AD Assembler
+Dat PGM=2500 AD AssemblerSRE=^<b0>\*@ @(<p>) : Line \#@[ \t]@(<i>)[ :\*]*(.@)$RRE=/F=\0/L=\3/M=\4XTR=/X=M/MP=D1/MS=^<b1>(\*+ .+)$/MR=//M=\0
+Set Update Dat PGM=2500 AD C
+Dat PGM=2500 AD CSRE=^<b0>\*@ @(<p>) : Line \#@[ \t]@(<i>)[ :\*]*(.@)$RRE=/F=\0/L=\3/M=\4XTR=/X=M/MP=D1/MS=^<b1>(\*+ .+)$/MR=//M=\0
+Set Update Dat PGM=ACU-COBOL
+Dat PGM=AcuCobolSRE=^(<p>),<b0>line (<i>): (.*)$RRE=/F=\0/L=\3/M=\4
+Set Update Dat PGM=AMD_HIGHC29K
+Dat PGM=AMD_HIGHC29KEMAC=ERRMACS^ErrAMD_HighC29K
+Set Update Dat PGM=ASM51
+Dat PGM=ASM51EMAC=ERRMACS^Err_Intel
+Set Update Dat PGM=ASPECT
+Dat PGM=ASPECTSRE=^((Error)|(Warning) C<i>) Line (<i>): (.+)$RRE=/L=\3/M=\0 \4XTR=/X=F/FP=B/FS=^(<p>):$/FR=//F=\0
+Set Update Dat PGM=Alsys ADA
+Dat PGM=Alsys ADAACMAC=COMPILE^PostCmpEmptyFile
+Set Update Dat PGM=Alsys ADA 4.x
+Dat PGM=Alsys ADA 4.xACMAC=COMPILE^PostCmpEmptyFile
+Set Update Dat PGM=Archimedes 8051 C
+Dat PGM=Archimedes 8051 CSRE=^("(<p>)",(<i>).(.+))|((Error)|(Warning)\[.+\]:.(.+))$RRE=/F=\1/L=\4/M=\5\6
+Set Update Dat PGM=Archimedes Z80 Assembler
+Dat PGM=Archimedes Z80 AssemblerSRE=^("(<p>)",(<i>).(.+))|((Error)|(Warning)\[.+\]:.(.+))$RRE=/F=\1/L=\4/M=\5\6
+Set Update Dat PGM=Archimedes Z80 C
+Dat PGM=Archimedes Z80 CSRE=^("(<p>)",(<i>).(.+))|((Error)|(Warning)\[.+\]:.(.+))$RRE=/F=\1/L=\4/M=\5\6
+Set Update Dat PGM=Avocet 68HC11
+Dat PGM=Avocet 68HC11SRE=^(<p>)(:)|( Line )(<i>)( -)|()(( PREPROC)|() ERROR <i>:.#)$RRE=/F=\0/L=\5/M=\8
+Set Update Dat PGM=Avocet AVMAC65
+Dat PGM=Avocet AVMAC65EMAC=ERRMACS^Err_AVMAC65
+Set Update Dat PGM=Aztec C
+Dat PGM=Aztec C
+Set Update Dat PGM=Batcom
+Dat PGM=BatcomEMAC=ERRMACS^ErrBatCom
+Set Update Dat PGM=Borland
+Dat PGM=BorlandSRE=^\*@((Error)|(Warning)|(Fatal)|(.@Make<b0>)|(Link<b0>))\*@:|(<b1>(<p>)[ \(]+(<i>)[ \):]*) (.+)$RRE=/F=\7/L=\~0/M=\0: \~1
+Set Update Dat PGM=Borland C
+Dat PGM=Borland CEMAC=ERRMACS^ErrBorland
+Set Update Dat PGM=Borland C++
+Dat PGM=Borland C++EMAC=ERRMACS^ErrBorland
+Set Update Dat PGM=Borland Pascal
+Dat PGM=Borland PascalSRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+Set Update Dat PGM=Borland Pascal 7.0
+Dat PGM=Borland Pascal 7.0SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+Set Update Dat PGM=Delphi 1.0
+Dat PGM=Delphi 1.0SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+Set Update Dat PGM=Bytecraft
+Dat PGM=BytecraftSRE=^((Warning)|(Error))<b1>(<p>) (<i>):(<i>):(.+)$RRE=/F=\3/L=\6/C=7/M=\0 \8
+Set Update Dat PGM=Clarion
+Dat PGM=ClarionACMAC=COMPILE^PostCmpEmptyFile
+Set Update Dat PGM=Clipper 5
+Dat PGM=Clipper 5EMAC=ERRMACS^ErrMicrosoft
+Set Update Dat PGM=Clipper S87
+Dat PGM=Clipper S87EMAC=ERRMACS^Err_C87_FB
+Set Update Dat PGM=Crosscode C
+Dat PGM=Crosscode CEMAC=ERRMACS^Err_CrossCode_C
+Set Update Dat PGM=DataFlex
+Dat PGM=DataFlexACMAC=COMPILE^PostCmpDataFlexEFILE=<NAME>.PRNSRE=^\x07(Error: .+ on line: (<i>) .+ of File: (<p>))$RRE=/F=\2/L=\1/M=\0
+Set Update Dat PGM=Databus
+Dat PGM=DatabusSRE=^(<b0>\*ERROR\*)$RRE=/C=\0/CO=-41XTR=/X=LM/LP=U1/LS=^<b0>(<i>)\..@$/LR=//L=\0/MP=D2/MS=^(.@)$/MR=//M=\0
+Set Update Dat PGM=EMTeX
+Dat PGM=EMTeXEMAC=ERRMACS^ErrTeX
+Set Update Dat PGM=Foxbase
+Dat PGM=FoxbaseEMAC=ERRMACS^Err_C87_FB
+Set Update Dat PGM=Franklin 8051 C Compiler
+Dat PGM=Franklin 8051 C CompilerSRE=^\*@<b1>((error)|(warning) <i>) in line (<i>) of (<p>)(: .@)$RRE=/F=\4/L=\3/M=\0\7
+Set Update Dat PGM=GNU Compilers
+Dat PGM=GNU CompilersSRE=^(<po>(<f>))[:\(](<i>)[:\)](.#)$RRE=/F=\0/L=\4/M=\5
+Set Update Dat PGM=Gimpel PC-Lint
+Dat PGM=Gimpel PC-LintSRE=^(<p>)\((<i>)\) : (.@)$RRE=/F=\0/L=\3/M=\4XTR=/X=C/CP=U2/CS=^(<b0>_)$/CR=//C=\0
+Set Update Dat PGM=Gimpel PC-Lint 5
+Dat PGM=Gimpel PC-Lint 5EMAC=ERRMACS^ErrGimpelLint5
+Set Update Dat PGM=Grok
+Dat PGM=GrokEMAC=ERRMACS^ErrMicrosoft
+Set Update Dat PGM=IBM CPP
+Dat PGM=IBM CPPSRE=^(<p>)\((<i>):(<i>)\) :<b1>(error edc<i>:.+)$RRE=/F=\0/L=\3/C=\4/M=\5
+Set Update Dat PGM=Intel ASM-86
+Dat PGM=Intel ASM-86
+Set Update Dat PGM=Intel IC-86
+Dat PGM=Intel IC-86
+Set Update Dat PGM=Intel PLM-86
+Dat PGM=Intel PLM-86
+Set Update Dat PGM=Intermetrics C
+Dat PGM=Intermetrics CACMAC=COMPILE^PostCmpEmptyFile
+Set Update Dat PGM=Introl
+Dat PGM=IntrolSRE=^(<b0>\*\*\*\*\*<b0>(<p>)<b0>-<b0>(<i>)(.*))|(ILD11:(.*))$RRE=/F=\1/L=\4/M=\5\7
+Set Update Dat PGM=JPI Modula-2
+Dat PGM=JPI Modula-2
+Set Update Dat PGM=Janus ADA
+Dat PGM=Janus ADAEMAC=ERRMACS^ErrJanusAda
+Set Update Dat PGM=Javac Compiler
+Dat PGM=Javac CompilerSRE=^(<p>)\:(<i>)\: #(.#)$RRE=/F=\0/L=\3/M=\4XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+Set Update Dat PGM=Keil C51 Compiler
+Dat PGM=Keil C51 CompilerSRE=^\*@<b1>((error)|(warning)) <i> in line (<i>) of (<p>)(: .@)$RRE=/F=\4/L=\3/M=\0\7
+Set Update Dat PGM=Lahey Fortran
+Dat PGM=Lahey FortranEMAC=ERRMACS^ErrLaheyFortran
+Set Update Dat PGM=Lattice C 3.0
+Dat PGM=Lattice C 3.0
+Set Update Dat PGM=Logitech Modula-2
+Dat PGM=Logitech Modula-2
+Set Update Dat PGM=MCC68000
+Dat PGM=MCC68000SRE=^(<q>), line (<i>) pos (<i>); (\(E|W\) .+)$RRE=/F=\0/L=\3/C=\4/M=\5
+Set Update Dat PGM=MS Pascal
+Dat PGM=MS PascalSRE=^<b1>(<i>)<b1>(-*\^)(.+)$RRE=/L=\0/C=\1/M=\2
+Set Update Dat PGM=MSC-51 Assembler
+Dat PGM=MSC-51 AssemblerSRE=^\*# (ERROR \#<i>) IN <i> \((<p>), LINE (<i>)\)(:.#)$RRE=/F=\1/L=\4/M=\0\5
+Set Update Dat PGM=Meridian ADA
+Dat PGM=Meridian ADASRE=^(<q>), (<i>): (.+)$RRE=/F=\0/L=\3/M=\4
+Set Update Dat PGM=Metaware
+Dat PGM=MetawareSRE=^(w|e) (<q>),L(<i>)(/C(<i>).@)@:<b1>(.+)$RRE=/F=\1/L=\4/C=\6/M=\0 \7XTR=/X=M+/MP=D1/MS=^\|<b0>( .+)$/MR=//M=\0
+Set Update Dat PGM=Micro Focus COBOL
+Dat PGM=Micro Focus COBOLEMAC=ERRMACS^Err_MFCobol
+Set Update Dat PGM=Microsoft
+Dat PGM=MicrosoftEMAC=ERRMACS^ErrMicrosoft
+Set Update Dat PGM=Microsoft C
+Dat PGM=Microsoft CEMAC=ERRMACS^ErrMicrosoft
+Set Update Dat PGM=Multi_Edit
+Dat PGM=Multi_EditACMAC=COMPILE^PostCmpMultiEditSRE=^(<p>)\((<i>),<b0>(<i>)\): (Error <i>:.#)$RRE=/F=\0/L=\3/C=\4/M=\5
+Set Update Dat PGM=PCM C Compiler
+Dat PGM=PCM C CompilerSRE=^\*@ "(<p>)" Line<b1>(<i>): (Error \#<i>:.@)$RRE=/F=\0/L=\3/M=\4
+Set Update Dat PGM=PLM51
+Dat PGM=PLM51EMAC=ERRMACS^Err_Intel
+Set Update Dat PGM=Power C
+Dat PGM=Power CEMAC=ERRMACS^ErrPowerC
+Set Update Dat PGM=Power C 1.2.0
+Dat PGM=Power C 1.2.0SRE=^<b1>(<i>: .+)$RRE=/M=\0XTR=/X=FLC/FP=B/FS=^(<p>)\((<i>)\):.+$/FR=//F=\0//L=\3/CP=B/CS=^\*+(<b0>\^).+$/CR=//C=\0
+Set Update Dat PGM=Power C 2.0
+Dat PGM=Power C 2.0EMAC=ERRMACS^ErrPowerC_20
+Set Update Dat PGM=RBASE_5
+Dat PGM=RBASE_5
+Set Update Dat PGM=Realia COBOL
+Dat PGM=Realia COBOLEMAC=ERRMACS^Err_RealiaCobol
+Set Update Dat PGM=SASM
+Dat PGM=SASMSRE=^\x07File -> (<p>)<b1>((Error)|(Warning) -> .+ at line \#(<i>))$RRE=/F=\0/L=\6/M=\3
+Set Update Dat PGM=SVS Fortran
+Dat PGM=SVS FortranEMAC=ERRMACS^Err_SVS_Fortran
+Set Update Dat PGM=Salford FTN77
+Dat PGM=Salford FTN77EMAC=ERRMACS^ErrSalfordFTN7
+Set Update Dat PGM=Softools
+Dat PGM=SoftoolsSRE=^(<p>)\[(<i>)\] - ((Warning)|(Error)|(Fatal).+)$RRE=/F=\0/L=\3/M=\4
+Set Update Dat PGM=Stonybrook Modula-2
+Dat PGM=Stonybrook Modula-2EFILE=<NAME>.ERREMAC=ERRMACS^ErrStonyBrookM2
+Set Update Dat PGM=Symantec C, C++
+Dat PGM=Symantec C, C++EMAC=ERRMACS^ErrMicrosoft
+Set Update Dat PGM=TDBS
+Dat PGM=TDBSEMAC=ERRMACS^ErrTDBS
+Set Update Dat PGM=TI C
+Dat PGM=TI CSRE=^(<q>), line (<i>): (.+)$RRE=/F=\0/L=\3/M=\4
+Set Update Dat PGM=TI370 Assembler
+Dat PGM=TI370 Assembler
+Set Update Dat PGM=Table Assembler
+Dat PGM=Table Assembler
+Set Update Dat PGM=TeX
+Dat PGM=TeXEFILE=<NAME>.LOGEMAC=ERRMACS^ErrTeX
+Set Update Dat PGM=Telxon Tcal V3.3
+Dat PGM=Telxon Tcal V3.3EMAC=ERRMACS^ErrTelxonTCal
+Set Update Dat PGM=Turbo Assembler
+Dat PGM=Turbo AssemblerSRE=^(\*\**(Error)|(Warning)|(Fatal)\**) (<p>)\((<i>)\) (.+)$RRE=/F=\4/L=\7/M=\0 \8
+Set Update Dat PGM=Turbo C
+Dat PGM=Turbo CEMAC=ERRMACS^ErrBorland
+Set Update Dat PGM=Turbo C++
+Dat PGM=Turbo C++EMAC=ERRMACS^ErrBorland
+Set Update Dat PGM=Turbo Pascal
+Dat PGM=Turbo PascalSRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+Set Update Dat PGM=Turbo Pascal 5.0
+Dat PGM=Turbo Pascal 5.0SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+Set Update Dat PGM=Turbo Pascal 5.5
+Dat PGM=Turbo Pascal 5.5SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+Set Update Dat PGM=Turbo Pascal 6.0
+Dat PGM=Turbo Pascal 6.0SRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+Set Update Dat PGM=Visual C++
+Dat PGM=Visual C++EMAC=ERRMACS^ErrMicrosoft
+Set Update Dat PGM=Watcom C
+Dat PGM=Watcom CSRE=^(<p>)\((<i>)\): ((Error)|(Warning)! E|W<i>:.+)$RRE=/F=\0/L=\3/M=\4
+Set Update Dat PGM=Watcom C++
+Dat PGM=Watcom C++SRE=^\((<i>),(<i>)\): ((Error)|(Warning)! E|W<i>:.+)$RRE=/L=\0/C=\1/M=\2XTR=/X=F/FP=B/FS=^File: (<p>)$/FR=//F=\0
+Set Update Dat PGM=Watcom C/C++
+Dat PGM=Watcom C/C++SRE=^((<p>)\((<i>)\)|(,(<i>)\)): )@((Error)|(Warning)(\(|(! )E|W|F<i>:|(\):))|:.+)$RRE=/F=\1/L=\4/C=\6/M=\7XTR=/X=F/FP=B/FS=^File: (<p>)$/FR=//F=\0
+Set Update Dat PGM=Zortech C++
+Dat PGM=Zortech C++
+Set Update Dat PGM=Zortech C++ 2.0
+Dat PGM=Zortech C++ 2.0
+Set Update Dat PGM=Zortech C++ 3.0
+Dat PGM=Zortech C++ 3.0EMAC=ERRMACS^ErrMicrosoft
+;
+; Add Power Basic
+;
+Set Dat PGM=Power C
+Set Insert Before
+Dat PGM=Power BasicSRE=^(<p>)\((<i>):(<i>)\): ((Error)|(Warning) <i>: .@)$RRE=/F=\0/L=\3/C=\4/M=\5
+;
+; Add CCS Pic 2.03 Compiler
+;
+Set Dat PGM=Bytecraft
+Set Insert After
+Dat PGM=CCS Pic 2.03 CompilerSRE=^(Error\[<i>\])<b1>(<p>)<b1>(<i>) (: .@)$RRE=/F=\1/L=\4/M=\0\5XTR=
+;
+; Add Cosmic 6805 C
+;
+Set Dat PGM=Clipper S87
+Dat PGM=Cosmic 6805 CSRE=^\#error cp6805 (<p>):(<i>)\((<i>)\+(<i>)\) (.#)$RRE=/F=\0/L=\3/C=\4/CO=\5/M=\6
+;
+; Add Delphi 2.0
+;
+Set Dat PGM=Delphi 1.0
+Dat PGM=Delphi 2.0SRE=^((<p>)\((<i>)\) )@\*@((Error)|(Warning)|(Fatal):.+)$RRE=/F=\1/L=\4/M=\5
+;
+; Add ISR H8/500 Compiler
+;
+Set Dat PGM=Grok
+Dat PGM=IAR H8/500 CompilerSRE=^("(<p>)",(<i>).(.+))|((Error)|(Warning)\[.+\]:.(.+))$RRE=/F=3D\1/L=3D\4/M=3D\5\6
+;
+; Add Virtual Pascal
+;
+Set Dat PGM=Visual C++
+Set Insert Before
+Dat PGM=Virtual PascalSRE=^((<p>)\((<i>)\): )@\*@((Error)|(Warning) <i>:.+)$RRE=/F=\1/L=\4/M=\5XTR=/X=C/CP=D2/CS=^(\.@\^)$/CR=//C=\0
+;
+; Add FANUC Robotics KTRANS
+;
+Set Dat PGM=Foxbase
+Set Insert Before
+Dat PGM=FANUC Robotics KTRANSSRE=^(<b0>\^)<b1>((ERROR)|(WARNING)).*$RRE=/C=\0/M=\1: XTR=/X=LM+/LP=U1/LS=^<b0>(<i>).*$/LR=//L=\0/MP=D1/MS=^<b0>(.+)$/MR=//M=\0
+;
+; Add Introl CC11 Compiler
+;
+Set Dat PGM=Introl
+Set Insert Before
+Dat PGM=Introl CC11SRE=^(<p>): (<i>) - (.+)$RRE=/F=\0/L=\3/C=0/M=\4
+;
+; Add ARM C Compiler
+;
+Set Dat PGM=ASM51
+Set Insert Before
+Dat PGM=ARM C CompilerSRE=^"(<p>)", line (<i>): ((Error)|(Warning):.(.+))$RRE=/F=\0/L=\3/M=\4
+;
+; Add Arium Z80 Assembler and C Compiler
+;
+Set Dat PGM=Archimedes Z80 C
+Set Insert After
+Dat PGM=Arium Z80 AssemblerSRE=^(<p>) \((<i>), (<i>)\): (.+)$RRE=/F=\0/L=\3/C=\4/M=\5
+Dat PGM=Arium Z80 C CompilerSRE=^(<p>)\((<i>)\) : (.+)$RRE=/F=\0/L=\3/M=\4XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+;
+; Add Avocet C Compilers
+;
+Set Dat PGM=Avocet AVMAC65
+Set Insert After
+Dat PGM=Avocet C CompilersSRE=^((.#)\^)(.@)$RRE=/C=\0/M=\1\2XTR=/X=FL/FP=U/FS=^(<p>):.@$/FR=//F=\0/LP=U1/LS=^<b1>(<i>).#$/LR=//L=\0
+;
+; Add MDL Compiler
+;
+Set Dat PGM=MCC68000
+Set Insert After
+Dat PGM=MDL CompilerSRE=^(<p>)\((<i>)\) : (.@)$RRE=/F=\0/L=\3/M=\4
+;
+; Add RM/COBOL-85 Compiler
+;
+Set Dat PGM=Realia COBOL
+Set Insert After
+Dat PGM=RM/COBOL-85 CompilerSRE=^\*@<b1><i>\)<b1><i>: E (.@)$RRE=/M=\0XTR=/X=L/LP=U/LS=^<b1>(<i>) .@$/LR=//L=\0
+;
+; Add Zilog Z8 Assembler
+;
+Set Dat PGM=Zortech C++
+Set Insert Before
+Dat PGM=Zilog Z8 AssemblerSRE=^(asm)|((<p>): (<i>)): (.#)$RRE=/F=\2/L=\5/M=\6
+;
+; Add MicroFocus Unix COBOL
+;
+Set Dat PGM=Micro Focus COBOL
+Set Insert Before
+Dat PGM=Micro Focus Unix COBOLSRE=^(<p>)<b1>(<i>)<b1>(<i>):(.#)$RRE=/F=\0/L=\3/C=\4/M=\5
+;
+; Update langages with new properties setup support
+;
+Set Page LANGUAGE.DB
+Set Verify On
+
+Set Dat LANG=ASM
+Dat LANG=ASPECTRW1=addfilename alarm ansitokey ansitooem atof atoi atol beep bitmap bitmapbkg break  breakpoint call capture captuestr case chain chdir checkbox clear clearxoff cliptofile cliptostr combobox comgetc comment compile computc comread comwrite copyfile crc16 ddeadvise ddeexecute ddeinit ddepoke dderequest ddeterminate ddeunadvise decrypt default define delfile dial dialadd dialcancel dialclass dialcount dialcreate dialdelete dialfind dialinsert dialload dialname dialnumber dialogbox  dialsave dialstats dir dirlistbox  dirpath disable diskfree dlgctrlwin destroy dlgevent  dlglist dlgsave dlgshow dlgupdate dlgwin dlgwinctrl dllcall dllfree dllload dllobject dllobjfile dllobjupdt dos editbox else elseif elifdef dlifndef enable encrypt edcase endcomment enddialog endfor endfunc  endgroup endif endproc endswitch endwhile errormsg execute exit  exitfor exitswitch exitwhile exitwindows faxcancel  faxlist faxpoll faxprint faxremove faxsend faxview  fclear fclose fcombobox fdelblock feditbox feof ferror fetch fflush fgetc fgets fileget fileset filetoclip fileview findfirst findnext finsblock firstask flength flistbox float floor fopen for fputc fputs fread fseek fstrfmt ftell ftext ftoa ftruncate fullpath func fwrite getcur getdir getinv getfile getfilename getpathname getvolume groupbox halt hangup help hotspot icon iconbutton if ifdef ifndef include integer intsltime isfile itemcount itemcreate itemfind itemname itemremove itoa kermserve keyflush keyget keystate keytoansi keytooem listbox RW2=locate long longjmp loopfor loopwhile ltimeelapsed  ltimeints ltimemisc ltimestring ltimestrs ltoa makepath mciexe memalloc memavial memchr memcmp memfree memgetc memicmp memmove memputc memread memrealloc memset memsize memwrite menubar menucheck menuitem menupopup menuselect menushow menustate metafile metafilebkg metakey mkdir monthstr mpause nexttask nullstrnumtostr objcoord objhide objmove objpaint objpointid objremove objshow oemtoansi oemtokey param pastetext pause pkmode pkrev pksend playback printalign prntattr printcapture printchar printer printfit printfont printmargin printstr printtabs printabstr proc profilerd profilewr pushbutton putenv pwexit pwtitlebar radiobutton radiogroup rand rename return rget rmdir rstrcmp run rxflush sbsave screentowin sdlgfopen sdlginput sdlgmsgbox sdlgsaveas sendfile sendkey sendkeystr senvkey set setjmp setpointer setup shell snapshot splitpath statclear statmsg strcat strchr strcmp strcpy strcspn strdelete strextract strfind strfmt strgetc stricmp string strinset strlen strlwr strncmp stricmp strputc strquote strrchr sttreplace strrev strright strsearch strset strsltime strspn strtoclip strtok strtonum strupdt strupr substr switch taskactivate stakexitst taskexit taskname taskpath taskwin termgetc termkey termmsg trmputc termputs termreadc termreads termreset termvkey termwritec termwrites text transmit txflush undef usermsg uwincreate uwinpaint uwinremove uwutowin waitfor waitquiet waituntil weekdaystr when RW3=while winactivate winclose wincoord winenabled winexists winfocus winhide winmaximize winminimize winmove winrestore winshow winsize winstate wintask wintext wintoscreen wintouwu winvisible xfercancel xlalin xlatout lxatstrRW4=endcaseSYM=#$*<>=+-&/STR='"EOL=;
+
+Set Update Dat LANG=C
+Dat LANG=CCS=1RW1=asm auto bool break case catch cdecl char class const continue _cs default define defined delete do double _ds elif else endif enum error _es _export extern far float for friend goto huge if ifdef ifndef include inline int interrupt _loadds long near mutant new operator pascal private protected publicRW2=pragma register _regparam return _saveregs _seg short signed sizeof _ss static struct switch template this typedef undef union unsigned virtual void volatile whileSYM={}[]().=+-*/:;<>|&#,~!^?STR='"LIT=\\OC1=/*CC1=*/EOL=//PROP=/EC=41/IS=1/O=13/CI=1CFGMAC=C^CSetProperties /L=CINIMAC=C^CSetXINDMAC=C^C_IndMATMAC=LangDoMatch /LP=C/HI=1
+
+Set Update Dat LANG=CIUL
+Dat LANG=CIULRW1=IFRC ELSE ELSEIF ENDIF QUIT GINT GSTR LOADMAC RUNMAC DAT SEC CMD MNU TBX BTN VERIFY NOMSGBOXRW2=SET CREATE INSERT DUPS FUNC FILE FIELDS RECNO PAGE REPLACE UPDATE WRKDIR LOG ENDMACRW3=COPYFILE DELFILE RENFILE LOADFILE MKDIR MD COMPILE EXEC REGDLL DELPAGEOC1=/*CC1=*/EOL=;EOC=-1STR='"
+
+Set Update Dat LANG=CMAC
+Dat LANG=CMACRW1=WHILE IF FOR ELSE SWITCH CASE MACRO MACRO_FILE INT REAL STR CHAR DEFINE INCLUDE DEFAULT GOTO RETRW2=VOID GLOBAL PROTOTYPE IFDEF ENDIF IFNDEF RETURN STRUCT STRUCTURE WORD INT16 ASCIIZ BYTE DWORD DORW3=BREAK CONTINUE CALL UNDEF TRANSSYM={}=+-[]()*/:;<>|&#.,$!STR='"LIT=\\OC1=/*CC1=*/EOL=//PROP=/EC=41/IS=1/O=13/CI=1CFGMAC=C^CSetProperties /L=CMACINIMAC=C^CSetXINDMAC=C^C_IndMATMAC=LangDoMatch /LP=C/HI=1
+
+Set Update Dat LANG=COBOL
+Dat LANG=COBOLRW1=ACCEPT ACCESS ADD ADVANCING AFTER ALL ALPHBET ALPHABETIC ALPHABETIC-LOWER ALPHABETIC-UPPER ALPHANUMERIC ALPHANUMERIC-EDITED ALSO ALTER ALTERNATE AND ANY ARE AREA AREAS ASCENDING ASSIGN AT AUTHOR BEFORE BINARY BLANK BLOCK BOTTOM BY CALL CANCEL CD CF CH CHARACTER CHARACTERS CLASS CLOCK-UNITS CLOSE COBOL CODE CODE-SET COLLATING COLUMN COMMA COMMON COMMUNICATION COMP COMPUTATIONAL COMPUTE CONFIGURATION CONTAINS CONTENT CONTINUE CONTROL CONTROLS CONVERTING COPY CORR CORRESPONDING COUNT CURRENCY DATA DATE DATE-COMPILED DATE-WRITTEN DAY DAY-OF-WEEK DE DEBUG-CONTENTS DEBUG-ITEM DEBUG-LINE DEBUG-NAME DEBUB-SUB1 DEBUG-SUB2 DEBUG-SUB3 DEBUGGING DECIMAL-POINT DECLARATIVES DELETE DELIMITED DELIMITER DEPENDING DESCENDING DESTINATION DETAIL DISABLE DISPLAY DIVIDE DIVISION DOWN DUPLICATE DYNAMIC EGI ELSE EMI ENABLE END END-ADD END-CALL END-COMPUTE END-DELETE END-DIVIDE END-EVALUATE END-IF END-MULTIPLY END-OF-PAGE END-PERFORM END-READ END-RECIEVE END-RETURN END-REWRITE END-SEARCH END-START END-STRING END-SUBSTRACT END-UNSTRING END-WRITE ENTER ENVIRONMENT EOP EQUAL ERROR ESI EVALUATE EVERY EXCEPTION EXIT EXTEND EXTERNAL FALSE FD FILE FILE-CONTROL FILLER FINAL FIRST FOOTING FOR FROM FUNCTION GENERATE GIVING GLOVAL GO GREATER GROUP HEADING HIGH-VALUE HIGH-VALUES I-O I-O-CONTROL IDENTIFICATION IF IN INDEX INDEXED INDICATE INITIAL INITIALIZE INITIATE INPUT INPUT-OUTPUT INSPECT INSTALLATION INTO INVALID JUST JUSTIFIED KEY LABEL LAST LEADING LEFT LENGTH LESS LIMIT LIMITS LINAGE LINAGE-COUNTER LINE RW2=LINE-COUNTER LINES LINKAGE LICK LOW-VALUE LOW-VALUES MEMORY MERGE MESSAGE MODE MODULES MORE MULTIPLE MULTIPLY NATIVE NEGATIVE NEXT NO NOT NUMBER NUMERIC NUMERIC-EDITED OBJECT-COMPUTER OCCURS OF OFF OMITTED ON OPEN OPTIONAL OR ORDER ORGANIZATION OTHER OUTPUT OVERFLOW PACKED-DECIMAL PADDING PAGE PAGE-COUNTER PERFORM PF PH PIC PICTURE PLUS POINTER POSITION POSITIVE PRINTING PROCEDURE PROCEDURES PROCEED PROGRAM PROGRAM-ID PURGE QUEUE QUOTE QUOTES RANDOM RD READ RECIEVE RECORD RECORDS REDEFINES REEL REFERENCE REFERENCES RELATIVE RELEASE REMAINDER REMOVAL RENAMES REPLACE REPLACING REPORT REPORTING REPORTS RERUN RESERVE RETURN REVERSED REWIND REWRITE RF RH RIGHT ROUNDED RUN SAME SD SEARCH SECTION SECURITY SEGMENT SEGMENT-LIMIT SELECT SEND SENTENCE SEPARATE SEQUENCE SEQUENTIAL SET SIGN SIZE SORT SORT-MERGE SOURCE SOURCE-COMPUTER SPACE SPACES SPECIAL-NAMES STANDARD STANDARD-1 STANDARD-2 START STATUS STOP STRING SUB-QUEUE-1 SUB-QUEUE-2 SUB-QUEUE-3 SUBTRACT SUM SUPPRESS SYMBOLIC SYNC SYNCHRONIZED TALLYING TAPE TERMINAL TERMINATE TEST TEXT THAN THEN THROUGH THRU TIME TIMES TO TOP TRAILING TRUE TYPE UNIT UNSTRING UNTIL UP UPON USAGE USE USING VALUE VALUES VARYING WHEN WITH WORDS WORKING-STORAGE WRTIE ZERO ZEROES ZEROSRW3=MOVE WRITE EOF PAGES DECIMAL POINT IS CONSOLE CRT SCREEN LOCK CURSOR ALPHABET FROMSYM=<>=+-().STR='"EOL=*EOC=7INIMAC=Cobol^CobSetXINDMAC=Cobol^Cob_IndMATMAC=LangDoMatch /LP=COB/HI=1
+
+Set Update Dat LANG=DATAFLEX
+Dat LANG=DATAFLEXRW1=BEGIN END FOR LOOP WHILE IF ELSE PROCEDURE END_PROCEDURE FUNCTION END_FUNCTION OBJECT END_OBJECT CLASS END_CLASS FOR_ALL END_FOR_ALL ITEM_LIST END_ITEM_LIST BEGIN_ROW END_ROW BEGIN_CONSTRAINTS END_CONSTRAINTS CONSTRAIN ENTRY_ITEM ON_ITEM SAVE SAVERECORD INKEY GETDSKINFO DIRECT_OUTPUT CLOSE_OUTPUT CHANNEL WRITE WRITELN FILELIST DELEGATE REPLACE REGISTER_OBJECT SET_DEFAULT_MAP_MODE GET_DEFAULT_MAP_MODERW2=LOCK UNLOCK REREAD PROCEDURE_RETURN FUNCTION_RETURN SEND CHAIN WAIT RUNPROGRAM IS AN A TO INTEGER LOCAL STRING NUMBER DATE SET GET ITEM RETURNS FORWARD NOT STATUS MOVE CLEAR FIND EQ BY NE GT LT GE LE OPEN UI_ACCEPT START_UI POPUP INDEX MAIN_FILE USING IN EXTERNAL_FUNCTION DWORD SHORT HANDLE CHAR TYPE END_TYPE FIELD PUT GETBUFF FILLTYPE GET_ATTRIBUTE SET_ATTRIBUTE REGISTER_PROCEDURE REGISTER_FUNCTIONRW3=USE ERROR INCLUDE INHERIT_SCREEN NAME_OBJECT CREATE_MENU END_MENU ON_KEY PRIVATE PUBLIC UPDATING TRUE FALSE ABSOLUTE RELATIVE RING ACTION_BAR NO_IMAGE OF COMMAND ENDCOMMAND IFDEF ENDIF CURRENT_OBJECT DESKTOP PROPERTY MEMORY REPEAT UNTIL INCREMENT AND OR BROADCAST LOW HIRW4=CAPSLOCK AUTOFIND FINDREQ CHECK NOPUT DISPLAYONLY IPROMPT IVALIDATE IEXIT IENTRY IZOOM AUTOBACK AUTORETURN AUTOCLEAR REQUIRED SKIPFOUND RETAIN DECREMENT RELATE ATTACH APPEND BEGIN_PULL_DOWN END_PULL_DOWN FROM DIRECT_INPUT CLOSE CLOSE_INPUT SHOWLN READLN ABORTSYM=<>~=+-*/#&()[];{}.!,STR='"EOL=//PROP=/EC=41/IS=1/O=13
+
+Set Update Dat LANG=DELPHI
+Dat LANG=DELPHIRW1=ABSOLUTE ABSTRACT AND ANSICHAR ANSISTRING ARRAY AS ASM ASSEMBLER AUTOMATED BEGIN BOOLEAN BYTE BYTEBOOL CARDINAL CASE CDECL CHAR CLASS COMP CONST CONSTRUCTOR CURRENCY DEFAULT DESTRUCTOR DISPID DIV DO DOUBLE DOWNTO DYNAMIC ELSE END EXCEPT EXIT EXPORT EXPORTS EXTENDED EXTERNAL FAR FILE FINALIZATION FINALLY FOR FORWARD FUNCTION GOTO IF IMPLEMENTATION IN INDEX INHERITED INITIALIZATION INLINE INTEGER INTERFACE IS LABEL LIBRARY LONGBOOL LONGINT MESSAGE MOD NAME NEAR NIL NODEFAULT NOT NULL OBJECT OF ON OR ORD OVERRIDERW2=PACKED PANSICHAR PASCAL PCHAR POINTER PRIVATE PROCEDURE PROGRAM PROPERTY PROTECTED PUBLIC PUBLISHED PWIDECHAR RAISE READ REAL RECORD REGISTER REPEAT RESIDENT SET SHL SHORTINT SHORTSTRING SHR SINGLE SMALLINT STDCALL STORED STRING THEN TO TRY TYPE UNASSIGNED UNIT UNTIL USES VAR VARIANT VIRTUAL WHILE WIDECHAR WITH WORD WORDBOOL WRITE XORSYM=@()=*+-/[].,#<>:;STR='NC=$OC1={CC1=}OC2=(*CC2=*)EOL=//PROP=/IS=0/PI=0/O=3CFGMAC=PASCAL^PasSetProperties /L=DelphiINIMAC=PASCAL^PasSetXINDMAC=PASCAL^Pas_IndMATMAC=LangDoMatch /LP=Pas/HI=1
+
+Set Update Dat LANG=PASCAL
+Dat LANG=PASCALRW1=AND ARRAY ASM BEGIN BOOLEAN BYTE CASE CHAR COMP CONST CONSTRUCTOR DESTRUCTOR DIV DO DOUBLE DOWNTO ELSE END EXIT EXTENDED EXTERNAL FILE FOR FUNCTION GOTO IF IMPLEMENTATION INTEGER INTERFACE LABEL LONGINT MOD NIL NOT OBJECT OF OR ORDRW2=PRIVATE PROCEDURE PROGRAM REAL RECORD REPEAT SHL SHR SHORTINT SINGLE STRING THEN TO TYPE UNIT UNTIL USES VAR WHILE WITH WORD XORRW3=ASSEMBLERSYM=@()=*+-/[].,$#<>:;STR='OC1={CC1=}OC2=(*CC2=*)PROP=/O=1CFGMAC=PASCAL^PasSetProperties /L=PascalINIMAC=PASCAL^PasSetXINDMAC=PASCAL^Pas_IndMATMAC=LangDoMatch /LP=Pas/HI=1
+
+Set Update Dat LANG=HTML
+Dat LANG=HTMLRW1=HTML HEAD TITLE BODY H1 H2 H3 H4 H5 H6 CENTER PRE B I A P BR HR UL OL LI STRONG EM ADDRESS BLOCKQUOTE CODE CITE FONT TABLE TR TD TH CAPTION DL DT DD IMG FORM INPUT HREF SCRIPT LEFT RIGHTSYM=<>&/STR="OC1=<!CC1=>
+
+Set Update Dat LANG=JAVA
+Dat LANG=JAVACS=1RW1=abstract boolean break byte case cast catch char class const continue default define do double elif else endif extends false final finally float for future generic goto if ifdef ifndef implements import includeRW2=inner instanceof int interface long native new null operator outer package private protected public rest return short static string super switch synchronized this throw throws transient true try undef var void volatile whileSYM={}[]().=+-*/:;<>|&#,~!^?STR='"LIT=\\OC1=/*CC1=*/EOL=//PROP=/EC=41/IS=0/O=15CFGMAC=C^CSetProperties /L=JavaINIMAC=C^CSetXINDMAC=C^C_IndMATMAC=LangDoMatch /LP=C/HI=1
+
+Set Update Dat LANG=PERL
+Dat LANG=PERLCS=1RW1=break chdir chmod close closedir continue defined delete die do else elsif eq eval exit for foreach goto grep if inline lastRW2=local my ne next open opendir or package print printf push readdir require rename return split stat STDERR STDIN STDOUT sub unless use whileRW3=$ENV chop eof redo select sleep splice sprintf system sysread syswrite umask undef unlink until utime warn writeRW4=chomp timeSYM={}[]().=+-*/:;<>|&#,~!^?%$@STR='"LIT=\EOL=#PROP=/EC=41/IS=1/O=29CFGMAC=C^CSetProperties /L=PerlINIMAC=C^CSetXINDMAC=C^C_IndMATMAC=LangDoMatch /LP=C/HI=1
+
+Set Update Dat LANG=REXX
+Dat LANG=REXXRW1=address arg by call digits do drop else end engineering error exit expose failure for forever form fuzz halt if interpret iterate leave nop notready novalue numeric off on options otherwiseRW2=parse procedure pull push queue return say scientific select signal source syntax then to trace until upper value var version when while withSYM=%&()*+,-/;<=>\|STR='"OC1=/*CC1=*/PROP=/EC=41/IS=0/O=13INIMAC=REXX^RexSetXMATMAC=LangDoMatch /LP=Rex/HI=1
+
+Set Update Dat LANG=MODULA_2
+Dat LANG=MODULA_2CS=1RW1=AND ARRAY BEGIN BY CASE CONST DEFINITION DIV DO ELSE ELSIF END EXIT EXPORT FOR FROM IF IMPLEMENTATION IMPORT IN LOOP MOD MODULE NOT OF OR POINTER PROCEDURE QUALIFIED RECORD REPEAT RETURN SET THEN TO TYPE UNTIL VAR WHILE WITHRW2=INTEGER CARDINAL LONGINT LONGCARD REAL LONGREAL BOOLEAN CHAR BITSET ABS CAP CHR DEC DISPOSE EXCL FLOAT HALT HIGH INC INCL LONG LONGFLOAT LONGORD LONGTRUNC MAX MIN NEW ODD ORD SHORT SIZE TRUNC VALSYM=+-*/&~:=.,;()[]{}|^<>#%STR='"OC1=(*CC1=*)INIMAC=MODULA_2^ModSetXINDMAC=MODULA_2^Mod_IndMATMAC=LangDoMatch /LP=Mod/HI=1
+
+;
+; Add FORTRAN-77
+;
+Set Dat LANG=FORTRAN
+Dat LANG=FORTRAN-77RW1=bits bool call character close compiler continue data define dimension do doubleprecision else elseif end endif equivalence format function go goto if implicit include inquire integer logical mod open parameter print program read real return stop subroutine substr then to writeRW2=and eq false ge gt le lt ne or trueSYM=()*+,-./:=STR='EOL=CEOC=1EOL2=@PROP=/EC=41/O=7CFGMAC=FORTRAN^ForSetProperties /L=FORTRAN-77INIMAC=FORTRAN^F77InitINDMAC=FORTRAN^F77IndentMATMAC=FORTRAN^F77Match /HI=1FTMAC=FORTRAN^F77FindTag
+
+;
+; Add colors
+;
+Set Page COLORS.DB
+Set Verify On
+Set Update Dat NAME=Html Colors
+Dat NAME=Html ColorsNT=/FC=0/BC=16777215/AT=0HT=/FC=16777215/BC=8388608/AT=0ST=/FC=0/BC=255/AT=0PT=/FC=8388608/BC=16777215/AT=0CT=/FC=0/BC=16777215/AT=0ET=/FC=8421504/BC=16777215/AT=0LT=/FC=0/BC=16777215/AT=32768LBT=/FC=16777215/BC=8388608/AT=0LCT=/FC=0/BC=16776960/AT=0MT=/FC=0/BC=0/AT=0REST=/FC=0/BC=12632256/AT=769SYMT=/FC=16711680/BC=12632256/AT=768EOL1T=/FC=128/BC=12632256/AT=768EOL2T=/FC=128/BC=12632256/AT=768CMT1T=/FC=128/BC=12632256/AT=256CMT2T=/FC=0/BC=12632256/AT=256NUMT=/FC=255/BC=12632256/AT=770STRT=/FC=32768/BC=12632256/AT=770FCD=/FC=0/BC=65280/AT=0FCI=/FC=0/BC=16776960/AT=0
+
+;
+; Add update extensions
+;
+Set Page EXT.DB
+Set Verify On
+
+Set Dat EXT=C CPP H
+Dat EXT=CFG DAT DEL UPDDOC=0IND=2LS=CIULCC=DefaultTS=2RM=2048UF=0FT=0BRL=78
+
+Set Update Dat EXT=HTM HTML
+Dat EXT=HTM HTMLDOC=0IND=2WW=1UF=0TS=8RM=78FORMAT=Edit format lineLS=HTMLTEMPLATE=HTMLCC=Html ColorsOEM=0FT=1
+
+Set Update Dat EXT=JAV JAVA
+Dat EXT=JAV JAVADOC=0IND=3ATX=1UF=0TS=2RM=68FORMAT=Edit format lineLS=JAVATEMPLATE=JAVAOEM=0FT=1
+
+Set Update Dat EXT=SRC PKG INC DS VW SL RPT
+Dat EXT=SRC PKG DS VW SL RPTDOC=0IND=2ATX=1UF=0TS=4RM=500FORMAT=Edit format lineLS=DATAFLEXTEMPLATE=DATAFLEXCC=DefaultOEM=-1FT=1BRL=78HLP=DFWHELP.HLP
+
+Set Update Dat EXT=CMD REX ERX VRX
+Dat EXT=CMD REX ERX VRXDOC=0IND=2ATX=1UF=0TS=2RM=78FORMAT=Edit format lineLS=REXXTEMPLATE=REXXCC=DefaultOEM=0FT=1BRL=78HLP=<~!rxbook_inf>;<~!orexx_inf>ATEMP=RxExtras
+
+Set Update Dat EXT=PL
+Dat EXT=PLDOC=0IND=3ATX=1UF=0TS=4RM=76FORMAT=Edit format lineLS=PERLTEMPLATE=PERLOEM=0FT=3
+
+Set Update Dat EXT=FOR
+Dat EXT=F FORDOC=0IND=3ATX=1UF=1TS=2RM=72FORMAT=                      LS=FORTRAN-77TEMPLATE=FORTRANOEM=0FT=1
+
+;
+; Update VCS entries
+;
+Set Page VCS.CFG
+;
+; Add description to LCM
+;
+Set Update Dat ID=LCM
+Set Fields I DESC=
+Dat ID=LCMDESC=PAN/LCM (Dos)PATH=<LOOKUP>CFS=$change:CFE=$GC=DGET.EXE -G -Fb0  -w1 -Mel <FILE>.<EXT>PC=DGEN.EXE -G -Fb0 -Fw -w1 -c:@<COMNT> <FILE>.<EXT>LC=DLIST.EXE -c <FILE>.<EXT>DC=DGET.EXE -FB -w1 <FILE>.<EXT>CC=DGEN.EXE -G -Fb0 -Fw -w1 -i -c:@<COMNT> <FILE>.<EXT>BC=DGET.EXE -Fb0 -w1 -Mvn <FILE>.<EXT>OC=DGET.EXE -G -FD -w1 -Mel <FILE>.<EXT>UC=DGET.EXE -G -Fb0 -w1 -Mvn <FILE>.<EXT>MC=LCM.EXE
+;
+; Add description to PVCS
+;
+Set Update Dat ID=PVCS
+Dat ID=PVCSDESC=PVCS (Dos)LIBEXT=??VPATH=<LOOKUP>CFS=$change:CFE=$BDIR=D:\PVCSGC=GET.EXE -L <LPATHX>(<NAME>.<EXT>)PC=PUT.EXE -M@<COMNT> <LPATHX>(<FILE>.<EXT>)LC=VLOG.EXE <LPATH><NAME>.<EXT>DC=GET.EXE <LPATHX>(<TMP_PATH><NAME>.<EXT>)CC=PUT.EXE -T@<COMNT> <LPATHX>(<FILE>.<EXT>)BC=GET.EXE <LPATHX>(<NAME>.<EXT>)OC=VCS.EXE -L <LPATHX>(<FILE>.<EXT>)UC=VCS.EXE -U <LPATHX>(<FILE>.<EXT>)MC=D:\PVCS\GUI\PVCSWINU.EXE
+;
+; Add support for Win32 PVCS
+;
+Dat ID=PVCS W32CDESC=PVCS (Win32 Console)LIBEXT=??VPATH=<LOOKUP>CFS=$change:CFE=$BDIR=D:\PVCS\WIN95GC=GET.EXE <XW32C><LFN>-L "<LPATHX>"("<NAME>.<EXT>")PC=PUT.EXE <XW32C><LFN>-M@<COMNT> "<LPATHX>"("<FILE>.<EXT>")LC=VLOG.EXE <XW32C><LFN>"<LPATH><NAME>.<EXT>"DC=GET.EXE <XW32C><LFN>"<LPATHX>"("<TMP_PATH><NAME>.<EXT>")CC=PUT.EXE <XW32C><LFN>-T@"<COMNT>" "<LPATHX>"("<FILE>.<EXT>")BC=GET.EXE <XW32C><LFN>"<LPATHX>"("<NAME>.<EXT>")OC=VCS.EXE <XW32C><LFN>-L "<LPATHX>"("<FILE>.<EXT>")UC=VCS.EXE <XW32C><LFN>-U "<LPATHX>"("<FILE>.<EXT>")MC=PVCSVMNT.EXE
+;
+; Add description to RCS GNU
+;
+Set Update Dat ID=RCS GNU
+Dat ID=RCS GNUDESC=GNU RCS (Dos)PATH=<LOOKUP>CFS=$change:CFE=$BDIR=d:\binGC=co.exe -l <LPATH><NAME>.<EXT> <FILE>.<EXT>PC=ci.exe -u -f <LPATH><NAME>.<EXT> <FILE>.<EXT> < <COMNT>LC=rlog.exe <LPATH><NAME>.<EXT>DC=co.exe <LPATH><NAME>.<EXT> <TMP_PATH><NAME>.<EXT>CC=ci.exe -u -T <LPATH><NAME>.<EXT> <FILE>.<EXT> < <COMNT>BC=co.exe <LPATH><NAME>.<EXT> <FILE>.<EXT>OC=rcs.exe -l <LPATH><NAME>.<EXT> <FILE>.<EXT>UC=rcs.exe -u <LPATH><NAME>.<EXT> <FILE>.<EXT>
+;
+; Add support for Win32 GNU RCS
+;
+Dat ID=RCS GNU-32DESC=GNU RCS (Win32 Console)PATH=<LOOKUP>CFS=$change:CFE=$BDIR=d:\binntGC=co.exe <XW32C><LFN>-l "<LPATH><NAME>.<EXT>" "<FILE>.<EXT>"PC=ci.exe <XW32C><LFN>-u -f "<LPATH><NAME>.<EXT>" "<FILE>.<EXT>" < "<COMNT>"LC=rlog.exe <XW32C><LFN>"<LPATH><NAME>.<EXT>"DC=co.exe <XW32C><LFN>"<LPATH><NAME>.<EXT>" "<TMP_PATH><NAME>.<EXT>"CC=ci.exe <XW32C><LFN>-u -T "<LPATH><NAME>.<EXT>" "<FILE>.<EXT>" < "<COMNT>"BC=co.exe <XW32C><LFN>"<LPATH><NAME>.<EXT>" "<FILE>.<EXT>"OC=rcs.exe <XW32C><LFN>-l "<LPATH><NAME>.<EXT>" "<FILE>.<EXT>"UC=rcs.exe <XW32C><LFN>-u "<LPATH><NAME>.<EXT>" "<FILE>.<EXT>"
+;
+; Add description to RCS MKS
+;
+Set Update Dat ID=RCS MKS
+Dat ID=RCS MKSDESC=MKS RCS (Dos)PATH=<LOOKUP>CFS=$change:CFE=$BDIR=d:\mks\binGC=co.exe -l <FILE>.<EXT>PC=ci.exe -u -f <FILE>.<EXT> < <COMNT>LC=rlog.exe <LPATH><NAME>.<EXT>DC=co.exe -p <FILE>.<EXT> > <TMP_PATH><NAME>.<EXT>CC=ci.exe -u -T <FILE>.<EXT> < <COMNT>BC=co.exe <FILE>.<EXT>OC=rcs.exe -l <FILE>.<EXT>UC=rcs.exe -u <FILE>.<EXT>MC=mksrcs.exe
+;
+; Add support for MKS Source Integrity
+;
+Dat ID=RCS MKSSIDESC=MKS Source Integrity (Dos)PATH=<LOOKUP>CFS=$change:CFE=$BDIR=d:\mks\binGC=co.exe -l <FILE>.<EXT>PC=ci.exe -u -f <FILE>.<EXT> < <COMNT>LC=rlog.exe <LPATH><NAME>.<EXT>DC=co.exe -p <FILE>.<EXT> > <TMP_PATH><NAME>.<EXT>CC=ci.exe -u -T <FILE>.<EXT> < <COMNT>BC=co.exe <FILE>.<EXT>OC=rcs.exe -l <FILE>.<EXT>UC=rcs.exe -u <FILE>.<EXT>MC=d:\mks\mkssi\mkssi.exe
+;
+; Add support for Win32 MKS Source Integrity
+;
+Dat ID=RCS MKSSI-32DESC=MKS Source Integrity (Win32 Console)PATH=<LOOKUP>CFS=$change:CFE=$BDIR=d:\mks\mksntGC=co.exe <XW32C><LFN>-l "<FILE>.<EXT>"PC=ci.exe <XW32C><LFN>-u -f "<FILE>.<EXT>" < "<COMNT>"LC=rlog.exe <XW32C><LFN>"<LPATH><NAME>.<EXT>"DC=co.exe <XW32C><LFN>-p "<FILE>.<EXT>" > "<TMP_PATH><NAME>.<EXT>"CC=ci.exe <XW32C><LFN>-u -T "<FILE>.<EXT>" < "<COMNT>"BC=co.exe <XW32C><LFN>"<FILE>.<EXT>"OC=rcs.exe <XW32C><LFN>-l "<FILE>.<EXT>"UC=rcs.exe <XW32C><LFN>-u "<FILE>.<EXT>"MC=d:\mks\mkssi\mkssi32.exe
+;
+; Add description to SAP
+;
+Set Update Dat ID=SAP
+Dat ID=SAPDESC=Sourcerer's ApprenticeLIBEXT=%%%PATH=<LOOKUP>CFS=$change:CFE=$CSP=1BDIR=d:\vcGC=vout.exe -e -fd<LPATH> -m -w <FILE>.<EXT>PC=vin.exe -e -fd<LPATH> <SAPCMT> <FILE>.<EXT>LC=vreport.exe h -e -fd<LPATH> <FILE>.<EXT> -vallDC=vout.exe -e -fd<LPATH> -m -r <TMP_PATH><NAME>.<EXT>CC=vin.exe -e -fd<LPATH> <SAPCMT> <FILE>.<EXT>BC=vout.exe -e -fd<LPATH> -m -r <FILE>.<EXT>OC=vout.exe -e -fd<LPATH> -m -w <FILE>.<EXT>UC=vadmin.exe u -e -fd<LPATH> <FILE>.<EXT>
+;
+; Add description to SSAFE
+;
+Set Update Dat ID=SSAFE
+Dat ID=SSAFEDESC=SourceSafe 3.0 (16-bit Windows)PATH=<LOOKUP>CFS=$change:CFE=$BDIR=D:\SSGC=SSWCL.EXE CHECKOUT -EXITCODE -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"PC=SSWCL.EXE UPDATE -EXITCODE -I- -C@<COMNT> -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"LC=SSWCL.EXE HISTORY -EXITCODE -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"DC=SSWCL.EXE GET -EXITCODE -I- -O&@<~!VCSNAME> -GL<TMP_PATHX> "<LPATH><NAME>.<EXT>"CC=SSWCL.EXE ADD -EXITCODE -I- -C@<COMNT> -O&@<~!VCSNAME> <NAME>.<EXT>BC=SSWCL.EXE GET -EXITCODE -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"OC=SSWCL.EXE CHECKOUT -EXITCODE -G- -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"UC=SSWCL.EXE UNCHECKOUT -EXITCODE -G- -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"MC=SSW.EXE
+;
+; Add description to SSAFE 4.0
+;
+Set Update Dat ID=SSAFE 4.0
+Dat ID=SSAFE 4.0DESC=SourceSafe 4.0 (16-bit Windows)PATH=<LOOKUP>CFS=$change:CFE=$BDIR=D:\VSS\WIN\GC=SS.EXE CHECKOUT -EXITCODE -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"PC=SS.EXE UPDATE -EXITCODE -I- -C@<COMNT> -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"LC=SS.EXE HISTORY -EXITCODE -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"DC=SS.EXE GET -EXITCODE -I- -O&@<~!VCSNAME> -GL<TMP_PATHX> "<LPATH><NAME>.<EXT>"CC=SS.EXE ADD -EXITCODE -I- -C@<COMNT> -O&@<~!VCSNAME> <NAME>.<EXT>BC=SS.EXE GET -EXITCODE -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"OC=SS.EXE CHECKOUT -EXITCODE -G- -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"UC=SS.EXE UNCHECKOUT -EXITCODE -G- -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"MC=SSEXP.EXE
+;
+; Add support for Win32 Visual SourceSafe 4.0
+;
+Dat ID=SSAFE 4.0-32DESC=SourceSafe 4.0 (Win32 Console)PATH=<LOOKUP>CFS=$change:CFE=$BDIR=D:\VSS\WIN32\GC=SS.EXE <XW32C><LFN>CHECKOUT -EXITCODE -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"PC=SS.EXE <XW32C><LFN>UPDATE -EXITCODE -I- -C@<COMNT> -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"LC=SS.EXE <XW32C><LFN>HISTORY -EXITCODE -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"DC=SS.EXE <XW32C><LFN>GET -EXITCODE -I- -O&@<~!VCSNAME> -GL<TMP_PATHX> "<LPATH><NAME>.<EXT>"CC=SS.EXE <XW32C><LFN>ADD -EXITCODE -I- -C@<COMNT> -O&@<~!VCSNAME> <NAME>.<EXT>BC=SS.EXE <XW32C><LFN>GET -EXITCODE -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"OC=SS.EXE <XW32C><LFN>CHECKOUT -EXITCODE -G- -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"UC=SS.EXE <XW32C><LFN>UNCHECKOUT -EXITCODE -G- -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"MC=SSEXP.EXE
+;
+; Add support for Visual SourceSafe 5.0
+;
+Dat ID=SSAFE 5.0DESC=SourceSafe 5.0 (Win32 Console)PATH=<LOOKUP>CFS=$change:CFE=$BDIR=D:\VSS\WIN32\GC=SS.EXE <XW32C><LFN>CHECKOUT -EXITCODE -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"PC=SS.EXE <XW32C><LFN>UPDATE -EXITCODE -I- -C@<COMNT> -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"LC=SS.EXE <XW32C><LFN>HISTORY -EXITCODE -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"DC=SS.EXE <XW32C><LFN>GET -EXITCODE -I- -O&@<~!VCSNAME> -GL<TMP_PATHX> "<LPATH><NAME>.<EXT>"CC=SS.EXE <XW32C><LFN>ADD -EXITCODE -I- -C@<COMNT> -O&@<~!VCSNAME> <NAME>.<EXT>BC=SS.EXE <XW32C><LFN>GET -EXITCODE -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"OC=SS.EXE <XW32C><LFN>CHECKOUT -EXITCODE -G- -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"UC=SS.EXE <XW32C><LFN>UNCHECKOUT -EXITCODE -G- -I- -O&@<~!VCSNAME> "<LPATH><NAME>.<EXT>"MC=SSEXP.EXE
+;
+; Add description to TLIB 4.12
+;
+Set Update Dat ID=TLIB 4.12
+Dat ID=TLIB 4.12DESC=TLIB 4.12 (Dos)LIBEXT=??!LOKEXT=??#PATH=<LOOKUP>CFS=$change:CFE=$BDIR=D:\TLIBGC=TLIB.EXE P <LPATH> E <NAME>.<EXT>PC=TLIB.EXE P <LPATH> U <FILE>.<EXT> @<COMNT>LC=TLIB.EXE P <LPATH> L <FILE>.<EXT>DC=TLIB.EXE P <LPATH> B <TMP_PATH><NAME>.<EXT> CC=TLIB.EXE P <LPATH> N <FILE>.<EXT> @<COMNT>BC=TLIB.EXE CP <LPATH> B <NAME>.<EXT>OC=TLIB.EXE CP <LPATH> O <FILE>.<EXT>UC=TLIB.EXE CP <LPATH> I <FILE>.<EXT>MC=TLIB.EXE
+;
+; Add description to TLIB 5.0x
+;
+Set Update Dat ID=TLIB 5.0x
+Dat ID=TLIB 5.0xDESC=TLIB 5.0x (Dos)LIBEXT=??!LOKEXT=??#PATH=<LOOKUP>CFS=$change:CFE=$BDIR=D:\TLIBGC=TLIB.EXE CP <LPATH> E <FILE>.<EXT>PC=TLIB.EXE CP <LPATH> U <FILE>.<EXT> @<COMNT>LC=TLIB.EXE CP <LPATH> L <FILE>.<EXT>DC=TLIB.EXE C "TRACK N" CP <LPATH> EB <TMP_PATH><NAME>.<EXT> CC=TLIB.EXE CP <LPATH> N <FILE>.<EXT> @<COMNT>BC=TLIB.EXE CP <LPATH> EB <FILE>.<EXT>OC=TLIB.EXE CP <LPATH> ER <FILE>.<EXT>UC=TLIB.EXE CP <LPATH> UD <FILE>.<EXT>MC=TLIB.EXE -E1
+;
+; Add decription to VERS
+;
+Set Update Dat ID=VERS
+Dat ID=VERSDESC=Versions 1.1 (Dos)PATH=<LOOKUP>CFS=$change:CFE=$BDIR=d:\versionsGC=verscmd.exe co /x /g /f /l /v <LPATHX> <NAME>.<EXT>PC=verscmd.exe ci /x /g /u /o /t <COMNT> /v <LPATHX> <NAME>.<EXT>LC=verscmd.exe hst /x /g /a /v <LPATHX> <NAME>.<EXT>DC=verscmd.exe co /x /g /u /o /f /v <LPATHX> /w <TMP_PATHX> <NAME>.<EXT>CC=verscmd.exe ci /x /g /u /o /e <COMNT> /v <LPATHX> <NAME>.<EXT>BC=verscmd.exe co /x /g /u /o /f /v <LPATHX> <NAME>.<EXT>OC=verscmd.exe lck /x /g /v <LPATHX> <NAME>.<EXT>UC=verscmd.exe lck /x /g /u /o /v <LPATHX> <NAME>.<EXT>MC=versions.exe
+
+;
+; Add new brief keymap to command map list
+;
+Set Page CMDMAPLIST.DB
+Set Update Dat NAME=Enhanced Brief emulation
+Dat NAME=Enhanced Brief emulationFN=BRIEFNEWIM=BRIEF^BriefInit
+Dat NAME=Enhanced Brief - MDI style windowingFN=BRIEFNEWIM=
+
+;
+; Update/Add help files to MECONFIG.DB
+;
+Set Page HLPFILES.DB
+Set Create True
+
+Dat DS=Master Help PathGS=!Help_Path!HFP=<~!Delphi_HP>;<~!BCpp_HP>;<~!WCpp_HP>;<~!Inf_HP>
+Dat DS=Borland C/C++ PathGS=!BCpp_HPHFP=d:\bc45\bin
+Dat DS=Delphi PathGS=!Delphi_HPHFP=d:\delphi\bin
+Dat DS=Watcom C/C++ PathGS=!WCpp_HPHFP=<%WWinHelp>
+Dat DS=CMac Help FileGS=!CMac_HlpHFP=cmacwin
+Dat DS=Delphi Help FileGS=!Delphi_HlpHFP=delphi
+Dat DS=Window 3.1 APIsGS=!Win31_HlpHFP=win31wh
+Dat DS=Win32 APIsGS=!Win32_HlpHFP=win32
+Dat DS=Bookshelf PathGS=!Inf_HPHFP=<%bookshelf>
+Dat DS=Rexx HelpGS=!Rexx_InfHFP=rexx.inf
+Dat DS=RxExtra HelpGS=!RxExtra_InfHFP=rxextras.inf
+Dat DS=Rexx BooksGS=!RxBook_InfHFP=<%rexxbook>.inf
+Dat DS=Object Rexx FilesGS=!ORexx_InfHFP=e:\orexx\rexx.inf+rexxpg.inf
+Dat DS=Open Class LibaryGS=!CLRefHFP=cppclrf+cppdat+cppapp+cppwin+cppctl+cppadv+cpp2dg+cppdde+cppdm+cppmm+cppclrb.inf
+Dat DS=OS2 CP ReferenceGS=!CPRefHFP=cp1+cp2+cp3.inf
+Dat DS=OS2 GPI ReferenceGS=!GPIRefHFP=gpi1+gpi2+gpi3.inf
+Dat DS=OS2 PM ReferenceGS=!PMRefHFP=pm1+pm2+pm3+pm4+pm5.inf
+Dat DS=OS2 WPS RefrenceGS=!WPSRefHFP=wps1+wps2+wps3.inf
+Dat DS=OS2 MM ReferenceGS=!MMRefHFP=mmref1+mmref2+mmref3.inf
+Dat DS=VPascal RTLGS=!VPRtlRefHFP=vprtl.inf
+Dat DS=VP OS2 CP ReferenceGS=!VPCPRefHFP=vpcp1+vpcp2+vpcp3.inf
+Dat DS=VP OS2 GPI ReferenceGS=!VPGPIRefHFP=vpgpi1+vpgpi2+vpgpi3.inf
+Dat DS=VP OS2 PM ReferenceGS=!VPPMRefHFP=vppm1+vppm2+vppm3+vppm4+vppm5.inf
+
+;
+; Add Default Viewers
+;
+Set Page HLPVIEWERS.DB
+Set Create True
+
+Dat E=HTM HTMLC=netscape.exe <HFILE>
+Dat E=INFC=view.exe <HFILE> <HOPTS>
+Dat E=MANC=man.exe <HFILE>.<HEXT>
+Dat E=QHC=e:\qc\qh.exe -d <HFILE>.HLP <HOPTS>

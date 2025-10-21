@@ -1,0 +1,140 @@
+:Base WLHtml95.hlp>main
+:Title WebLair HTML Reference (Windows95 version)
+1 About the WebLair HTML Reference
+2 Welcome to the WebLair HTML Reference=HTML_Reference_Library@WLHtml95.hlp>main
+2 WebLair Document Conventions=DOCCONV
+1 The HTML Language
+2 Introduction=HTML_Specification@WLHtml95.hlp>main
+2 Document Structure Elements
+3 An Introduction=Document_Structure_Elements@WLHtml95.hlp>main
+3 Prologue Identifiers=PROLOG_ID@WLHtml95.hlp>main
+3 <HTML> ... </HTML>=HTML_Element@WLHtml95.hlp>main
+3 The <HEAD> Element
+4 <HEAD> ... </HEAD>=HEAD_Element@WLHtml95.hlp>main
+4 <BASE>=BASE_Element@WLHtml95.hlp>main
+4 <ISINDEX>=ISINDEX_Element@WLHtml95.hlp>main
+4 <LINK>=LINK_Element@WLHtml95.hlp>main
+4 <NEXTID>=NEXTID_Element@WLHtml95.hlp>main
+4 <TITLE> ... </TITLE>=TITLE_Element@WLHtml95.hlp>main
+4 <META ...>=META_Element@WLHtml95.hlp>main
+4 <STYLE> ... </STYLE>=STYLE_Element>main
+2 <BODY> ... </BODY>=BODY_Element@WLHtml95.hlp>main
+2 Block Formatting Elements
+3 An Introduction=Block_Formatting_Elements@WLHtml95.hlp>main
+3 <ADDRESS> ... </ADDRESS>=Address_Element@WLHtml95.hlp>main
+3 <BASEFONT SIZE ...>=BASEFONT_Element@WLHtml95.hlp>main
+3 <BLOCKQUOTE> ... </BLOCKQUOTE>=BLOCKQUOTE_Element@WLHtml95.hlp>main
+3 <BR>=Line_Break_Element@WLHtml95.hlp>main
+3 <CENTER> ... </CENTER>=CENTER_Element@WLHtml95.hlp>main
+3 <COMMENT> ... </COMMENT>=COMMENTS_Element>main
+3 <DFN>=DFN_Element>main
+3 <DIV> ... </DIV>=DIV_Element@WLHtml95.hlp>main
+3 <FONT ...>=FONT_Element@WLHtml95.hlp>main
+3 <H1> ... </H1>=Heading_Element@WLHtml95.hlp>main
+3 <HR>=Hard_Rule_Element@WLHtml95.hlp>main
+3 <LISTING> ... </LISTING>=LISTING_Element>main
+3 <MARQUEE> ... </MARQUEE>=MARQUEE>main
+3 <MULTICOL> ... </MULTICOL>=MULTICOL_Element>main
+3 <NOBR> ... </NOBR>=NOBR_Element@WLHtml95.hlp>main
+3 <P> ... </P>=Paragraph_Element@WLHtml95.hlp>main
+3 <PLAINTEXT>=PLAINTEXT_Element>main
+3 <PRE> ... </PRE>=Pre_Text_Element@WLHtml95.hlp>main
+3 <SPACER>=SPACER_Element>main
+3 <SPAN> ... </SPAN>=SPAN_Element>main
+3 <WBR>=WBR_Element@WLHtml95.hlp>main
+3 <XMP> ... </XMP>=XMP_element>main
+2 Hypertext Anchors
+3 <A ...> ... </A> - Anchors=Anchor_Element@WLHtml95.hlp>main
+2 List Elements
+3 An Introduction=List_Elements@WLHtml95.hlp>main
+3 <DL> ... </DL>=Def_List_Element@WLHtml95.hlp>main
+3 <DIR> ... </DIR>=Dir_List_Element@WLHtml95.hlp>main
+3 <MENU> ... </MENU>=Menu_List_Element@WLHtml95.hlp>main
+3 <OL> ... </OL>=Ordered_List_Element@WLHtml95.hlp>main
+3 <UL> ... </UL>=Unordered_List_Element@WLHtml95.hlp>main
+2 Information Type and Character Formatting
+3 An Introduction=Info_Char_Format_Elements@WLHtml95.hlp>main
+3 <CITE> ... </CITE>=CITE_Element@WLHtml95.hlp>main
+3 <CODE> ... </CODE>=CODE_Element@WLHtml95.hlp>main
+3 <EM> ... </EM>=EM_Element@WLHtml95.hlp>main
+3 <KBD> ... </KBD>=KBD_Element@WLHtml95.hlp>main
+3 <SAMP> ... </SAMP>=SAMP_Element@WLHtml95.hlp>main
+3 <STRONG> ... </STRONG>=STRONG_Element@WLHtml95.hlp>main
+3 <VAR> ... </VAR>=VAR_Element@WLHtml95.hlp>main
+3 <!-- Comments -->=COMMENT_Element@WLHtml95.hlp>main
+3 <B> ... </B>=BOLD_Element@WLHtml95.hlp>main
+3 <I> ... </I>=ITALICS_Element@WLHtml95.hlp>main
+3 <TT> ... </TT>=TT_Element@WLHtml95.hlp>main
+3 <U> .. </U>=U_Element@WLHtml95.hlp>main
+3 <STRIKE> ... </STRIKE>=STRIKE_Element@WLHtml95.hlp>main
+3 <SUB> ... </SUB>=SUB_Element@WLHtml95.hlp>main
+3 <SUP> ... </SUP>=SUP_Element@WLHtml95.hlp>main
+3 <BIG> ... </BIG>=BIG_Element@WLHtml95.hlp>main
+3 <SMALL> ... </SMALL>=SMALL_Element@WLHtml95.hlp>main
+3 <BLINK>=BLINK_Element@WLHtml95.hlp>main
+2 In Line Images
+3 An Introduction=IMAGES@WLHtml95.hlp>main
+3 <IMG ...>=IMG_Element@WLHtml95.hlp>main
+3 Client Side Image Maps=CSIM@WLHtml95.hlp>main
+3 In Line Video=In_Line_Video@WLHtml95.hlp>main
+3 In Line VRML Worlds=In_Line_VRML@WLHtml95.hlp>main
+2 Forms
+3 An Introduction=FORM_Elements@WLHtml95.hlp>main
+3 <FORM> ... </FORM>=FORM_Element@WLHtml95.hlp>main
+3 <INPUT>=INPUT_Element@WLHtml95.hlp>main
+3 <OPTION>=OPTION_Element@WLHtml95.hlp>main
+3 <SELECT>=SELECT_Element@WLHtml95.hlp>main
+3 <TEXTAREA>=TEXTAREA_Element@WLHtml95.hlp>main
+2 Character Data
+3 An Introduction=CHAR_DAT@WLHtml95.hlp>main
+3 Special Characters=SPECIAL_CHAR@WLHtml95.hlp>main
+3 Control Characters=CONTROL_CHAR@WLHtml95.hlp>main
+3 Numeric Character References=NUMERICAL_CHAR@WLHtml95.hlp>main
+3 Character Entity References=ISO_1_Entities@WLHtml95.hlp>main
+2 Tables
+3 An Introduction=Tables@WLHtml95.hlp>main
+3 <TABLE> ... </TABLE>=TABLE_TABLE@WLHtml95.hlp>main
+3 <TR> ... </TR>=TABLE_TR@WLHtml95.hlp>main
+3 <TD> ... </TD>=TABLE_TD@WLHtml95.hlp>main
+3 <TH> ... </TH>=TABLE_TH@WLHtml95.hlp>main
+3 <CAPTION> ... </CAPTION>=TABLE_CAPTION@WLHtml95.hlp>main
+3 <THEAD> ... </THEAD>=TABLE_THEAD>main
+3 <TBODY> ... </TBODY>=TABLE_TBODY>main
+3 <TFOOT> ... </TFOOT>=TABLE_TFOOT>main
+3 <COLGROUP> ... </COLGROUP>=TABLE_COLGROUP>main
+3 <COL> ... </COL>=TABLE_COL>main
+3 Tables and Style Sheets=TABLES_AND_STYLE_SHEETS>main
+3 Graphical Examples of Tables=TABLE_GRAPHICAL_EXAMPLES@WLHtml95.hlp>main
+2 Dynamic Documents
+3 An Introduction=Dynamic_Documents@WLHtml95.hlp>main
+3 Server Push=NS_SERVER_PUSH@WLHtml95.hlp>main
+3 Client Pull=NS_CLIENT_PULL@WLHtml95.hlp>main
+3 Netscape JavaScript=SCRIPT@WLHtml95.hlp>main
+3 <APPLET> - Adding Java Applets=HOTJAVA>main
+3 <EMBED> - Embedding Objects=EMBED_Element>main
+3 Visual Basic Script=VBSCRIPT>main
+3 ActiveX technology=ACTIVEX>main
+3 <OBJECT> - Embedding ActiveX Objects=OBJECT_Element>main
+3 ActiveX examples=ACTIVEX_EXAMPLES>main
+3 Server Side Includes=SSIPlus>main
+3 Document Sound=BGSOUND>main
+2 Frames
+3 An Introduction=FRAMES@WLHtml95.hlp>main
+3 Frames Examples=FRAMES_Examples>main
+2 Style Sheets
+3 An Introduction=STYLE_SHEETS>main
+3 Properties and Values=SS_PROP_VAL>main
+3 Font properties=SS_PROP_FONT>main
+3 Colour and Background properties=SS_PROP_COL>main
+3 Text properties=SS_PROP_TEXT>main
+3 Box properties=SS_PROP_BOX>main
+3 Classification properties=SS_PROP_CLASS>main
+3 Length units=SS_PROP_LENGTH>main
+3 Percentage units=SS_PROP_PERCENT>main
+3 Colour units=SS_PROP_COLUNIT>main
+3 URL units=SS_PROP_URL>main
+3 Style Sheet examples=SS_EXAMPLES>main
+1 At a glance HTML
+2 Quick Reference Guide=QUICK_REF_GUIDE@WLHtml95.hlp>quickref
+2 Comparison Table=COMP_TABLE
+

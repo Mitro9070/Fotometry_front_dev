@@ -43,10 +43,26 @@ export function PhotometricChart({ observation }: PhotometricChartProps) {
   const { data: coordinates } = useCoordinates(observation?.id || null);
   
   // Получаем данные спутника для координатной информации
-  const { data: satelliteData } = useSatelliteByNoradId(observation?.satelliteNumber || null);
+  const { data: satelliteData, isLoading: isLoadingSatellite, error: satelliteError } = useSatelliteByNoradId(observation?.noradId || observation?.satelliteNumber || null);
+  
+  // Отладочная информация для данных спутника
+  useEffect(() => {
+    if (observation?.noradId || observation?.satelliteNumber) {
+      logger.info('PhotometricChart', 'Satellite data request', {
+        observationId: observation.id,
+        noradId: observation.noradId,
+        satelliteNumber: observation.satelliteNumber,
+        isLoading: isLoadingSatellite,
+        hasData: !!satelliteData,
+        error: satelliteError
+      });
+    }
+  }, [observation?.id, observation?.noradId, observation?.satelliteNumber, isLoadingSatellite, satelliteData, satelliteError]);
 
-  // Получаем доступные фильтры из наблюдения
-  const availableFilters = observation?.filters || ['B', 'V', 'R'];
+  // Получаем доступные фильтры из наблюдения и сортируем в правильном порядке BVR
+  const rawFilters = observation?.filters || ['B', 'V', 'R'];
+  const filterOrder = ['B', 'V', 'R', 'I', 'U', 'G', 'Y', 'Z', 'J', 'H', 'K'];
+  const availableFilters = filterOrder.filter(filter => rawFilters.includes(filter));
   
   // Стабильные запросы для каждого фильтра
   const magnitudesB = useQuery({
@@ -104,12 +120,12 @@ export function PhotometricChart({ observation }: PhotometricChartProps) {
     { filter: 'R', query: signalsR }
   ].filter(item => availableFilters.includes(item.filter)), [signalsB, signalsV, signalsR, availableFilters]);
 
-  // Цвета для фильтров
+  // Цвета для фильтров (соответствуют CSS переменным)
   const filterColors = {
-    'V': '#ff6b6b',
-    'R': '#4ecdc4',
+    'B': '#3b82f6',  // Синий
+    'V': '#fbbf24',  // Желтый
+    'R': '#ef4444',  // Красный
     'I': '#45b7d1',
-    'B': '#96ceb4',
     'U': '#feca57',
     'G': '#ff9ff3',
     'Y': '#54a0ff',
@@ -534,7 +550,23 @@ export function PhotometricChart({ observation }: PhotometricChartProps) {
           </TabsContent>
           
           <TabsContent value="coordinates" className="space-y-4">
-            <CoordinateInfo observation={observation} satelliteData={satelliteData} />
+            {isLoadingSatellite ? (
+              <div className="flex items-center justify-center py-8">
+                <div className="text-center">
+                  <Loader2 className="h-8 w-8 animate-spin mx-auto mb-2" />
+                  <p className="text-sm text-muted-foreground">Загрузка данных спутника...</p>
+                </div>
+              </div>
+            ) : satelliteError ? (
+              <div className="text-center py-8">
+                <p className="text-sm text-destructive">Ошибка загрузки данных спутника</p>
+                <p className="text-xs text-muted-foreground mt-1">
+                  {satelliteError instanceof Error ? satelliteError.message : 'Неизвестная ошибка'}
+                </p>
+              </div>
+            ) : (
+              <CoordinateInfo observation={observation} satelliteData={satelliteData} />
+            )}
           </TabsContent>
         </Tabs>
 

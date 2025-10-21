@@ -1,0 +1,53 @@
+:Base REL50.hlp>main
+1 Important Information
+2 Using Axum and Mathcad Together=UsingAxumandMathcadTogether
+2 Installation
+3 Installation=Installation
+3 Before You Begin=BeforeYouBegin
+3 Installing Axum on Your Computer
+4 Installing Axum on Your Computer=InstallingAxumonYourComputer
+4 On Windows 95 or NT 4.0=OnWindows95orNT4.0
+4 On Windows 3.1x, 3.11 or NT 3.51=OnWindows3.1x.3.11orNT3.51
+3 Registering Axum
+4 Registering Axum=RegisteringAxum
+3 Installing Axum on a Network
+4 Installing Axum on a Network=InstallingAxumonaNetwork
+3 Un-installing Axum from your Computer
+4 Un-installing Axum from your Computer=Un.installingAxumfromyourComputer
+2 Starting Axum
+3 Starting Axum=StartingAxum
+3 Options in the Axum Program Group=OptionsintheAxumProgramGroup
+3 On Windows 95
+4 On Windows 95=OnWindows95
+4 To start Axum=TostartAxum1
+4 To create a desktop shortcut=Tocreateadesktopshortcut
+3 On Windows 3.1x, 3.11 or NT
+4 On Windows 3.1x, 3.11 or NT=OnWindows3.1x.3.11orNT
+4 To start Axum=TostartAxum2
+2 Network Installations
+3 Network Installations=NetworkInstallations
+3 To Install Axum 5.0 on a Server=ToInstallAxum5.0onaServer
+3 To Install Axum 5.0 on a Workstation=ToInstallAxum5.0onaWorkstation
+2 Removing SHARE from Your AUTOEXEC.BAT File
+3 Removing SHARE from Your AUTOEXEC.BAT File=RemovingSHAREfromYourAUTOEXEC.BATFile
+2 Creating Smith Charts in Mathcad
+3 Creating Smith Charts in Mathcad=CreatingSmithChartsinMathcad
+2 Creating Slides from your Axum Graphs
+3 Creating Slides from your Axum Graphs=CreatingSlidesfromyourAxumGraphs
+2 Notes on differences between the on-line and printed documentation
+3 Notes on differences between the on-line and printed documentation=Notesondifferencesbetweentheon.lineandprinteddocumentation
+4 Installing the MathCad link=InstallingtheMathCadlink
+4 Passwords=Passwords
+4 Draft mode button=Draftmodebutton
+4 Pause and Stop options are no longer in the Script toolbar=PauseandStopoptionsarenolongerintheScripttoolbar
+4 Expand All and Collapse All buttons in the Object Browser=ExpandAllandCollapseAllbuttonsintheObjectBrowser
+4 In-text codes for bold and underline=In.textcodesforboldandunderline
+4 Importing SigmaPlot data=ImportingSigmaPlotdata
+4 Writing your own DLL's=WritingyourownDLL.s
+4 The cursor=Thecursor
+4 Conditioning Mode button=ConditioningModebutton
+4 Helper functions=Helperfunctions
+4 The @ operator=The.operator
+4 Toolbar buttons can be created from scripts=Toolbarbuttonscanbecreatedfromscripts
+2 How Do I Contact MathSoft Technical Support?
+3 How Do I Contact MathSoft Technical Support?=HowDoIContactMathSoftTechnicalSupport.

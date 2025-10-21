@@ -24,13 +24,26 @@ export function ObservationsList({
   const [filterDate, setFilterDate] = useState("");
   const hasAutoSelected = useRef(false);
 
-  // Получаем все наблюдения
-  const { data: observationsData, isLoading, error } = useObservations();
+  // ✅ НОВОЕ - Получаем наблюдения с фильтрацией по NORAD ID на бэкенде
+  const { data: observationsData, isLoading, error } = useObservations(
+    spacecraftId ? { noradId: spacecraftId, limit: 100 } : { limit: 100 }
+  );
 
-  // Фильтруем наблюдения по спутнику и фильтрам
+  // Логирование загруженных данных
+  useEffect(() => {
+    if (observationsData) {
+      logger.info('ObservationsList', 'Observations loaded from API', {
+        spacecraftId,
+        total: observationsData.pagination?.total || 0,
+        loaded: observationsData.data?.length || 0,
+        withFilters: observationsData.data?.filter(obs => obs.filters?.length > 0).length || 0
+      });
+    }
+  }, [observationsData, spacecraftId]);
+
+  // Фильтруем только по наличию фильтров (фильтрация по спутнику теперь на бэкенде)
   const observationsWithFilters = observationsData?.data?.filter(obs => 
-    obs.filters && obs.filters.length > 0 && 
-    (!spacecraftId || obs.satelliteNumber === spacecraftId)
+    obs.filters && obs.filters.length > 0
   ) || [];
 
   // Автоматически выбираем первое наблюдение с фильтрами только при смене спутника

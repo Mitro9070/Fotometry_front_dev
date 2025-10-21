@@ -1,0 +1,16 @@
+; $Header: $
+;
+; Update file to remove old 7.x config data from 8.0 install
+;
+Set Log On
+
+; Update pages in MECONFIG.DB
+Set File MECONFIG.DB
+
+; Remove Evolve, CT, Delphi integration and WebLair config information
+Set Page Packages.db
+Set Func Delete
+Dat PKG=Evolve For Windows
+Dat PKG=CommonTools
+Dat PKG=Delphi Integration
+Dat PKG=WebLair add-on for Multi-Edit

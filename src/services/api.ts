@@ -10,10 +10,14 @@ import {
   AnalyticsFiltersResponse,
   FileUploadDTO,
   SatellitesResponseDTO,
-  SatelliteDetailDTO
+  SatelliteDetailDTO,
+  SatelliteSearchResponse,
+  SatelliteSearchResult,
+  SatelliteUploadData,
+  SatellitePosition
 } from '@/types/api';
 import { logger } from '@/lib/logger';
-import { mockSatellites, mockObservations, getMockObservationData } from '@/lib/mockData';
+// import { mockSatellites, mockObservations, getMockObservationData } from '@/lib/mockData';
 import { ENV_CONFIG } from '@/config/environment';
 
 const API_BASE_URL = ENV_CONFIG.apiBaseUrl;
@@ -62,7 +66,60 @@ export const satelliteKeys = {
 };
 
 export const apiService = {
-  // Загрузка файлов (Ingest)
+  // Поиск спутников по названию или NORAD ID в каталоге
+  async searchSatellites(query: string): Promise<SatelliteSearchResponse> {
+    const url = `${API_BASE_URL}/satellites/catalog/search?query=${encodeURIComponent(query)}`;
+    logger.apiRequest('GET', url, { query });
+
+    const response = await fetch(url);
+    return handleResponse(response, 'GET', url);
+  },
+
+  // Получить детальную информацию о спутнике из каталога по NORAD ID
+  async getSatelliteCatalogDetails(noradId: string): Promise<{ success: boolean; satellite: SatelliteSearchData }> {
+    const url = `${API_BASE_URL}/satellites/catalog/${noradId}`;
+    logger.apiRequest('GET', url, { noradId });
+
+    const response = await fetch(url);
+    return handleResponse(response, 'GET', url);
+  },
+
+  // Загрузка файлов с данными спутника (новый API)
+  async uploadFileWithSatelliteData(
+    file: File, 
+    satelliteData: SatelliteUploadData, 
+    position?: SatellitePosition, 
+    source?: string
+  ): Promise<{ id: number; filename: string }> {
+    const url = `${API_BASE_URL}/ingest/file`;
+    logger.apiRequest('POST', url, { 
+      filename: file.name, 
+      size: file.size,
+      satelliteName: satelliteData.name,
+      noradId: satelliteData.noradId
+    });
+
+    const formData = new FormData();
+    formData.append('file', file);
+    formData.append('satelliteData', JSON.stringify(satelliteData));
+    
+    if (position) {
+      formData.append('position', JSON.stringify(position));
+    }
+    
+    if (source) {
+      formData.append('source', source);
+    }
+
+    const response = await fetch(url, {
+      method: 'POST',
+      body: formData,
+    });
+
+    return handleResponse(response, 'POST', url);
+  },
+
+  // Старый метод загрузки файлов (для совместимости)
   async uploadFile(data: FileUploadDTO): Promise<{ id: number; filename: string }> {
     const url = `${API_BASE_URL}/ingest/file`;
     logger.apiRequest('POST', url, { filename: data.file.name, size: data.file.size });
@@ -96,16 +153,23 @@ export const apiService = {
     return handleResponse(response, 'GET', url);
   },
 
-  // Наблюдения - убираем stationCode из параметров
+  // Наблюдения - с поддержкой фильтрации по NORAD ID и satelliteId
   async getObservations(params: ObservationsListParams = {}): Promise<ObservationsListResponse> {
     const searchParams = new URLSearchParams();
     
+    // ✅ НОВОЕ - Поддержка фильтрации по NORAD ID (рекомендуется)
+    if (params.noradId) searchParams.append('noradId', params.noradId);
+    // ✅ НОВОЕ - Поддержка фильтрации по satelliteId
+    if (params.satelliteId) searchParams.append('satelliteId', params.satelliteId.toString());
+    
+    if (params.stationCode) searchParams.append('stationCode', params.stationCode);
     if (params.dateFrom) searchParams.append('dateFrom', params.dateFrom);
     if (params.dateTo) searchParams.append('dateTo', params.dateTo);
-    // Убираем stationCode - он может не работать
-    // if (params.stationCode) searchParams.append('stationCode', params.stationCode);
+    if (params.obsNumber) searchParams.append('obsNumber', params.obsNumber);
     if (params.page) searchParams.append('page', params.page.toString());
     if (params.limit) searchParams.append('limit', params.limit.toString());
+    if (params.sortBy) searchParams.append('sortBy', params.sortBy);
+    if (params.sortOrder) searchParams.append('sortOrder', params.sortOrder);
 
     const url = `${API_BASE_URL}/observations${searchParams.toString() ? `?${searchParams.toString()}` : ''}`;
     logger.apiRequest('GET', url, params);
@@ -113,15 +177,8 @@ export const apiService = {
     try {
       const response = await fetch(url);
       if (!response.ok) {
-        // Если API недоступен, возвращаем моковые данные
-        logger.info('API', 'Using mock data for observations');
-        return { 
-          data: mockObservations,
-          total: mockObservations.length,
-          page: 1,
-          limit: 10,
-          totalPages: 1
-        };
+        logger.info('API', 'Observations API not available', { status: response.status });
+        throw new Error('Observations API not available');
       }
       const result = await handleResponse(response, 'GET', url);
       
@@ -130,19 +187,14 @@ export const apiService = {
         url,
         params,
         resultCount: result?.data?.length || 0,
+        totalInDB: result?.pagination?.total || 0,
         result
       });
       
       return result;
     } catch (error) {
-      logger.info('API', 'API unavailable, using mock data for observations');
-      return { 
-        data: mockObservations,
-        total: mockObservations.length,
-        page: 1,
-        limit: 10,
-        totalPages: 1
-      };
+      logger.info('API', 'Observations API error', { error: error.message });
+      throw error;
     }
   },
 
@@ -179,21 +231,17 @@ export const apiService = {
     try {
       const response = await fetch(url);
       if (!response.ok) {
-        // Если API недоступен, возвращаем моковые данные
-        logger.info('API', 'Using mock data for coordinates');
-        const observation = mockObservations.find(obs => obs.id === observationId);
-        if (observation) {
-          return { coordinates: observation.coordinates };
-        }
+        logger.info('API', 'Coordinates API not available, returning empty array');
         return { coordinates: [] };
       }
-      return handleResponse(response, 'GET', url);
+      const data = await handleResponse(response, 'GET', url);
+      logger.info('API', 'Coordinates response', { 
+        observationId, 
+        coordinatesCount: data.coordinates?.length || 0 
+      });
+      return data;
     } catch (error) {
-      logger.info('API', 'API unavailable, using mock data for coordinates');
-      const observation = mockObservations.find(obs => obs.id === observationId);
-      if (observation) {
-        return { coordinates: observation.coordinates };
-      }
+      logger.info('API', 'Coordinates API error, returning empty array', { error: error.message });
       return { coordinates: [] };
     }
   },
@@ -206,30 +254,13 @@ export const apiService = {
     try {
       const response = await fetch(url);
       if (!response.ok) {
-        // Если API недоступен, возвращаем моковые данные
-        logger.info('API', 'Using mock data for filters');
-        const observation = mockObservations.find(obs => obs.id === observationId);
-        if (observation) {
-          return observation.filters.map(filter => ({
-            code: filter,
-            name: `Filter ${filter}`,
-            description: `Photometric filter ${filter}`
-          }));
-        }
-        return [];
+        logger.info('API', 'Filters API not available', { observationId, status: response.status });
+        throw new Error('Filters API not available');
       }
       return handleResponse(response, 'GET', url);
     } catch (error) {
-      logger.info('API', 'API unavailable, using mock data for filters');
-      const observation = mockObservations.find(obs => obs.id === observationId);
-      if (observation) {
-        return observation.filters.map(filter => ({
-          code: filter,
-          name: `Filter ${filter}`,
-          description: `Photometric filter ${filter}`
-        }));
-      }
-      return [];
+      logger.info('API', 'Filters API error', { observationId, error: error.message });
+      throw error;
     }
   },
 
@@ -241,38 +272,15 @@ export const apiService = {
     try {
       const response = await fetch(url);
       if (!response.ok) {
-        // Если API недоступен, возвращаем моковые данные
-        logger.info('API', 'Using mock data for signals');
-        const observation = mockObservations.find(obs => obs.id === observationId);
-        if (observation) {
-          const mockData = getMockObservationData(observation.obsNumber);
-          const magnitudes = mockData[filter as keyof typeof mockData] || [];
-          // Преобразуем величины в сигналы (обратная зависимость)
-          const signals = magnitudes.map(point => ({
-            ...point,
-            signal: Math.pow(10, -0.4 * point.magnitude) // Примерная формула
-          }));
-          return { signals };
-        }
-        return { signals: [] };
+        logger.info('API', 'Signals API not available', { observationId, filter, status: response.status });
+        throw new Error('Signals API not available');
       }
       const data = await handleResponse(response, 'GET', url);
       // API возвращает массив напрямую, оборачиваем в объект
       return { signals: data };
     } catch (error) {
-      logger.info('API', 'API unavailable, using mock data for signals');
-      const observation = mockObservations.find(obs => obs.id === observationId);
-      if (observation) {
-        const mockData = getMockObservationData(observation.obsNumber);
-        const magnitudes = mockData[filter as keyof typeof mockData] || [];
-        // Преобразуем величины в сигналы (обратная зависимость)
-        const signals = magnitudes.map(point => ({
-          ...point,
-          signal: Math.pow(10, -0.4 * point.magnitude) // Примерная формула
-        }));
-        return { signals };
-      }
-      return { signals: [] };
+      logger.info('API', 'Signals API error', { observationId, filter, error: error.message });
+      throw error;
     }
   },
 
@@ -283,26 +291,15 @@ export const apiService = {
     try {
       const response = await fetch(url);
       if (!response.ok) {
-        // Если API недоступен, возвращаем моковые данные
-        logger.info('API', 'Using mock data for magnitudes');
-        const observation = mockObservations.find(obs => obs.id === observationId);
-        if (observation) {
-          const mockData = getMockObservationData(observation.obsNumber);
-          return { magnitudes: mockData[filter as keyof typeof mockData] || [] };
-        }
-        return { magnitudes: [] };
+        logger.info('API', 'Magnitudes API not available', { observationId, filter, status: response.status });
+        throw new Error('Magnitudes API not available');
       }
       const data = await handleResponse(response, 'GET', url);
       // API возвращает массив напрямую, оборачиваем в объект
       return { magnitudes: data };
     } catch (error) {
-      logger.info('API', 'API unavailable, using mock data for magnitudes');
-      const observation = mockObservations.find(obs => obs.id === observationId);
-      if (observation) {
-        const mockData = getMockObservationData(observation.obsNumber);
-        return { magnitudes: mockData[filter as keyof typeof mockData] || [] };
-      }
-      return { magnitudes: [] };
+      logger.info('API', 'Magnitudes API error', { observationId, filter, error: error.message });
+      throw error;
     }
   },
 
@@ -362,14 +359,18 @@ export const apiService = {
     try {
       const response = await fetch(url);
       if (!response.ok) {
-        // Если API недоступен, возвращаем моковые данные
-        logger.info('API', 'Using mock data for satellites');
-        return { data: mockSatellites };
+        logger.info('API', 'Satellites API not available', { status: response.status });
+        throw new Error('Satellites API not available');
       }
-      return handleResponse(response, 'GET', url);
+      const data = await handleResponse(response, 'GET', url);
+      // API возвращает { success: true, data: [...], total: number }
+      return {
+        data: data.data || [],
+        total: data.total || 0
+      };
     } catch (error) {
-      logger.info('API', 'API unavailable, using mock data for satellites');
-      return { data: mockSatellites };
+      logger.info('API', 'Satellites API error', { error: error.message });
+      throw error;
     }
   },
 
@@ -385,22 +386,28 @@ export const apiService = {
   // Получить спутник по NORAD ID
   async getSatelliteByNoradId(noradId: string): Promise<SatelliteDetailDTO> {
     const url = `${API_BASE_URL}/satellites/norad/${noradId}`;
-    logger.apiRequest('GET', url);
+    logger.apiRequest('GET', url, { noradId });
 
-    const response = await fetch(url);
-    return handleResponse(response, 'GET', url);
+    try {
+      const response = await fetch(url);
+      if (!response.ok) {
+        logger.info('API', 'Satellite API not available', { noradId, status: response.status });
+        throw new Error(`Satellite with NORAD ID ${noradId} not found`);
+      }
+      const data = await handleResponse(response, 'GET', url);
+      logger.info('API', 'Satellite response', { 
+        noradId, 
+        satelliteId: data.id,
+        hasObservations: data.observations?.length > 0,
+        observationsCount: data.observations?.length || 0
+      });
+      return data;
+    } catch (error) {
+      logger.info('API', 'Satellite API error', { noradId, error: error.message });
+      throw error;
+    }
   },
 
-  // Загрузить данные спутника
-  async fetchSatelliteData(noradId: string): Promise<SatelliteDetailDTO> {
-    const url = `${API_BASE_URL}/satellites/fetch/${noradId}`;
-    logger.apiRequest('POST', url);
-
-    const response = await fetch(url, {
-      method: 'POST',
-    });
-    return handleResponse(response, 'POST', url);
-  },
 
   // Обновить TLE данные спутника
   async updateSatelliteTle(id: number): Promise<SatelliteDetailDTO> {

@@ -1,0 +1,62 @@
+:Base MCADAXUM.hlp>main
+1 Creating Axum Graphs Within Mathcad
+2 Overview=Overview
+2 System Requirements for Using Axum and Mathcad Together
+3 System Requirements for Using Axum and Mathcad Together=SystemRequirementsforUsingAxumandMathcadTogether
+3 Memory=Memory
+3 Optimizing Speed=OptimizingSpeed
+3 Available Graph Types=AvailableGraphTypes
+3 Data Specifications=DataSpecifications
+3 Properties of Axum Graphs in Mathcad=PropertiesofAxumGraphsinMathcad
+2 Quick Start to Creating an Axum Graph in Mathcad
+3 Quick Start to Creating an Axum Graph in Mathcad=QuickStarttoCreatinganAxumGraphinMathcad
+3 Creating an Axum Graph Within Mathcad=CreatinganAxumGraphWithinMathcad
+3 Editing Your Axum Graph Within Mathcad
+4 Editing Your Axum Graph Within Mathcad=EditingYourAxumGraphWithinMathcad
+4 To edit Axum graphs within Mathcad=ToeditAxumgraphswithinMathcad
+2 Mathcad-Axum Link Tutorial
+3 Mathcad-Axum Link Tutorial=Mathcad.AxumLinkTutorial
+3 Lesson 1: Creating an Axum Graph with Mathcad Data
+4 Lesson 1: Creating an Axum Graph with Mathcad Data=Lesson1.CreatinganAxumGraphwithMathcadData
+4 To create data matrices in Mathcad=TocreatedatamatricesinMathcad
+4 To graph Mathcad data using an Axum graph=TographMathcaddatausinganAxumgraph
+4 To edit your Mathcad data=ToedityourMathcaddata
+3 Lesson 2: Editing Your Graph in Axum
+4 Lesson 2: Editing Your Graph in Axum=Lesson2.EditingYourGraphinAxum
+4 To add an axis title=Toaddanaxistitle
+4 To add an additional axis=Toaddanadditionalaxis
+3 Lesson 3: Graphing Mathcad Range Data in Axum
+4 Lesson 3: Graphing Mathcad Range Data in Axum=Lesson3.GraphingMathcadRangeDatainAxum
+2 Mathcad Data Specifications for Creating Axum Graphs
+3 Mathcad Data Specifications for Creating Axum Graphs=MathcadDataSpecificationsforCreatingAxumGraphs
+3 Creating 2D Axum Graphs in Mathcad
+4 Creating 2D Axum Graphs in Mathcad=Creating2DAxumGraphsinMathcad
+4 To create a basic 2D graph=Tocreateabasic2Dgraph
+4 To create a 2D graph with multiple Y series=Tocreatea2DgraphwithmultipleYseries
+4 To create a 2D grouped or stacked bar chart=Tocreatea2Dgroupedorstackedbarchart
+4 To create a 2D error bar plot=Tocreatea2Derrorbarplot
+4 To create a 2D grouped bar chart with error bars=Tocreatea2Dgroupedbarchartwitherrorbars
+4 To create a 2D box plot=Tocreatea2Dboxplot
+4 To create a 2D high-low-average plot=Tocreatea2Dhigh.low.averageplot
+4 To create a 2D contour plot=Tocreatea2Dcontourplot
+4 To create a 2D vector plot=Tocreatea2Dvectorplot
+4 To create a 2D comment plot=Tocreatea2Dcommentplot
+4 To create a 2D pie chart=Tocreatea2Dpiechart
+4 To create a 2D histogram=Tocreatea2Dhistogram
+4 To create a polar plot=Tocreateapolarplot
+4 To create a Smith chart=TocreateaSmithchart
+3 Creating 3D Axum Graphs in Mathcad
+4 Creating 3D Axum Graphs in Mathcad=Creating3DAxumGraphsinMathcad
+4 To create a 3D line plot=Tocreatea3Dlineplot
+4 To create a 3D regression plot=Tocreatea3Dregressionplot
+4 To create 3D surface plots from Mathcad matrix data=Tocreate3DsurfaceplotsfromMathcadmatrixdata
+4 To create a 3D surface plot using long form gridded data in Mathcad=Tocreatea3DsurfaceplotusinglongformgriddeddatainMathcad
+4 To create a 3D surface plot using short form gridded data in Mathcad=Tocreatea3DsurfaceplotusingshortformgriddeddatainMathcad
+4 To create a 3D surface plot using irregular data in Mathcad=Tocreatea3DsurfaceplotusingirregulardatainMathcad
+2 Error Messages
+3 Error Messages=ErrorMessages
+3 Error Message:  Unable to establish DDE link with Axum=ErrorMessage.UnabletoestablishDDElinkwithAxum
+3 Error Message:  Undefined variables shown in reverse=ErrorMessage.Undefinedvariablesshowninreverse
+3 Error Message:  Out of memory=ErrorMessage.Outofmemory
+3 Error Message: The following graphing messages occurred in Axum...=ErrorMessage.ThefollowinggraphingmessagesoccurredinAxum...
+3 Error Message: Cannot open Axum=ErrorMessage.CannotopenAxum

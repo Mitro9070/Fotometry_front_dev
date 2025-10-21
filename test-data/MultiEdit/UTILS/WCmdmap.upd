@@ -1,0 +1,871 @@
+;
+; $Header: $
+;
+; Update the BaseCmd.db file to become the WCmdmap.db command map file
+;
+; Turn on Logging
+;
+Set Log On
+;
+; Open the command map file
+;
+Set File WCmdmap1
+IfRc != 0
+  Quit
+Endif
+;
+;-------------------------------------
+; Changes to the command map
+;-------------------------------------
+
+; Add key assignments only
+Set Fields I KEY= KEY2= MD= MR=
+
+
+;--- Non-functional Entries ---
+
+; Separator -> 6969
+
+;--- File Operations ---
+
+; Open file -> 101
+Set Replace Cmd WCMD=101
+Cmd NAME=Open fileKEY=/KL=F3/K1=114/K2=1WCMD=101
+
+; Open file under cursor -> 130
+; Load file -> 102
+; New file/window -> 103
+; Close File -> 104
+Set Replace Cmd WCMD=104
+Cmd NAME=Close FileKEY=/KL=Shift+F3/K1=114/K2=3KEY2=/KL=Ctrl+F4/K1=115/K2=5WCMD=104
+
+; Save file -> 105
+Set Replace Cmd WCMD=105
+Cmd NAME=Save fileKEY=/KL=F2/K1=113/K2=1WCMD=105
+
+; Save file As -> 106
+Set Replace Cmd WCMD=106
+Cmd NAME=Save file AsKEY=/KL=Ctrl+F2/K1=113/K2=5WCMD=106
+
+; Save all files -> 107
+Set Replace Cmd WCMD=107
+Cmd NAME=Save all filesKEY=/KL=Ctrl+F3/K1=114/K2=5WCMD=107
+
+; Information -> 108
+; Session Manager -> 109
+; Merge File -> 110
+; Print -> 111
+Set Replace Cmd WCMD=111
+Cmd NAME=PrintKEY=/KL=Ctrl+Shift+P/K1=80/K2=7WCMD=111
+
+; Print Setup -> 112
+Set Replace Cmd WCMD=112
+Cmd NAME=Print SetupKEY=/KL=Alt+Shift+P/K1=80/K2=11WCMD=112
+
+
+;--- Block Operations ---
+
+; Append to buffer -> 201
+Set Replace Cmd WCMD=201
+Cmd NAME=Append to bufferKEY=/KL=Alt+Insert/K1=45/K2=137KEY2=/KL=Ctrl+Num +/K1=107/K2=5WCMD=201
+
+; Cut to buffer -> 202
+Set Replace Cmd WCMD=202
+Cmd NAME=Cut to bufferKEY=/KL=Ctrl+X/K1=88/K2=5KEY2=/KL=Shift+Delete/K1=46/K2=131WCMD=202
+
+; Copy to buffer -> 203
+Set Replace Cmd WCMD=203
+Cmd NAME=Copy to bufferKEY=/KL=Ctrl+C/K1=67/K2=5KEY2=/KL=Ctrl+Insert/K1=45/K2=133WCMD=203
+
+; Cut and Append to buffer -> 204
+Set Replace Cmd WCMD=204
+Cmd NAME=Cut and Append to bufferKEY=/KL=Ctrl+Num -/K1=109/K2=5WCMD=204
+
+; Paste from buffer -> 205
+Set Replace Cmd WCMD=205
+Cmd NAME=Paste from bufferKEY=/KL=Ctrl+V/K1=86/K2=5KEY2=/KL=Shift+Ins/K1=45/K2=131WCMD=205
+
+; Show Buffer -> 206
+; Copy Block -> 207
+Set Replace Cmd WCMD=207
+Cmd NAME=Copy BlockKEY=/KL=F8/K1=119/K2=1WCMD=207
+
+; Move Block -> 208
+Set Replace Cmd WCMD=208
+Cmd NAME=Move BlockKEY=/KL=Shift+F8/K1=119/K2=3WCMD=208
+
+; Delete Block -> 209
+Set Replace Cmd WCMD=209
+Cmd NAME=Delete BlockKEY=/KL=Ctrl+F8/K1=119/K2=5WCMD=209
+
+; Save Block to Disk -> 210
+Set Replace Cmd WCMD=210
+Cmd NAME=Save Block to DiskKEY=/KL=Shift+F2/K1=113/K2=3WCMD=210
+
+; Indent Block -> 211
+Set Replace Cmd WCMD=211
+Cmd NAME=Indent BlockKEY=/KL=Alt+F3/K1=114/K2=9WCMD=211
+
+; Undent Block -> 212
+Set Replace Cmd WCMD=212
+Cmd NAME=Undent BlockKEY=/KL=Alt+F2/K1=113/K2=9WCMD=212
+
+; Math Operation -> 213
+; Window Copy -> 214
+Set Replace Cmd WCMD=214
+Cmd NAME=Window CopyKEY=/KL=Alt+F8/K1=119/K2=9WCMD=214
+
+; Window Move -> 215
+Set Replace Cmd WCMD=215
+Cmd NAME=Window MoveKEY=/KL=Alt+F7/K1=118/K2=9WCMD=215
+
+; Mark Lines of Text -> 216
+Set Replace Cmd WCMD=216
+Cmd NAME=Mark Lines of TextKEY=/KL=F7/K1=118/K2=1WCMD=216
+
+; Mark Columns of Text -> 217
+Set Replace Cmd WCMD=217
+Cmd NAME=Mark Columns of TextKEY=/KL=Shift+F7/K1=118/K2=3WCMD=217
+
+; Mark Stream of Text -> 218
+Set Replace Cmd WCMD=218
+Cmd NAME=Mark Stream of TextKEY=/KL=Ctrl+F7/K1=118/K2=5WCMD=218
+
+; End Marking -> 219
+; Marking Off -> 220
+Set Replace Cmd WCMD=220
+Cmd NAME=Marking OffKEY=/KL=Ctrl+Shift+F7/K1=118/K2=7WCMD=220
+
+; Shift Cursor Keys 1 -> 221
+Set Replace Cmd WCMD=221
+Cmd NAME=Shift Cursor Keys 1KEY=/KL=Shift+Down/K1=40/K2=131KEY2=/KL=Ctrl+Shift+Down/K1=40/K2=135WCMD=221
+
+; Shift Cursor Keys 2 -> 222
+Set Replace Cmd WCMD=222
+Cmd NAME=Shift Cursor Keys 2KEY=/KL=Shift+Up/K1=38/K2=131KEY2=/KL=Ctrl+Shift+Up/K1=38/K2=135WCMD=222
+
+; Shift Cursor Keys 3 -> 223
+Set Replace Cmd WCMD=223
+Cmd NAME=Shift Cursor Keys 3KEY=/KL=Shift+Left/K1=37/K2=131KEY2=/KL=Ctrl+Shift+Left/K1=37/K2=135WCMD=223
+
+; Shift Cursor Keys 4 -> 224
+Set Replace Cmd WCMD=224
+Cmd NAME=Shift Cursor Keys 4KEY=/KL=Shift+Right/K1=39/K2=131KEY2=/KL=Ctrl+Shift+Right/K1=39/K2=135WCMD=224
+
+; Shift Cursor Keys 5 -> 225
+Set Replace Cmd WCMD=225
+Cmd NAME=Shift Cursor Keys 5KEY=/KL=Shift+Home/K1=36/K2=131KEY2=/KL=Shift+End/K1=35/K2=131WCMD=225
+
+; Shift Cursor Keys 6 -> 226
+Set Replace Cmd WCMD=226
+Cmd NAME=Shift Cursor Keys 6KEY=/KL=Shift+Page Up/K1=33/K2=131KEY2=/KL=Shift+Page Down/K1=34/K2=131WCMD=226
+
+; Shift Cursor Keys 7 -> 227
+Set Replace Cmd WCMD=227
+Cmd NAME=Shift Cursor Keys 7KEY=/KL=Ctrl+Shift+Page Up/K1=33/K2=135KEY2=/KL=Ctrl+Shift+Page Down/K1=34/K2=135WCMD=227
+
+; Shift Cursor Keys 8 -> 228
+Set Replace Cmd WCMD=228
+Cmd NAME=Shift Cursor Keys 8KEY=/KL=Ctrl+Shift+Home/K1=36/K2=135KEY2=/KL=Ctrl+Shift+End/K1=35/K2=135WCMD=228
+
+; Persistent Blocks -> 229
+; Clear Block -> 231
+Set Replace Cmd WCMD=231
+Cmd NAME=Clear BlockKEY=/KL=C/K1=67/K2=1KEY2=/KL=Ctrl+C/K1=67/K2=5MD=100MR=1WCMD=231
+
+; Fill Block -> 232
+Set Replace Cmd WCMD=232
+Cmd NAME=Fill BlockKEY=/KL=F/K1=70/K2=1KEY2=/KL=Ctrl+F/K1=70/K2=5MD=100MR=1WCMD=232
+
+; Fill Block Up -> 233
+Set Replace Cmd WCMD=233
+Cmd NAME=Fill Block UpKEY=/KL=U/K1=85/K2=1KEY2=/KL=Ctrl+U/K1=85/K2=5MD=100MR=1WCMD=233
+
+; Fill Block Down -> 234
+Set Replace Cmd WCMD=234
+Cmd NAME=Fill Block DownKEY=/KL=D/K1=68/K2=1KEY2=/KL=Ctrl+D/K1=68/K2=5MD=100MR=1WCMD=234
+
+; Fill Paragraph, Block -> 235
+Set Replace Cmd WCMD=235
+Cmd NAME=Fill Paragraph, BlockKEY=/KL=P/K1=80/K2=1KEY2=/KL=Ctrl+P/K1=80/K2=5MD=100MR=1WCMD=235
+
+; Fill Series, Block (Prompt) -> 236
+Set Replace Cmd WCMD=236
+Cmd NAME=Fill Series, Block (Prompt)KEY=/KL=R/K1=82/K2=1KEY2=/KL=Ctrl+R/K1=82/K2=5MD=100MR=1WCMD=236
+
+; Fill Series, Block -> 237
+Set Replace Cmd WCMD=237
+Cmd NAME=Fill Series, BlockKEY=/KL=T/K1=84/K2=1KEY2=/KL=Ctrl+T/K1=84/K2=5MD=100MR=1WCMD=237
+
+; Fill Smart -> 238
+Set Replace Cmd WCMD=238
+Cmd NAME=Fill SmartKEY=/KL=S/K1=83/K2=1KEY2=/KL=Ctrl+S/K1=83/K2=5MD=100MR=1WCMD=238
+
+
+;--- Deleting Text ---
+
+; Backspace -> 301
+Set Replace Cmd WCMD=301
+Cmd NAME=BackspaceKEY=/KL=Backspace/K1=8/K2=1KEY2=/KL=Shift+Backspace/K1=8/K2=3WCMD=301
+
+; Backspace Word -> 302
+Set Replace Cmd WCMD=302
+Cmd NAME=Backspace WordKEY=/KL=Ctrl+Backspace/K1=8/K2=5WCMD=302
+
+; Del char -> 303
+Set Replace Cmd WCMD=303
+Cmd NAME=Del charKEY=/KL=Delete/K1=46/K2=129WCMD=303
+
+; Delete to end of line -> 304
+Set Replace Cmd WCMD=304
+Cmd NAME=Delete to end of lineKEY=/KL=Ctrl+Shift+Delete/K1=46/K2=135WCMD=304
+
+; Delete Word -> 305
+Set Replace Cmd WCMD=305
+Cmd NAME=Delete WordKEY=/KL=Ctrl+Delete/K1=46/K2=133WCMD=305
+
+; Delete Line -> 306
+Set Replace Cmd WCMD=306
+Cmd NAME=Delete LineKEY=/KL=Alt+Shift+Backspace/K1=8/K2=11WCMD=306
+
+; Backspace to Home -> 307
+Set Replace Cmd WCMD=307
+Cmd NAME=Backspace to HomeKEY=/KL=Ctrl+Shift+Backspace/K1=8/K2=7WCMD=307
+
+
+;--- Cursor Movement ---
+
+; Cursor down -> 350
+Set Replace Cmd WCMD=350
+Cmd NAME=Cursor downKEY=/KL=Down/K1=40/K2=129WCMD=350
+
+; Cursor left -> 351
+Set Replace Cmd WCMD=351
+Cmd NAME=Cursor leftKEY=/KL=Left/K1=37/K2=129WCMD=351
+
+; Cursor right -> 352
+Set Replace Cmd WCMD=352
+Cmd NAME=Cursor rightKEY=/KL=Right/K1=39/K2=129WCMD=352
+
+; Cursor Up -> 353
+Set Replace Cmd WCMD=353
+Cmd NAME=Cursor UpKEY=/KL=Up/K1=38/K2=129WCMD=353
+
+; Page Down -> 354
+Set Replace Cmd WCMD=354
+Cmd NAME=Page DownKEY=/KL=Page Down/K1=34/K2=129WCMD=354
+
+; Page Up -> 355
+Set Replace Cmd WCMD=355
+Cmd NAME=Page UpKEY=/KL=Page Up/K1=33/K2=129WCMD=355
+
+; Home key -> 356
+Set Replace Cmd WCMD=356
+Cmd NAME=Home keyKEY=/KL=Home/K1=36/K2=129WCMD=356
+
+; End key -> 357
+Set Replace Cmd WCMD=357
+Cmd NAME=End keyKEY=/KL=End/K1=35/K2=129WCMD=357
+
+; Tab left -> 358
+Set Replace Cmd WCMD=358
+Cmd NAME=Tab leftKEY=/KL=Shift+Tab/K1=9/K2=3WCMD=358
+
+; Tab right -> 359
+Set Replace Cmd WCMD=359
+Cmd NAME=Tab rightKEY=/KL=Tab/K1=9/K2=1WCMD=359
+
+; Top of File -> 360
+Set Replace Cmd WCMD=360
+Cmd NAME=Top of FileKEY=/KL=Ctrl+Home/K1=36/K2=133WCMD=360
+
+; End of File -> 361
+Set Replace Cmd WCMD=361
+Cmd NAME=End of FileKEY=/KL=Ctrl+End/K1=35/K2=133WCMD=361
+
+; Next Page Break -> 362
+Set Replace Cmd WCMD=362
+Cmd NAME=Next Page BreakKEY=/KL=Ctrl+Page Down/K1=34/K2=133WCMD=362
+
+; Last Page Break -> 363
+Set Replace Cmd WCMD=363
+Cmd NAME=Last Page BreakKEY=/KL=Ctrl+Page Up/K1=33/K2=133WCMD=363
+
+; Word Left -> 364
+Set Replace Cmd WCMD=364
+Cmd NAME=Word LeftKEY=/KL=Ctrl+Left/K1=37/K2=133WCMD=364
+
+; Word Right -> 365
+Set Replace Cmd WCMD=365
+Cmd NAME=Word RightKEY=/KL=Ctrl+Right/K1=39/K2=133WCMD=365
+
+; Top of Window -> 366
+Set Replace Cmd WCMD=366
+Cmd NAME=Top of WindowKEY=/KL=Ctrl+T/K1=84/K2=5WCMD=366
+
+; Bottom of Window -> 367
+Set Replace Cmd WCMD=367
+Cmd NAME=Bottom of WindowKEY=/KL=Ctrl+B/K1=66/K2=5WCMD=367
+
+; Scroll Window up -> 368
+Set Replace Cmd WCMD=368
+Cmd NAME=Scroll Window upKEY=/KL=Ctrl+Down/K1=40/K2=133WCMD=368
+
+; Scroll Window down -> 369
+Set Replace Cmd WCMD=369
+Cmd NAME=Scroll Window downKEY=/KL=Ctrl+Up/K1=38/K2=133WCMD=369
+
+; Top of Block -> 370
+; Bottom of Block -> 371
+; Center Line in Screen -> 372
+Set Replace Cmd WCMD=372
+Cmd NAME=Center Line in ScreenKEY=/KL=Num 5/K1=12/K2=1WCMD=372
+
+; Previous Changed Line -> 373
+Set Replace Cmd WCMD=373
+Cmd NAME=Previous Changed LineKEY=/KL=Alt+Shift+Up/K1=38/K2=139WCMD=373
+
+; Next Changed Line -> 374
+Set Replace Cmd WCMD=374
+Cmd NAME=Next Changed LineKEY=/KL=Alt+Shift+Down/K1=40/K2=139WCMD=374
+
+;Line to Top of Window -> 375
+Set Replace Cmd WCMD=375
+Cmd NAME=Line to Top of WindowKEY=/KL=Alt+Ctrl+T/K1=84/K2=13WCMD=375
+
+;Line to Bottom of Window -> 376
+Set Replace Cmd WCMD=376
+Cmd NAME=Line to Bottom of WindowKEY=/KL=Alt+Ctrl+B/K1=66/K2=13WCMD=376
+
+
+;--- Search Operations ---
+
+; Find -> 401
+Set Replace Cmd WCMD=401
+Cmd NAME=FindKEY=/KL=F5/K1=116/K2=1WCMD=401
+
+; Search again -> 402
+Set Replace Cmd WCMD=402
+Cmd NAME=Search againKEY=/KL=Ctrl+F5/K1=116/K2=5WCMD=402
+
+; Replace -> 403
+Set Replace Cmd WCMD=403
+Cmd NAME=ReplaceKEY=/KL=Shift+F5/K1=116/K2=3WCMD=403
+
+; List Previous Occurrences -> 404
+Set Replace Cmd WCMD=404
+Cmd NAME=List Previous OccurrencesKEY=/KL=Alt+L/K1=76/K2=9WCMD=404
+
+; File find -> 405
+Set Replace Cmd WCMD=405
+Cmd NAME=File findKEY=/KL=Ctrl+F/K1=70/K2=5WCMD=405
+
+; File replace -> 406
+Set Replace Cmd WCMD=406
+Cmd NAME=File replaceKEY=/KL=Ctrl+Shift+F/K1=70/K2=7WCMD=406
+
+; List matched files -> 407
+Set Replace Cmd WCMD=407
+Cmd NAME=List matched filesKEY=/KL=Ctrl+G/K1=71/K2=5WCMD=407
+
+; Push Marker Stack -> 408
+Set Replace Cmd WCMD=408
+Cmd NAME=Push Marker StackKEY=/KL=F4/K1=115/K2=1WCMD=408
+
+; Pop Marker Stack -> 409
+Set Replace Cmd WCMD=409
+Cmd NAME=Pop Marker StackKEY=/KL=Shift+F4/K1=115/K2=3WCMD=409
+
+; Set Random Access Mark -> 410
+; Get Random Access Mark -> 411
+; Clear Random Access Mark -> 412
+; Incremental Search -> 413
+Set Replace Cmd WCMD=413
+Cmd NAME=Incremental SearchKEY=/KL=Alt+I/K1=73/K2=9WCMD=413
+
+; Bookmarks -> 414
+Set Replace Cmd WCMD=414
+Cmd NAME=BookmarksKEY=/KL=Ctrl+M/K1=77/K2=5WCMD=414
+
+; Goto Line Number -> 415
+Set Replace Cmd WCMD=415
+Cmd NAME=Goto Line NumberKEY=/KL=Alt+F5/K1=116/K2=9WCMD=415
+
+; Search Word Forward -> 416
+Set Replace Cmd WCMD=416
+Cmd NAME=Search Word ForwardKEY=/KL=Alt+Ctrl+Down/K1=40/K2=141WCMD=416
+
+; Search Word Backward -> 417
+Set Replace Cmd WCMD=417
+Cmd NAME=Search Word BackwardKEY=/KL=Alt+Ctrl+Up/K1=38/K2=141WCMD=417
+
+; Search Options -> 418
+; Global Expression Highlight -> 420
+Set Replace Cmd WCMD=420
+Cmd NAME=Global Expression HighlightKEY=/KL=Ctrl+Shift+H/K1=72/K2=7WCMD=420
+
+; Complete (search backward) -> 421
+Set Replace Cmd WCMD=421
+Cmd NAME=Complete (search backward)KEY=/KL=Ctrl+,/K1=188/K2=5WCMD=421
+
+; Complete (search forward) -> 422
+Set Replace Cmd WCMD=422
+Cmd NAME=Complete (search forward)KEY=/KL=Ctrl+./K1=190/K2=5WCMD=422
+
+; Extend completion -> 423
+Set Replace Cmd WCMD=423
+Cmd NAME=Extend completionKEY=/KL=Ctrl+Shift+,/K1=188/K2=7KEY2=/KL=Ctrl+Shift+./K1=190/K2=7WCMD=423
+
+; Set Random Mark 0 -> 430
+; Set Random Mark 1 -> 431
+; Set Random Mark 2 -> 432
+; Set Random Mark 3 -> 433
+; Set Random Mark 4 -> 434
+; Set Random Mark 5 -> 435
+; Set Random Mark 6 -> 436
+; Set Random Mark 7 -> 437
+; Set Random Mark 8 -> 438
+; Set Random Mark 9 -> 439
+; Get Random Mark 0 -> 440
+; Get Random Mark 1 -> 441
+; Get Random Mark 2 -> 442
+; Get Random Mark 3 -> 443
+; Get Random Mark 4 -> 444
+; Get Random Mark 5 -> 445
+; Get Random Mark 6 -> 446
+; Get Random Mark 7 -> 447
+; Get Random Mark 8 -> 448
+; Get Random Mark 9 -> 449
+
+
+;--- Text Operations ---
+
+; Redo -> 500
+Set Replace Cmd WCMD=500
+Cmd NAME=RedoKEY=/KL=Alt+Enter/K1=13/K2=9WCMD=500
+
+; Undo -> 501
+Set Replace Cmd WCMD=501
+Cmd NAME=UndoKEY=/KL=Alt+Backspace/K1=8/K2=9KEY2=/KL=Ctrl+Z/K1=90/K2=5WCMD=501
+
+; Carriage Return -> 502
+Set Replace Cmd WCMD=502
+Cmd NAME=Carriage ReturnKEY=/KL=Enter/K1=13/K2=1WCMD=502
+
+; Open new line -> 503
+Set Replace Cmd WCMD=503
+Cmd NAME=Open new lineKEY=/KL=Ctrl+Enter/K1=13/K2=5WCMD=503
+
+; Number Pad Enter -> 504
+Set Replace Cmd WCMD=504
+Cmd NAME=Number Pad EnterKEY=/KL=Num Enter/K1=13/K2=129WCMD=504
+
+; Insert/Overwrite -> 505
+Set Replace Cmd WCMD=505
+Cmd NAME=Insert/OverwriteKEY=/KL=Insert/K1=45/K2=129WCMD=505
+
+; Change Case Dialog -> 506
+Set Replace Cmd WCMD=506
+Cmd NAME=Change Case DialogKEY=/KL=Alt+Shift+C/K1=67/K2=11WCMD=506
+
+; Change Case -> 507
+Set Replace Cmd WCMD=507
+Cmd NAME=Change CaseKEY=/KL=Alt+C/K1=67/K2=9WCMD=507
+
+; Change Character Case -> 522
+Set Replace Cmd WCMD=522
+Cmd NAME=Change Character CaseKEY=/KL=Ctrl+A/K1=65/K2=5WCMD=522
+
+; LowerCase Selection -> 508
+; UpperCase Selection -> 509
+; Sort Text -> 510
+; Ruler -> 511
+Set Replace Cmd WCMD=511
+Cmd NAME=RulerKEY=/KL=Ctrl+Shift+R/K1=82/K2=7WCMD=511
+
+; Set Ruler Zero -> 521
+Set Replace Cmd WCMD=521
+Cmd NAME=Set Ruler ZeroKEY=/KL=Ctrl+0/K1=48/K2=5WCMD=521
+
+; Time/Date Stamp -> 512
+; Center Line -> 513
+; Layout -> 514
+; Page break -> 515
+; Re-Format paragraph -> 516
+Set Replace Cmd WCMD=516
+Cmd NAME=Re-Format paragraphKEY=/KL=Alt+R/K1=82/K2=9WCMD=516
+
+; Justify paragraph -> 517
+Set Replace Cmd WCMD=517
+Cmd NAME=Justify paragraphKEY=/KL=Alt+J/K1=74/K2=9WCMD=517
+
+; Un-justify paragraph -> 518
+; Indent -> 519
+; Undent -> 520
+; Line Numbers -> 866
+; Open Space -> 523
+; LowerCase Word -> 524
+; UpperCase Word -> 525
+
+;--- Project Manager ---
+
+; Project Set -> 1500
+; Project Release Build -> 1502
+; Project Debug Build -> 1503
+; Project Release Make -> 1504
+; Project Debug Make -> 1505
+; Project Debug -> 1506
+; Project Options -> 1507
+; Project Manager -> 1508
+; Send ftp -> 1509
+; Receive ftp -> 1510
+; Add Current file to Project -> 1511
+
+;--- Macro Operations ---
+
+; Run a macro -> 601
+Set Replace Cmd WCMD=601
+Cmd NAME=Run a macroKEY=/KL=Shift+F10/K1=121/K2=3WCMD=601
+
+; Load a macro file -> 602
+; List All Macros -> 603
+; List All Globals -> 604
+; Macro Playback List -> 605
+; Macro Recording -> 606
+Set Replace Cmd WCMD=606
+Cmd NAME=Macro RecordingKEY=/KL=Alt+F10/K1=121/K2=9WCMD=606
+
+
+;--- Window Operations ---
+
+; Open -> 701
+; Close All -> 702
+; Split -> 703
+; List Windows -> 704
+Set Replace Cmd WCMD=704
+Cmd NAME=List WindowsKEY=/KL=Ctrl+F6/K1=117/K2=5WCMD=704
+
+; Next Window -> 705
+Set Replace Cmd WCMD=705
+Cmd NAME=Next WindowKEY=/KL=F6/K1=117/K2=1KEY2=/KL=Alt+Right/K1=39/K2=137WCMD=705
+
+; Previous Window -> 706
+Set Replace Cmd WCMD=706
+Cmd NAME=Previous WindowKEY=/KL=Shift+F6/K1=117/K2=3KEY2=/KL=Alt+Left/K1=37/K2=137WCMD=706
+
+; Adjacent -> 707
+Set Replace Cmd WCMD=707
+Cmd NAME=AdjacentKEY=/KL=Alt+Ctrl+F6/K1=117/K2=13WCMD=707
+
+; Hide -> 708
+; Toggle Zoom -> 709
+Set Replace Cmd WCMD=709
+Cmd NAME=Toggle ZoomKEY=/KL=Alt+Z/K1=90/K2=9KEY2=/KL=Alt+F6/K1=117/K2=9WCMD=709
+
+; Maximize -> 710
+; Minimize -> 711
+; Minimize all windows -> 720
+; Link -> 712
+; Unlink -> 713
+; Cascade -> 714
+; Tile Horizontal -> 715
+; Tile Vertical -> 716
+; Arrange Icons -> 717
+; Unsplit -> 719
+
+;--- Other Operations ---
+
+; Help -> 801
+Set Replace Cmd WCMD=801
+Cmd NAME=HelpKEY=/KL=F1/K1=112/K2=1WCMD=801
+
+; Extension-Specific Help -> 802
+Set Replace Cmd WCMD=802
+Cmd NAME=Extension-Specific HelpKEY=/KL=Ctrl+F1/K1=112/K2=5WCMD=802
+
+; Search for Help on -> 803
+Set Replace Cmd WCMD=803
+Cmd NAME=Search for Help onKEY=/KL=Shift+F1/K1=112/K2=3WCMD=803
+
+; Quick Overview -> 804
+; Technical Support -> 805
+; Frequently Asked Questions -> 806
+; About -> 807
+; Repeat Command -> 808
+Set Replace Cmd WCMD=808
+Cmd NAME=Repeat CommandKEY=/KL=Ctrl+R/K1=82/K2=5WCMD=808
+
+; Calculator -> 809
+; Exit -> 810
+Set Replace Cmd WCMD=810
+Cmd NAME=ExitKEY=/KL=Alt+X/K1=88/K2=9KEY2=/KL=Alt+F4/K1=115/K2=9WCMD=810
+
+; Autosave and Exit -> 811
+Set Replace Cmd WCMD=811
+Cmd NAME=Autosave and ExitKEY=/KL=Alt+Q/K1=81/K2=9WCMD=811
+
+; Compile a program -> 812
+Set Replace Cmd WCMD=812
+Cmd NAME=Compile a programKEY=/KL=F9/K1=120/K2=1WCMD=812
+
+; Background Task List -> 813
+; Find Next Compiler Error -> 814
+Set Replace Cmd WCMD=814
+Cmd NAME=Find Next Compiler ErrorKEY=/KL=Shift+F9/K1=120/K2=3WCMD=814
+
+; Find Previous Compiler Error -> 835
+; Edit Templates -> 815
+; Expand Template -> 816
+Set Replace Cmd WCMD=816
+Cmd NAME=Expand TemplateKEY=/KL=Alt+F9/K1=120/K2=9WCMD=816
+
+; Spacebar / Template expand -> 817
+Set Replace Cmd WCMD=817
+Cmd NAME=Spacebar / Template expandKEY=/KL=Space/K1=32/K2=1WCMD=817
+
+; Insert space (no template expand) -> 818
+; Match Language Construct -> 819
+Set Replace Cmd WCMD=819
+Cmd NAME=Match Language ConstructKEY=/KL=Ctrl+F9/K1=120/K2=5WCMD=819
+
+; Send mail -> 820
+; File compare -> 821
+; File compare - Next difference -> 822
+Set Replace Cmd WCMD=822
+Cmd NAME=File compare - Next differenceKEY=/KL=Alt+Page Down/K1=34/K2=137WCMD=822
+
+; File compare - Previous difference -> 823
+Set Replace Cmd WCMD=823
+Cmd NAME=File compare - Previous differenceKEY=/KL=Alt+Page Up/K1=33/K2=137WCMD=823
+
+; File compare - Report -> 824
+; File compare - Composite Diff Window -> 834
+; Collapse text -> 825
+; CMac Language Help -> 837
+; Hex mode toggle -> 865
+; Ascii table -> 826
+Set Replace Cmd WCMD=826
+Cmd NAME=Ascii tableKEY=/KL=Alt+A/K1=65/K2=9WCMD=826
+
+; Query Current Character -> 836
+Set Replace Cmd WCMD=836
+Cmd NAME=Query Current CharacterKEY=/KL=Ctrl+///K1=191/K2=5WCMD=836
+
+; Line Drawing -> 827
+; Line Draw Toggle -> 828
+Set Replace Cmd WCMD=828
+Cmd NAME=Line Draw ToggleKEY=/KL=Ctrl+Shift+T/K1=84/K2=7WCMD=828
+
+; Next Template Field -> 832
+Set Replace Cmd WCMD=832
+Cmd NAME=Next Template FieldKEY=/KL=Ctrl+I/K1=73/K2=5WCMD=832
+
+; Prev Template Field -> 833
+Set Replace Cmd WCMD=833
+Cmd NAME=Prev Template FieldKEY=/KL=Ctrl+U/K1=85/K2=5WCMD=833
+
+; Notebook -> 829
+Set Replace Cmd WCMD=829
+Cmd NAME=NotebookKEY=/KL=Alt+N/K1=78/K2=9WCMD=829
+
+; Spell Checker -> 830
+Set Replace Cmd WCMD=830
+Cmd NAME=Spell CheckerKEY=/KL=Ctrl+S/K1=83/K2=5WCMD=830
+
+; Comment/Uncomment code -> 831
+Set Replace Cmd WCMD=831
+Cmd NAME=Comment/Uncomment codeKEY=/KL=Ctrl+Shift+C/K1=67/K2=7WCMD=831
+
+; Execute Bug Report Macro -> 868
+; Not Supported -> 899
+; Key Assignment -> 838
+Set Replace Cmd WCMD=838
+Cmd NAME=Key AssignmentKEY=/KL=Alt+K/K1=75/K2=9WCMD=838
+
+
+;--- Setup Operations ---
+
+; Customize -> 901
+; Customize Windowing -> 930
+; Toolbox Manager -> 902
+; Extension Setup -> 903
+; Extension Setup for Current File -> 921
+; Language Setup -> 922
+; Language Setup for Current File -> 923
+; Command Editing -> 904
+; Context/Right button menu -> 905
+Set Replace Cmd WCMD=905
+Cmd NAME=Context/Right button menuKEY=/KL=Esc/K1=27/K2=1KEY2=/KL=Application/K1=93/K2=129WCMD=905
+
+; Menu Manager -> 906
+; Edit right mouse button menu -> 907
+; Backups/Set Paths -> 908
+; Install Add-On Packages -> 909
+; Manage Add-On Packages -> 910
+; Manage Help Path and Files -> 924
+; Help Viewers Setup -> 925
+
+;--- VCS Operations ---
+
+; VCS Configure -> 2001
+; Setup verification -> 2002
+; Administer projects -> 2003
+Set Replace Cmd WCMD=2003
+Cmd NAME=Administer projectsKEY=/KL=Alt+F12/K1=123/K2=9WCMD=2003
+
+; Directory of archives -> 2004
+Set Replace Cmd WCMD=2004
+Cmd NAME=Directory of archivesKEY=/KL=F12/K1=123/K2=1WCMD=2004
+
+; Extract (Checkout) current file -> 2005
+Set Replace Cmd WCMD=2005
+Cmd NAME=Extract (Checkout) current fileKEY=/KL=Ctrl+F12/K1=123/K2=5WCMD=2005
+
+; History (List) current file -> 2007
+; Lock current file -> 2006
+; Multi-Edit file from VCS archives -> 2008
+; Properties current file -> 2018
+; Put (Update) current file -> 2009
+Set Replace Cmd WCMD=2009
+Cmd NAME=Put (Update) current fileKEY=/KL=Shift+F12/K1=123/K2=3WCMD=2009
+
+; Refresh (Browse) current file -> 2010
+; Unlock current file -> 2011
+; Visual compare current file -> 2012
+Set Replace Cmd WCMD=2012
+Cmd NAME=Visual compare current fileKEY=/KL=Alt+Shift+F12/K1=123/K2=11WCMD=2012
+
+; Run VCS interactively -> 2013
+; Change user Id -> 2014
+; Browse last results -> 2015
+; Switch to Saved Window -> 2016
+; Save Window -> 2017
+Set Replace Cmd WCMD=2017
+Cmd NAME=Save WindowKEY=/KL=Alt+0/K1=48/K2=9WCMD=2017
+
+
+;--- Multi-Tags Operations ---
+
+; Find tag under cursor -> 1101
+Set Replace Cmd WCMD=1101
+Cmd NAME=Find tag under cursorKEY=/KL=Shift+F11/K1=122/K2=3WCMD=1101
+
+; Find again -> 1102
+Set Replace Cmd WCMD=1102
+Cmd NAME=Find againKEY=/KL=Ctrl+F11/K1=122/K2=5WCMD=1102
+
+; Tag Backtrack -> 1110
+Set Replace Cmd WCMD=1110
+Cmd NAME=Tag BacktrackKEY=/KL=Alt+F11/K1=122/K2=9WCMD=1110
+
+; List tags -> 1103
+Set Replace Cmd WCMD=1103
+Cmd NAME=List tagsKEY=/KL=F11/K1=122/K2=1WCMD=1103
+
+; Prompt for tag -> 1104
+; Browse current file -> 1105
+; Scan tags for current file -> 1106
+; Wildcard tag scan -> 1107
+; Update tags for current file -> 1108
+Set Replace Cmd WCMD=1108
+Cmd NAME=Update tags for current fileKEY=/KL=Alt+Shift+F11/K1=122/K2=11WCMD=1108
+
+; Configure -> 1109
+
+;--- WebLair ---
+
+; WebLair: FONT tag -> 2102
+; WebLair: LI tag -> 2116
+; WebLair: OL tag -> 2115
+; WebLair: UL tag -> 2114
+; WebLair: HREF Name anchor tag -> 2117
+; WebLair: HREF anchor tag -> 2101
+; WebLair: HR tag -> 2128
+; WebLair: P (paragraph break) tag -> 2127
+; WebLair: BR (line break) tag -> 2155
+; WebLair: H1 tag -> 2103
+; WebLair: H2 tag -> 2104
+; WebLair: H3 tag -> 2105
+; WebLair: H4 tag -> 2124
+; WebLair: H5 tag -> 2125
+; WebLair: H6 tag -> 2126
+; WebLair: IMG tag -> 2106
+; WebLair: MAP tag -> 2180
+; WebLair: AREA tag -> 2181
+; WebLair: PRE tag -> 2107
+; WebLair: CENTER tag -> 2100
+; WebLair: B (bold) tag -> 2110
+; WebLair: I (italic) tag -> 2109
+; WebLair: TITLE tag -> 2113
+; WebLair: MENU tag -> 2133
+; WebLair: ADDRESS tag -> 2134
+; WebLair: DFN tag -> 2135
+; WebLair: DIR tag -> 2136
+; WebLair: DL tag -> 2137
+; WebLair: DT tag -> 2138
+; WebLair: DD tag -> 2139
+; WebLair: TT tag -> 2140
+; WebLair: EM tag -> 2141
+; WebLair: STRONG tag -> 2142
+; WebLair: CODE tag -> 2143
+; WebLair: SAMP tag -> 2144
+; WebLair: KBD tag -> 2145
+; WebLair: VAR tag -> 2146
+; WebLair: BLOCKQUOTE tag -> 2148
+; WebLair: CITE tag -> 2147
+; WebLair: <!-- --> Comment tag -> 2182
+; WebLair: FRAMESET tag -> 2183
+; WebLair: FRAME tag -> 2184
+; WebLair: NOFRAMES tag -> 2185
+; WebLair: SCRIPT - JavaScript -> 2186
+; WebLair: SCRIPT - VB Script -> 2187
+; WebLair: IMAGE tag (forms) -> 2123
+; WebLair: RESET button tag (forms) -> 2122
+; WebLair: SUBMIT button tag (forms) -> 2121
+; WebLair: Radio INPUT tag (forms) -> 2120
+; WebLair: Checkbox INPUT tag (forms) -> 2119
+; WebLair: Text INPUT tag (forms) -> 2118
+; WebLair: TABLE tag -> 2156
+; WebLair: CAPTION tag (tables) -> 2157
+; WebLair: TH tag (tables) -> 2158
+; WebLair: TD tag (tables) -> 2159
+; WebLair: TR tag (tables) -> 2160
+; WebLair: BODY tag -> 2161
+; WebLair: HEAD tag -> 2162
+; WebLair: HTML tag -> 2163
+; WebLair: Manage Common Code -> 2130
+; WebLair: Load HTML anchor -> 2129
+; WebLair: URL Association -> 2131
+; WebLair: Edit URL anchor -> 2152
+; WebLair: Helper Applications -> 2153
+; WebLair: URL Manager -> 2166
+; WebLair: Update Web Browser -> 2168
+; WebLair: Web Browser Manager -> 2169
+; WebLair: Configuration -> 2170
+; WebLair: HTML Help -> 2171
+; WebLair: Edit Context -> 2172
+; WebLair: HTML Formatter -> 2173
+
+;--- Programs ---
+
+; Command Shell -> 113
+
+;--- User-defined Operations ---
+
+; User Macros -> 10000
+
+;-------------------------------------
+; Add new commands to the command map
+;-------------------------------------
+
+Set Fields
+Set Sec User-defined Operations
+
+;--- WCmdMap Specific Commands ---
+Sec WCmdMap Specific Commands
+
+; KeymapId -> 9999
+Cmd NAME=KeymapIdCMD=9999TYPE=5WCMD=9999
+
+; Block Macros -> 9998
+Cmd NAME=Block MacrosCMD=100TYPE=6KEY=/KL=Ctrl+K/K1=75/K2=5XMIN=1WCMD=9998

@@ -1,0 +1,427 @@
+; $Header: $
+;
+; Update file for the new Compile macros
+;
+Set Log On
+
+;
+; Update pages in MECONFIG.DB
+;
+Set File MECONFIG.DB
+
+;
+; Update langages with new properties setup support
+;
+Set Page LANGUAGE.DB
+Set Verify On
+
+Set Update Dat LANG=C
+Dat LANG=CCS=1RW1=asm auto bool break case catch cdecl char class const continue _cs default define defined delete do double _ds elif else endif enum error _es _export extern far float for friend goto huge if ifdef ifndef include inline int interrupt _loadds long near mutant new operator pascal private protected publicRW2=pragma register _regparam return _saveregs _seg short signed sizeof _ss static struct switch template this typedef undef union unsigned virtual void volatile whileSYM={}[]().=+-*/:;<>|&#,~!^?STR='"LIT=\\OC1=/*CC1=*/EOL=//TAGFILE=<~TagPath>C.TAGCFGMAC=C^CSetProperties /L=C/TD=1INIMAC=C^CInitINDMAC=C^CIndentMATMAC=C^CMatchFTMAC=C^CFindTagPROP=/EC=41/IS=0/O=4403/CI=2
+IfRc != 0
+	; Force the update of the following fields
+	Set Fields I TAGFILE= CFGMAC= INIMAC= INDMAC= MATMAC= FTMAC= PROP=
+	Set Verify Off
+
+	Set Replace Dat LANG=C
+	Dat LANG=CCS=1RW1=asm auto bool break case catch cdecl char class const continue _cs default define defined delete do double _ds elif else endif enum error _es _export extern far float for friend goto huge if ifdef ifndef include inline int interrupt _loadds long near mutant new operator pascal private protected publicRW2=pragma register _regparam return _saveregs _seg short signed sizeof _ss static struct switch template this typedef undef union unsigned virtual void volatile whileSYM={}[]().=+-*/:;<>|&#,~!^?STR='"LIT=\\OC1=/*CC1=*/EOL=//TAGFILE=<~TagPath>C.TAGCFGMAC=C^CSetProperties /L=C/TD=1INIMAC=C^CInitINDMAC=C^CIndentMATMAC=C^CMatchFTMAC=C^CFindTagPROP=/EC=41/IS=0/O=4403/CI=2
+
+	Set Verify On
+	Set Fields
+EndIf
+
+Set Update Dat LANG=CMAC
+Dat LANG=CMACRW1=break call case char continue default define do else endif for global goto if ifdef ifndef include int macro macro_file prototype real ret return str struct switch trans trans2 undef void whileRW2=asciiz byte dword int16 structure word import import32SYM={}=+-[]()*/:;<>|&#.,$!STR='"LIT=\\OC1=/*CC1=*/EOL=//TAGFILE=<~TagPath>CMac.TagCFGMAC=C^CSetProperties /L=CMACINIMAC=CMAC^CmacInitINDMAC=C^CIndent /LP=CMACMATMAC=C^CMatch /LP=CMACFTMAC=CMAC^CmacFindTagPROP=/EC=41/IS=0/O=55/CI=2
+IfRc != 0
+	; Force the update of the following fields
+	Set Fields I TAGFILE= CFGMAC= INIMAC= INDMAC= MATMAC= FTMAC= PROP=
+	Set Verify Off
+
+	Set Replace Dat LANG=CMAC
+	Dat LANG=CMACRW1=break call case char continue default define do else endif for global goto if ifdef ifndef include int macro macro_file prototype real ret return str struct switch trans trans2 undef void whileRW2=asciiz byte dword int16 structure word import import32SYM={}=+-[]()*/:;<>|&#.,$!STR='"LIT=\\OC1=/*CC1=*/EOL=//TAGFILE=<~TagPath>CMac.TagCFGMAC=C^CSetProperties /L=CMACINIMAC=CMAC^CmacInitINDMAC=C^CIndent /LP=CMACMATMAC=C^CMatch /LP=CMACFTMAC=CMAC^CmacFindTagPROP=/EC=41/IS=0/O=55/CI=2
+
+	Set Verify On
+	Set Fields
+EndIf
+
+Set Update Dat LANG=DBASE
+Dat LANG=DBASERW1=if do while endif enddo return procedure function proc func case to for next local static create exportRW2=method class constructor destructor endclass protected defered end include use iif with else store parametersRW3=otherwise endcase elseifSYM=*=+-/[].,$#<>:;(){}?@STR='"LIT=\OC1=/*CC1=*/EOL=//EOL2=*EOC2=-1TAGFILE=<~TagPath>DBase.TagCFGMAC=DBASE^DbaSetProperties /L=DBaseINIMAC=DBASE^DbaInitINDMAC=DBASE^DbaIndentMATMAC=DBASE^DbaMatchFTMAC=DBASE^DbaFindTagPROP=/O=3
+IfRc != 0
+	; Force the update of the following fields
+	Set Fields I TAGFILE= CFGMAC= INIMAC= INDMAC= MATMAC= FTMAC= PROP=
+	Set Verify Off
+
+	Set Replace Dat LANG=DBASE
+	Dat LANG=DBASERW1=if do while endif enddo return procedure function proc func case to for next local static create exportRW2=method class constructor destructor endclass protected defered end include use iif with else store parametersRW3=otherwise endcase elseifSYM=*=+-/[].,$#<>:;(){}?@STR='"LIT=\OC1=/*CC1=*/EOL=//EOL2=*EOC2=-1TAGFILE=<~TagPath>DBase.TagCFGMAC=DBASE^DbaSetProperties /L=DBaseINIMAC=DBASE^DbaInitINDMAC=DBASE^DbaIndentMATMAC=DBASE^DbaMatchFTMAC=DBASE^DbaFindTagPROP=/O=3
+
+	Set Verify On
+	Set Fields
+EndIf
+
+Set Update Dat LANG=DELPHI
+Dat LANG=DELPHIRW1=absolute abstract and ansichar ansistring array as asm assembler automated begin boolean byte bytebool cardinal case cdecl char class comp const constructor currency default destructor dispid div do double downto dynamic else end except exit export exports extended external far file finalization finally for forward function goto if implementation in index inherited initialization inline integer interface is label library longbool longint message mod name near nil nodefault not null object of on or ord overrideRW2=packed pansichar pascal pchar pointer private procedure program property protected public published pwidechar raise read real record register repeat resident set shl shortint shortstring shr single smallint stdcall stored string then to try type unassigned unit until uses var variant virtual while widechar with word wordbool write xorRW3=breakSYM=@()=*+-/[].,#^{}$<>:;NC=$STR='OC1={CC1=}OC2=(*CC2=*)EOL=//TAGFILE=<~TagPath>DELPHI.TAGCFGMAC=PASCAL^PasSetProperties /L=DelphiINIMAC=PASCAL^PasInitINDMAC=PASCAL^PasIndentMATMAC=PASCAL^PasMatch /HI=1FTMAC=PASCAL^PasFindTagPROP=/O=15/IS=0/PI=0
+IfRc != 0
+	; Force the update of the following fields
+	Set Fields I TAGFILE= CFGMAC= INIMAC= INDMAC= MATMAC= FTMAC= PROP=
+	Set Verify Off
+
+	Set Replace Dat LANG=DELPHI
+	Dat LANG=DELPHIRW1=absolute abstract and ansichar ansistring array as asm assembler automated begin boolean byte bytebool cardinal case cdecl char class comp const constructor currency default destructor dispid div do double downto dynamic else end except exit export exports extended external far file finalization finally for forward function goto if implementation in index inherited initialization inline integer interface is label library longbool longint message mod name near nil nodefault not null object of on or ord overrideRW2=packed pansichar pascal pchar pointer private procedure program property protected public published pwidechar raise read real record register repeat resident set shl shortint shortstring shr single smallint stdcall stored string then to try type unassigned unit until uses var variant virtual while widechar with word wordbool write xorRW3=breakSYM=@()=*+-/[].,#^{}$<>:;NC=$STR='OC1={CC1=}OC2=(*CC2=*)EOL=//TAGFILE=<~TagPath>DELPHI.TAGCFGMAC=PASCAL^PasSetProperties /L=DelphiINIMAC=PASCAL^PasInitINDMAC=PASCAL^PasIndentMATMAC=PASCAL^PasMatch /HI=1FTMAC=PASCAL^PasFindTagPROP=/O=15/IS=0/PI=0
+
+	Set Verify On
+	Set Fields
+EndIf
+
+Set Update Dat LANG=FORTRAN-77
+Dat LANG=FORTRAN-77RW1=bits bool call character close compiler continue data define dimension do doubleprecision else elseif end endif equivalence format function go goto if implicit include inquire integer logical mod open parameter print program read real return stop subroutine substr then to writeRW2=and eq false ge gt le lt ne or trueSYM=()*+,-./:=STR='EOL=CEOC=1EOL2=@EOL3=*EOC3=1EOC4=73TAGFILE=<~TagPath>F77.TAGCFGMAC=FORTRAN^ForSetProperties /L=FORTRAN-77INIMAC=FORTRAN^F77InitINDMAC=FORTRAN^F77IndentMATMAC=FORTRAN^F77Match /HI=1FTMAC=FORTRAN^F77FindTagPROP=/EC=41/O=7
+IfRc != 0
+	; Force the update of the following fields
+	Set Fields I TAGFILE= CFGMAC= INIMAC= INDMAC= MATMAC= FTMAC= PROP=
+	Set Verify Off
+
+	Set Update Dat LANG=FORTRAN-77
+	Dat LANG=FORTRAN-77RW1=bits bool call character close compiler continue data define dimension do doubleprecision else elseif end endif equivalence format function go goto if implicit include inquire integer logical mod open parameter print program read real return stop subroutine substr then to writeRW2=and eq false ge gt le lt ne or trueSYM=()*+,-./:=STR='EOL=CEOC=1EOL2=@EOL3=*EOC3=1EOC4=73TAGFILE=<~TagPath>F77.TAGCFGMAC=FORTRAN^ForSetProperties /L=FORTRAN-77INIMAC=FORTRAN^F77InitINDMAC=FORTRAN^F77IndentMATMAC=FORTRAN^F77Match /HI=1FTMAC=FORTRAN^F77FindTagPROP=/EC=41/O=7
+
+	Set Verify On
+	Set Fields
+EndIf
+
+Set Update Dat LANG=MODULA_2
+Dat LANG=MODULA_2CS=1RW1=AND ARRAY BEGIN BY CASE CONST DEFINITION DIV DO ELSE ELSIF END EXIT EXPORT FOR FROM IF IMPLEMENTATION IMPORT IN LOOP MOD MODULE NOT OF OR POINTER PROCEDURE QUALIFIED RECORD REPEAT RETURN SET THEN TO TYPE UNTIL VAR WHILE WITHRW2=INTEGER CARDINAL LONGINT LONGCARD REAL LONGREAL BOOLEAN CHAR BITSET ABS CAP CHR DEC DISPOSE EXCL FLOAT HALT HIGH INC INCL LONG LONGFLOAT LONGORD LONGTRUNC MAX MIN NEW ODD ORD SHORT SIZE TRUNC VALSYM=+-*/&~:=.,;()[]{}|^<>#%STR='"OC1=(*CC1=*)TAGFILE=<~TagPath>MODULA_2.TAGCFGMAC=MODULA_2^M2SetProperties /L=Modula-2INIMAC=MODULA_2^M2InitINDMAC=MODULA_2^M2IndentMATMAC=MDOULA_2^M2MatchFTMAC=MODULA_2^M2FindTagPROP=/O=7/IS=0/PI=0
+IfRc != 0
+	; Force the update of the following fields
+	Set Fields I TAGFILE= CFGMAC= INIMAC= INDMAC= MATMAC= FTMAC= PROP=
+	Set Verify Off
+
+	Set Replace Dat LANG=MODULA_2
+	Dat LANG=MODULA_2CS=1RW1=AND ARRAY BEGIN BY CASE CONST DEFINITION DIV DO ELSE ELSIF END EXIT EXPORT FOR FROM IF IMPLEMENTATION IMPORT IN LOOP MOD MODULE NOT OF OR POINTER PROCEDURE QUALIFIED RECORD REPEAT RETURN SET THEN TO TYPE UNTIL VAR WHILE WITHRW2=INTEGER CARDINAL LONGINT LONGCARD REAL LONGREAL BOOLEAN CHAR BITSET ABS CAP CHR DEC DISPOSE EXCL FLOAT HALT HIGH INC INCL LONG LONGFLOAT LONGORD LONGTRUNC MAX MIN NEW ODD ORD SHORT SIZE TRUNC VALSYM=+-*/&~:=.,;()[]{}|^<>#%STR='"OC1=(*CC1=*)TAGFILE=<~TagPath>MODULA_2.TAGCFGMAC=MODULA_2^M2SetProperties /L=Modula-2INIMAC=MODULA_2^M2InitINDMAC=MODULA_2^M2IndentMATMAC=MDOULA_2^M2MatchFTMAC=MODULA_2^M2FindTagPROP=/O=7/IS=0/PI=0
+
+	Set Verify On
+	Set Fields
+EndIf
+
+Set Update Dat LANG=PASCAL
+Dat LANG=PASCALRW1=and array asm begin boolean byte case char comp const constructor destructor div do double downto else end exit extended external file for function goto if implementation integer interface label longint mod nil not object of or ordRW2=private procedure program real record repeat shl shr shortint single string then to type unit until uses var while with word xorRW3=ASSEMBLERSYM=@()=*+-/[].,$#<>:;STR='OC1={CC1=}OC2=(*CC2=*)TAGFILE=<~TagPath>PASCAL.TAGCFGMAC=PASCAL^PasSetProperties /L=PascalINIMAC=PASCAL^PasInitINDMAC=PASCAL^PasIndentMATMAC=PASCAL^PasMatch /HI=1FTMAC=PASCAL^PasFindTagPROP=/O=15/IS=0/PI=0
+IfRc != 0
+	; Force the update of the following fields
+	Set Fields I TAGFILE= CFGMAC= INIMAC= INDMAC= MATMAC= FTMAC= PROP=
+	Set Verify Off
+
+	Set Replace Dat LANG=PASCAL
+	Dat LANG=PASCALRW1=and array asm begin boolean byte case char comp const constructor destructor div do double downto else end exit extended external file for function goto if implementation integer interface label longint mod nil not object of or ordRW2=private procedure program real record repeat shl shr shortint single string then to type unit until uses var while with word xorRW3=ASSEMBLERSYM=@()=*+-/[].,$#<>:;STR='OC1={CC1=}OC2=(*CC2=*)TAGFILE=<~TagPath>PASCAL.TAGCFGMAC=PASCAL^PasSetProperties /L=PascalINIMAC=PASCAL^PasInitINDMAC=PASCAL^PasIndentMATMAC=PASCAL^PasMatch /HI=1FTMAC=PASCAL^PasFindTagPROP=/O=15/IS=0/PI=0
+
+	Set Verify On
+	Set Fields
+EndIf
+
+; CIUL  ( Added IF and CMDTRANS to hilite list )
+Set Update Dat LANG=CIUL
+Dat LANG=CIULRW1=IF IFRC ELSE ENDIF QUIT GINT GSTR LOADMAC RUNMAC DAT SEC CMD MNU TBX BTN VERIFY NOMSGBOXRW2=SET CREATE INSERT DUPS FUNC FILE FIELDS RECNO PAGE REPLACE UPDATE WRKDIR LOG ENDMAC CMDTRANSRW3=COPYFILE DELFILE RENFILE LOADFILE MKDIR MD COMPILE EXEC REGDLL DELPAGESTR='"OC1=/*CC1=*/EOL=;EOC=-1
+
+; HTML
+Set Update Dat LANG=HTML
+Dat LANG=HTMLRW1=A ADDRESS APPLET B BIG BLINK BLOCKQUOTE BODY CAPTION CENTER CITE CODE COL COLGROUP COMMENT DIV DL DFN DIR EM FONT FORM FRAMESET NOFRAMES H1 H2 H3 H4 H5 H6 HEAD HTML I IFRAME KBD LISTING MAP MARQUEE MENU OBJECT OL P PLAINTEXT PRE S SAMP SCRIPT NOSCRIPT SELECT SMALL STRIKE STRONG STYLE SPAN SUB SUP TABLE TD TH TR TEXTAREA TITLE TT U UL VAR XMPRW3=AREA PARAM BASE BASEFONT BGSOUND SOUND BR DD DT EMBED FRAME HR INPUT IMG ISINDEX LI LINK META NEXTID NOBR OPTION WBRSYM=<>&/=STR="NC=#OC1=<!CC1=>PROP=/EC=41/IS=1/O=15/CI=0CFGMAC=wl_ConfigureINIMAC=wl_FileInitINDMAC=wl_SmartIndentMATMAC=wl_HtmlMatchMENUMAC=wl_ContextMenu
+IfRc != 0
+	; Force the update of the following fields
+	Set Fields I TAGFILE= CFGMAC= INIMAC= INDMAC= MATMAC= FTMAC= PROP=
+	Set Verify Off
+
+	Set Replace Dat LANG=HTML
+	Dat LANG=HTMLRW1=A ADDRESS APPLET B BIG BLINK BLOCKQUOTE BODY CAPTION CENTER CITE CODE COL COLGROUP COMMENT DIV DL DFN DIR EM FONT FORM FRAMESET NOFRAMES H1 H2 H3 H4 H5 H6 HEAD HTML I IFRAME KBD LISTING MAP MARQUEE MENU OBJECT OL P PLAINTEXT PRE S SAMP SCRIPT NOSCRIPT SELECT SMALL STRIKE STRONG STYLE SPAN SUB SUP TABLE TD TH TR TEXTAREA TITLE TT U UL VAR XMPRW3=AREA PARAM BASE BASEFONT BGSOUND SOUND BR DD DT EMBED FRAME HR INPUT IMG ISINDEX LI LINK META NEXTID NOBR OPTION WBRSYM=<>&/=STR="NC=#OC1=<!CC1=>PROP=/EC=41/IS=1/O=15/CI=0CFGMAC=wl_ConfigureINIMAC=wl_FileInitINDMAC=wl_SmartIndentMATMAC=wl_HtmlMatchMENUMAC=wl_ContextMenu
+
+	Set Verify On
+	Set Fields
+EndIf
+
+; Java ( Update to use new C macro names )
+Set Update Dat LANG=JAVA
+Dat LANG=JAVACS=1RW1=abstract boolean break byte case cast catch char class const continue default define do double elif else endif extends false final finally float for future generic goto if ifdef ifndef implements import includeRW2=inner instanceof int interface long native new null operator outer package private protected public rest return short static string super switch synchronized this throw throws transient true try undef var void volatile whileSYM={}[]().=+-*/:;<>|&#,~!^?STR='"LIT=\\OC1=/*CC1=*/EOL=//CFGMAC=C^CSetProperties /L=JavaINIMAC=C^CInitINDMAC=C^CIndentMATMAC=C^CMatchPROP=/EC=41/IS=0/O=307/CI=0
+IfRc != 0
+	; Force the update of the following fields
+	Set Fields I TAGFILE= CFGMAC= INIMAC= INDMAC= MATMAC= FTMAC= PROP=
+	Set Verify Off
+
+	Set Replace Dat LANG=JAVA
+	Dat LANG=JAVACS=1RW1=abstract boolean break byte case cast catch char class const continue default define do double elif else endif extends false final finally float for future generic goto if ifdef ifndef implements import includeRW2=inner instanceof int interface long native new null operator outer package private protected public rest return short static string super switch synchronized this throw throws transient true try undef var void volatile whileSYM={}[]().=+-*/:;<>|&#,~!^?STR='"LIT=\\OC1=/*CC1=*/EOL=//CFGMAC=C^CSetProperties /L=JavaINIMAC=C^CInitINDMAC=C^CIndentMATMAC=C^CMatchPROP=/EC=41/IS=0/O=307/CI=0
+
+	Set Verify On
+	Set Fields
+EndIf
+
+; JavaScript
+Set Update Dat LANG=JAVASCRIPT
+Dat LANG=JAVASCRIPTCS=1RW1=abstract boolean break byte case catch char class const continue default do double else extends false final finally float for functionRW2=goto if implements import in instanceof int interface long native new null package private protected public return short static super switch synchronized this throw throws transient true try var void while withSYM={}[]().=+-*/:;<>|&#,~!^?STR='"LIT=\\OC1=/*CC1=*/EOL=//PROP=/EC=41/IS=0/O=15CFGMAC=C^CSetProperties /L=JavaScriptINIMAC=C^CInitINDMAC=C^CIndent /L=JavaScriptMATMAC=C^CMatchPROP=/EC=41/IS=0/O=51/CI=0
+IfRc != 0
+	; Force the update of the following fields
+	Set Fields I TAGFILE= CFGMAC= INIMAC= INDMAC= MATMAC= FTMAC= PROP=
+	Set Verify Off
+
+	Set Update Dat LANG=JAVASCRIPT
+	Dat LANG=JAVASCRIPTCS=1RW1=abstract boolean break byte case catch char class const continue default do double else extends false final finally float for functionRW2=goto if implements import in instanceof int interface long native new null package private protected public return short static super switch synchronized this throw throws transient true try var void while withSYM={}[]().=+-*/:;<>|&#,~!^?STR='"LIT=\\OC1=/*CC1=*/EOL=//PROP=/EC=41/IS=0/O=15CFGMAC=C^CSetProperties /L=JavaScriptINIMAC=C^CInitINDMAC=C^CIndent /L=JavaScriptMATMAC=C^CMatchPROP=/EC=41/IS=0/O=51/CI=0
+
+	Set Verify On
+	Set Fields
+EndIf
+
+; SQL
+Set Update Dat LANG=SQL
+Dat LANG=SQLCS=1RW1=ABORT ACCEPT ACCESS ADD ALL ALTER AND ANY ARRAY AS ASC ASSERT ASSIGN AT AUTHORIZATION AVG BEGIN BETWEEN BODY BOOLEAN BREAK BROWSE BULK BY CASE CHAR CHAR_BASE CHECK CHECKPOINT CLOSE CLUSTER CLUSTERED CLUSTERS COLAUTH COLUMNS COMMIT COMMITTED COMPRESS COMPUTE CONFIRM CONNECT CONSTANT CONSTRAINT CONTINUE CONVERT COUNT CRASH CREATE CURRENT CURSOR DATABASE DATA_BASE DATE DBA DBCC DEALLOCATE DEBUGOFF DEBUGON DECLARE DEFAULT DEFINITION DELAY DELETE DELTA DESC DIGITS DISK DISPOSE DISTINCT DO DOUBLE DROP DUMMY DUMP ELSE ELSIF END ENTRY ERRLVL ERROREXIT EXCEPT EXCEPTION EXCEPTION_INIT EXEC EXECUTE EXISTS EXIT FALSE FETCH FLOPPY FOR FOREIGN FORM FROM FUNCTION GENERIC GO GOTO GRANT GROUP HAVING HOLDLOCK IDENTIFIED IDENTITY IDENTITYCOL IF IN INDEX INDEXES INDICATOR INSENSITIVE INSERT INTERSECT INTO IS KEY KILL LEVEL LIKE LIMITED LOAD LOOP MAX MIN MINUS MOD NEW NOCHECK NOCOMPRESS NONCLUSTERED NOT NULL NULLIF NUMBER NUMBER_BASE OF OFF OFFSETS ON ONCE ONLY OPEN OPTION OR ORDER OTHERS OUT OVER PACKAGE PARTITION PCTFREE PERM PIPE PRAGMA PREPARE PRIMARY PRINT PRIOR PRIVATE PROC PROCEDURE PUBLIC RAISE RAISERROR RANGE READ RECONFIGURE RECORD REFERENCES RELEASE REM RENAME REPLACE REPLICATION RESOURCE RETURN REVERSE REVOKE ROLLBACK ROWCOUNT ROWNUM ROWTYPE RULE RUN SAVE SAVEPOINT SCHEMA SCROLL SELECT SEPARATE SET SETUSER SHUTDOWN SIZE SOME SPACE SQL SQLCODE SQLERRM START STATEMENT STATISTICS STDDEV SUBTYPE SUMRW2=TABAUTH TABLE TABLES TAPE TASK TEMP TEMPORARY TERMINATE TEXTSIZE THEN TO TRAN TRANSACTION TRIGGER TRUE TRUNCATE TSEQUAL TYPE UNCOMMITTED UNION UNIQUE UPDATE UPDATETEXT USE USER VALUES VARCHAR VARCHAR2 VARIANCE VARYING VIEW VIEWS WAITFOR WHEN WHERE WHILE WITH WORK WRITETEXT XORRW3=RW4=SYM=!%&()*+,-./<=>@^|~STR='"OC1=/*CC1=*/EOL=--CFGMAC=Sql^SqlSetProperties /L=SqlINIMAC=Sql^SqlInitINDMAC=Sql^SqlIndentMATMAC=Sql^SqlMatchPROP=/IS=0/PI=0/O=5
+IfRc != 0
+	; Force the update of the following fields
+	Set Fields I TAGFILE= CFGMAC= INIMAC= INDMAC= MATMAC= FTMAC= PROP=
+	Set Verify Off
+
+	Set Update Dat LANG=SQL
+	Dat LANG=SQLCS=1RW1=ABORT ACCEPT ACCESS ADD ALL ALTER AND ANY ARRAY AS ASC ASSERT ASSIGN AT AUTHORIZATION AVG BEGIN BETWEEN BODY BOOLEAN BREAK BROWSE BULK BY CASE CHAR CHAR_BASE CHECK CHECKPOINT CLOSE CLUSTER CLUSTERED CLUSTERS COLAUTH COLUMNS COMMIT COMMITTED COMPRESS COMPUTE CONFIRM CONNECT CONSTANT CONSTRAINT CONTINUE CONVERT COUNT CRASH CREATE CURRENT CURSOR DATABASE DATA_BASE DATE DBA DBCC DEALLOCATE DEBUGOFF DEBUGON DECLARE DEFAULT DEFINITION DELAY DELETE DELTA DESC DIGITS DISK DISPOSE DISTINCT DO DOUBLE DROP DUMMY DUMP ELSE ELSIF END ENTRY ERRLVL ERROREXIT EXCEPT EXCEPTION EXCEPTION_INIT EXEC EXECUTE EXISTS EXIT FALSE FETCH FLOPPY FOR FOREIGN FORM FROM FUNCTION GENERIC GO GOTO GRANT GROUP HAVING HOLDLOCK IDENTIFIED IDENTITY IDENTITYCOL IF IN INDEX INDEXES INDICATOR INSENSITIVE INSERT INTERSECT INTO IS KEY KILL LEVEL LIKE LIMITED LOAD LOOP MAX MIN MINUS MOD NEW NOCHECK NOCOMPRESS NONCLUSTERED NOT NULL NULLIF NUMBER NUMBER_BASE OF OFF OFFSETS ON ONCE ONLY OPEN OPTION OR ORDER OTHERS OUT OVER PACKAGE PARTITION PCTFREE PERM PIPE PRAGMA PREPARE PRIMARY PRINT PRIOR PRIVATE PROC PROCEDURE PUBLIC RAISE RAISERROR RANGE READ RECONFIGURE RECORD REFERENCES RELEASE REM RENAME REPLACE REPLICATION RESOURCE RETURN REVERSE REVOKE ROLLBACK ROWCOUNT ROWNUM ROWTYPE RULE RUN SAVE SAVEPOINT SCHEMA SCROLL SELECT SEPARATE SET SETUSER SHUTDOWN SIZE SOME SPACE SQL SQLCODE SQLERRM START STATEMENT STATISTICS STDDEV SUBTYPE SUMRW2=TABAUTH TABLE TABLES TAPE TASK TEMP TEMPORARY TERMINATE TEXTSIZE THEN TO TRAN TRANSACTION TRIGGER TRUE TRUNCATE TSEQUAL TYPE UNCOMMITTED UNION UNIQUE UPDATE UPDATETEXT USE USER VALUES VARCHAR VARCHAR2 VARIANCE VARYING VIEW VIEWS WAITFOR WHEN WHERE WHILE WITH WORK WRITETEXT XORRW3=RW4=SYM=!%&()*+,-./<=>@^|~STR='"OC1=/*CC1=*/EOL=--CFGMAC=Sql^SqlSetProperties /L=SqlINIMAC=Sql^SqlInitINDMAC=Sql^SqlIndentMATMAC=Sql^SqlMatchPROP=/IS=0/PI=0/O=5
+
+	Set Verify On
+	Set Fields
+EndIf
+;-------------------------------------
+; Changes to FileName Extensions
+;-------------------------------------
+Set Page EXT.DB
+
+; HTM HTML
+Set Update Dat EXT=HTM HTML
+Dat EXT=HTM HTMLDOC=0IND=3UF=0TS=2RM=78FORMAT=Edit format lineLS=HTMLTEMPLATE=WEBLAIROEM=0FT=1HLP=<~!HTML_Hlp>
+
+; HTC
+Set Update Dat EXT=HTC
+Dat EXT=HTCDOC=0IND=2WW=1UF=0TS=2RM=78FORMAT=Edit format lineLS=HTMLTEMPLATE=WEBLAIROEM=0FT=1HLP=<~!HTML_Hlp>
+
+; GIF JPG
+Set Update Dat EXT=GIF JPG
+Dat EXT=GIF JPGDOC=0IND=1UF=0TS=8RM=254FORMAT=Edit format lineLS=GRAPHICOEM=0FT=4
+
+; SQL QRY
+Set Update Dat EXT=SQL QRY
+Dat EXT=SQL QRYDOC=0IND=3ATX=1UF=0TS=4RM=75FORMAT=Edit format lineLS=SQLTEMPLATE=SQLOEM=0FT=1
+
+;-------------------------------------
+; Changes to Colors
+;-------------------------------------
+Set Page COLORS.DB
+
+; HTML-Yellow Tags
+Set Update Dat NAME=HTML-Yellow Tags
+Dat NAME=HTML-Yellow TagsNT=/FC=0/BC=16777215/AT=0HT=/FC=16777215/BC=8388608/AT=0ST=/FC=0/BC=255/AT=0PT=/FC=8388608/BC=16777215/AT=0CT=/FC=0/BC=16777215/AT=0ET=/FC=8421504/BC=16777215/AT=0LT=/FC=0/BC=16777215/AT=32768LBT=/FC=16777215/BC=8388608/AT=0LCT=/FC=0/BC=16776960/AT=0MT=/FC=8421504/BC=16777215/AT=0REST=/FC=0/BC=16777215/AT=769SYMT=/FC=16711680/BC=16777215/AT=257EOL1T=/FC=128/BC=16777215/AT=770EOL2T=/FC=128/BC=16777215/AT=770CMT1T=/FC=128/BC=16777215/AT=770CMT2T=/FC=128/BC=16777215/AT=770NUMT=/FC=8388736/BC=16777215/AT=256STRT=/FC=32768/BC=16777215/AT=256FCD=/FC=0/BC=65280/AT=0FCI=/FC=0/BC=16776960/AT=0TR=/FC=16711680/BC=65535/AT=769TS=/FC=16711680/BC=65535/AT=768TC=/FC=128/BC=65535/AT=770TA=/FC=16711680/BC=65535/AT=768TV=/FC=32768/BC=65535/AT=768
+
+; HTML-Grey Tags
+Set Update Dat NAME=HTML-Grey Tags
+Dat NAME=HTML-Grey TagsNT=/FC=0/BC=16777215/AT=0HT=/FC=16777215/BC=8388608/AT=0ST=/FC=0/BC=255/AT=0PT=/FC=8388608/BC=16777215/AT=0CT=/FC=0/BC=16777215/AT=0ET=/FC=8421504/BC=16777215/AT=0LT=/FC=0/BC=16777215/AT=32768LBT=/FC=16777215/BC=8388608/AT=0LCT=/FC=0/BC=16776960/AT=0MT=/FC=8421504/BC=16777215/AT=0REST=/FC=0/BC=16777215/AT=769SYMT=/FC=16711680/BC=16777215/AT=257EOL1T=/FC=128/BC=16777215/AT=770EOL2T=/FC=128/BC=16777215/AT=770CMT1T=/FC=128/BC=16777215/AT=770CMT2T=/FC=128/BC=16777215/AT=770NUMT=/FC=8388736/BC=16777215/AT=256STRT=/FC=32768/BC=16777215/AT=256FCD=/FC=0/BC=65280/AT=0FCI=/FC=0/BC=16776960/AT=0TR=/FC=16711680/BC=12632256/AT=769TS=/FC=16711680/BC=12632256/AT=768TC=/FC=128/BC=12632256/AT=770TA=/FC=16711680/BC=12632256/AT=768TV=/FC=32768/BC=12632256/AT=768
+
+; HTML-Green Tags
+Set Update Dat NAME=HTML-Green Tags
+Dat NAME=HTML-Green TagsNT=/FC=0/BC=16777215/AT=0HT=/FC=16777215/BC=8388608/AT=0ST=/FC=0/BC=255/AT=0PT=/FC=8388608/BC=16777215/AT=0CT=/FC=0/BC=16777215/AT=0ET=/FC=8421504/BC=16777215/AT=0LT=/FC=0/BC=16777215/AT=32768LBT=/FC=16777215/BC=8388608/AT=0LCT=/FC=0/BC=16776960/AT=0MT=/FC=8421504/BC=16777215/AT=0REST=/FC=0/BC=16777215/AT=769SYMT=/FC=16711680/BC=16777215/AT=257EOL1T=/FC=128/BC=16777215/AT=770EOL2T=/FC=128/BC=16777215/AT=770CMT1T=/FC=128/BC=16777215/AT=770CMT2T=/FC=128/BC=16777215/AT=770NUMT=/FC=8388736/BC=16777215/AT=256STRT=/FC=32768/BC=16777215/AT=256FCD=/FC=0/BC=65280/AT=0FCI=/FC=0/BC=16776960/AT=0TR=/FC=16711680/BC=65280/AT=769TS=/FC=16711680/BC=65280/AT=768TC=/FC=128/BC=65280/AT=770TA=/FC=16711680/BC=65280/AT=768TV=/FC=0/BC=65280/AT=768
+
+;
+; Add Startup config init to Packages
+;
+Set Page PACKAGES.DB
+Set Create True
+Set Insert Before
+
+Dat @þ=Installed Packages
+Set Insert After
+
+Set Replace Dat PKG=Startup
+Dat PKG=StartupINIT=Update /F=STARTUP.CFGEN=1
+IfRc != 0
+	Set Dat @þ=Installed Packages
+	Set Insert After
+	Dat PKG=StartupINIT=Update /F=STARTUP.CFGEN=1
+Endif
+
+;
+; Add Default Viewers
+;
+Set Page HLPVIEWERS.DB
+Set Create True
+
+Dat E=mvbC=F:\MSDEV\bin\MSDEV.EXES=MSINT=<hname>.<hext>DC=KeywordLookup(`<hopts>')U=1
+Dat E=_mvbC="F:\Program Files\Microsoft Developer Network\INFOVIEW.EXE" <hname>.<hext>S=MSINT=<hname>.<hext>DC=KeywordLookup(`<hopts>')U=1
+
+;
+; Add help files
+;
+Set Page HLPFILES.DB
+Set Create True
+
+Dat DS=Visual C++ BooksGS=!VCpp_mvbHFP=vcbks40.mvb
+
+;**** Updates to beta 7 ****
+
+;---- Update language entries ----
+Set Page Language.db
+
+; HTML
+Set Update Dat LANG=HTML
+Set Fields I RW3=
+Dat LANG=HTMLRW1=A ADDRESS APPLET B BIG BLINK BLOCKQUOTE BODY CAPTION CENTER CITE CODE COL COLGROUP COMMENT DIV DL DFN DIR EM FONT FORM FRAMESET NOFRAMES H1 H2 H3 H4 H5 H6 HEAD HTML I IFRAME KBD LISTING MAP MARQUEE MENU OBJECT OL P PLAINTEXT PRE S SAMP SCRIPT NOSCRIPT SELECT SMALL STRIKE STRONG STYLE SPAN SUB SUP TABLE TD TH TR TEXTAREA TITLE TT U UL VAR XMPRW3=% AREA PARAM BASE BASEFONT BGSOUND SOUND BR DD DT EMBED FRAME HR INPUT IMG ISINDEX LI LINK META NEXTID NOBR OPTION WBRSYM=<>&/=STR="NC=#OC1=<!CC1=>PROP=/EC=41/IS=1/O=15/CI=0CFGMAC=wl_ConfigureINIMAC=wl_FileInitINDMAC=wl_SmartIndentMATMAC=wl_HtmlMatchMENUMAC=wl_ContextMenu
+
+; Add VBScript language record
+Set Update Dat LANG=VBSCRIPT
+Dat LANG=VBSCRIPTRW1=Call Case Const Dim Do Each Else ElseIf End Erase Error Exit Explicit For Function If In Loop Next On Option Public Private Randomize ReDim Select Set Step Sub To Then Wend WhileRW2=Empty False Nothing Null True And Eqv Imp Is Mod Not Or XorRW3=Abs Array Asc Atn CBool CByte CCur CDate CDbl Chr Cint CLng Cos CreateObject CSng CStr Date DateAdd DateDiff DatePart DateSerial DateValue Day Exp Filter Fix FormatCurrency FormatDateTime FormatNumber FormatPercent GetObject Hex Hour InputBox InStr InStrRev Int IsArray IsDate IsEmpty IsNull IsNumeric IsObject Join LBound LCase Left Len LoadPicture Log LTrim Mid Minute Month MonthName MsgBox Now Oct Replace RGB Right Rnd Round RTrim ScriptEngine ScriptEngineBuildVersion ScriptEngineMajorVersion ScriptEngineMinorVersion Second Sgn Sin Space Split Sqr StrComp String StrReverse Tan Time TimeSerial TimeValue Trim TypeName UBound UCase VarType Weekday WeekdayName YearRW4=Dictionary Err Add AddFolders BuildPath Clear Close Copy CopyFile CopyFolder CreateFolder CreateTextFile Delete DeleteFile DeleteFolder DriveExists Exists Write WriteBlankLines WriteLine AtEndOfLine AtEndOfStream Attributes AvailableSpace Column CompareMode Count DateCreated DateLastAccessed DateLastModified Description Drive DriveLetter Drives DriveType Type VolumeNameSYM=$%!#()^-*/+=<>&\,STR="EOL='EOL2=Rem EOC2=-1TAGFILE=<~TagPath>VBScript.tagCFGMAC=VBasic^VBasSetProperties /L=VBScriptINIMAC=VBasic^VBasInitINDMAC=VBasic^VBasIndentMATMAC=VBasic^VBasMatchFTMAC=VBasic^VBasFindTagPROP=/O=3
+
+; Java ( Update tag file and tag macro )
+Set Update Dat LANG=JAVA
+Set Fields I TAGFILE= FTMAC=
+Dat LANG=JAVACS=1RW1=abstract boolean break byte case cast catch char class const continue default define do double elif else endif extends false final finally float for future generic goto if ifdef ifndef implements import includeRW2=inner instanceof int interface long native new null operator outer package private protected public rest return short static string super switch synchronized this throw throws transient true try undef var void volatile whileSYM={}[]().=+-*/:;<>|&#,~!^?STR='"LIT=\\OC1=/*CC1=*/EOL=//TAGFILE=<~TagPath>Java.tagCFGMAC=C^CSetProperties /L=JavaINIMAC=C^CInitINDMAC=C^CIndentMATMAC=C^CMatchFTMAC=Java^JavaFindTagPROP=/EC=41/IS=0/O=307/CI=0
+
+;---- Update filename extensions ----
+Set Page EXT.DB
+
+; HTM HTML
+Set Update Dat EXT=HTM HTML
+Dat EXT=HTM HTML ASP CDF SHTMLDOC=0IND=3UF=0TS=2RM=78FORMAT=Edit format lineLS=HTMLTEMPLATE=WEBLAIROEM=0FT=1HLP=<~!HTML_Hlp>
+
+;---- Update compiler/program entries ----
+Set Page PGM.DB
+
+; Java Compiler
+Set Update Dat PGM=Javac Compiler
+Dat PGM=Javac CompilerSRE=^(<p>)[:(](<i>)\)@\: #(.#)$RRE=/F=\0/L=\3/M=\4XTR=/X=C/CP=D2/CS=^(<b0>\^)$/CR=//C=\0
+
+;---- Add Java Compiler entry ----
+Set Page JAV JAVA.PGM
+
+Dat PN=Java CompilerCL=javac.exe -deprecation <LFN><FILE>.<EXT>WORKLOC=1PT=Javac CompilerEXEID=1SHOW=0SA=1
+
+;---- Update help file entries ----
+Set Page HLPFILES.DB
+
+; HTML Help
+Set Update Dat DS=HTML Help File
+Dat DS=HTML Help FileGS=!WL_HtmlHelpHFP=WLHtml.hlp
+
+;---- Update command map enties ----
+Set Page CMDMAPLIST.DB
+
+; Remove old Brief keymaps
+Set Func Delete
+Dat NAME=Enhanced Brief - MDI style windowing
+Dat NAME=Enhanced Brief emulation
+
+; Add new keymaps
+Set Func Insert
+Dat NAME=Borland IDE EmulationFN=BORLAND
+Dat NAME=Brief EmulationFN=BRIEFNEW
+Dat NAME=Wordstar EmulationFN=WORDSTAR
+
+
+;**** Updates to beta 8 and RC1 ****
+
+if 8004 >= <~!CfgFileVer>
+  ; Remove all old key macros in pre beta 8 files
+  Set Log Msg Removing old key macros
+  DelPage KEYMAC.DB
+endif
+
+;---- Update compiler/program entries ----
+Set Page PGM.DB
+
+; Update Borland to work with new filename alias
+Set Update Dat PGM=Borland
+Dat PGM=BorlandSRE=^(\*@((Error)|(Warning)|(Fatal))\*@:|(<b1>(<p>)[ \(]+(<i>)[ \):]*))|(((.@Make)|(Link))<b0>:) (.#)$RRE=/F=\6/L=\9/M=\1\~1: \~4
+
+; Update Introl to work with new filename alias
+Set Update Dat PGM=Introl
+Dat PGM=IntrolSRE=^(<b0>\*# (<p>) - (<i>)(.*))|(ILD11:(.*))$RRE=/F=\1/L=\4/M=\5\7
+
+; Update Microsoft to use regular expression
+Set Update Dat PGM=Microsoft
+Dat PGM=MicrosoftSRE=^(.@make : )|(.@\.(exe)|(obj) : )|((<p>)\((<i>)\) : )((fatal)|(error)|(warning) .@: .@)$RRE=/F=\5/L=\8/M=\0\9
+
+; Update Visual C++ to use regular expression
+Set Update Dat PGM=Visual C++
+Dat PGM=Visual C++SRE=^(.@make : )|(.@\.(exe)|(obj) : )|((<p>)\((<i>)\) : )((fatal)|(error)|(warning) .@: .@)$RRE=/F=\5/L=\8/M=\0\9
+
+; Add Ada Compiler
+Set Dat PGM=AcuCobol
+Dat PGM=Ada CompilerSRE=^<b0><i><b1>\*+(.#)$RRE=/M=\0XTR=/X=FL/FP=U/FS=^Compiling (<p>) into(.#)$/FR=//F=\0/LP=U/LS=^<b1>(<i>)<b1>[^*]+$/LR=//L=\0
+
+; Add HUGO Compiler
+Set Dat PGM=Grok
+Dat PGM=HUGO CompilerSRE=^(<p>)\((<i>)\) (.#)$RRE=/F=\0/L=\3/M=\4XTR=
+
+; Add Linker
+Set Dat PGM=Lattice C 3.0
+Dat PGM=LinkerSRE=^\*\*\*(.#UNRESOLVED.#)$RRE=/M=\0XTR=/X=M+/MP=D1/MS=^.#SYMBOL(.#)$/MR=//M=\0
+
+; Add PL/B Compiler
+Set Dat PGM=PCM C Compiler
+Dat PGM=PL/B CompilerSRE=^((.@\*)ERROR\*)|(Undefined execution label: .@)$RRE=/C=\1/CO=-39/M=\2XTR=/X=LM+/LP=U1/LS=^<b0>(<i>)\..@$/LR=//L=\0/MP=D1/MS=^(.@\.)$/MR=//M=\0
+
+; Add Imagecraft HC6811 Compiler
+Set Dat PGM=IBM CPP
+Dat PGM=Imagecraft HC6811 CompilerSRE=^!E (<p>)\((<i>)\): (.#)$RRE=/F=\0/L=\3/M=\4XTR=
+
+; Add Lahey Fortran 90 Compiler
+Set Dat PGM=Keil C51 Compiler
+Dat PGM=Lahey Fortran 90 CompilerSRE=^((FATAL)|(WARNING) -- .@)$RRE=/M=\0XTR=/X=FLC/FP=U/FS=^Line (<i>), file (<p>)$/FR=//L=\0//F=\1/CP=U/CS=^(<b0>\|)$/CR=//C=\0
+
+
+;---- Update regular expression alias entries ----
+Set Page REALIAS.DB
+
+; Update Filename to include spaces
+Set Update Dat DS=Filename
+Dat DS=FilenameAS=<f>CS=[~\]\[\\:/<>|=;,@t\*]*US=[^\]\[\\:/<>|=;,\t\*]@
+
+;Update Path Only to include spaces
+Set Update Dat DS=Path Only
+Dat DS=Path OnlyAS=<po>CS={[A-Za-z]:\|/}*{<f>\|/}*US=([A-Za-z]:\\|/)@(<f>\\|/)@
+
+;Update Path to include spaces
+Set Update Dat DS=Path
+Dat DS=PathAS=<p>CS={[A-Za-z]:\|/}*{<f>\|/}*<f>US=([A-Za-z]:\\|/)@(<f>\\|/)@<f>
+
+
+;---- Update help file entries ----
+Set Page HLPFILES.DB
+
+; HTML Help
+Set Update Dat DS=HTML Help File
+Dat DS=HTML Help FileGS=!WL_HtmlHelpHFP=WLHtml95.hlp
+
+
+;**** Updates to 8.0 GA ****
+
+;---- Update language entries ----
+Set Page Language.db
+Set Verify On
+
+; Add Ada language record
+Set Insert Before
+Set Update LANG=ADA
+Dat LANG=ADARW1=abort abs abstract accept access aliased all and array at begin body case constant declare delay delta digits do else elsif end entry exception exit for function generic goto if in is limited loop mod new not null of or others out package pragma private procedure protected raise range record rem renames requeue return reverse select separate subtype tagged task terminate then type until use when while with xorSYM='()*+,-./:;<=>|&STR="EOL=--TAGFILE=<~TagPath>Ada.tagCFGMAC=Ada^AdaSetProperties /L=AdaINIMAC=Ada^AdaInitINDMAC=Ada^AdaIndentMATMAC=Ada^AdaMatchFTMAC=Ada^AdaFindTagPROP=/O=3
+IfRc != 0
+	; Force the update of the following fields
+	Set Fields I TAGFILE= CFGMAC= INIMAC= INDMAC= MATMAC= FTMAC= PROP=
+	Set Verify Off
+
+  Set Replace LANG=ADA
+  Dat LANG=ADARW1=abort abs abstract accept access aliased all and array at begin body case constant declare delay delta digits do else elsif end entry exception exit for function generic goto if in is limited loop mod new not null of or others out package pragma private procedure protected raise range record rem renames requeue return reverse select separate subtype tagged task terminate then type until use when while with xorSYM='()*+,-./:;<=>|&STR="EOL=--TAGFILE=<~TagPath>Ada.tagCFGMAC=Ada^AdaSetProperties /L=AdaINIMAC=Ada^AdaInitINDMAC=Ada^AdaIndentMATMAC=Ada^AdaMatchFTMAC=Ada^AdaFindTagPROP=/O=3
+
+	Set Verify On
+	Set Fields
+Endif
+
+;---- Update filename extensions ----
+Set Page EXT.DB
+
+Set Insert Before
+Dat EXT=ADA ADS ADBDOC=0IND=3ATX=1UF=0TS=3RM=80FORMAT=Edit format lineTX=0LS=ADATEMPLATE=ADACC=NONEOEM=0FT=1BRL=16
+
+
+; Update HTML extension default help file and add extension SHTML
+Set Fields I HLP= EXT=
+Set Replace Dat EXT=HTM HTML ASP CDF
+Dat EXT=HTM HTML ASP CDF SHTMLDOC=0IND=3UF=0TS=2RM=78FORMAT=Edit format lineLS=HTMLTEMPLATE=WEBLAIROEM=0FT=1HLP=<~!WL_HtmlHelp>
+ifRc != 0
+  ; Update HTML extension default help file
+  Set Fields I HLP=
+  Set Replace Dat EXT=HTM HTML ASP CDF SHTML
+  Dat EXT=HTM HTML ASP CDF SHTMLDOC=0IND=3UF=0TS=2RM=78FORMAT=Edit format lineLS=HTMLTEMPLATE=WEBLAIROEM=0FT=1HLP=<~!WL_HtmlHelp>
+Endif
+Set Fields

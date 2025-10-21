@@ -1,0 +1,1744 @@
+WINAPI.TPT
+AbortDoc.TMP TEMPLATE=AbortDocCOMMENT=Terminates the current print jobMINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+AbortDoc(<-CUR>`HDC hdc`);
+AccessResource.TMP TEMPLATE=AccessResourceCOMMENT=Opens given executable file & moves pointer to resource.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+AccessResource(<-CUR>`HINSTANCE hinst`, `HRSRC hrsrc`);
+AddAtom.TMP TEMPLATE=AddAtomCOMMENT=Adds Character string to local atom tableMINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+AddAtom(<-CUR>`LPCSTR lpszName`);
+AddFontResource.TMP TEMPLATE=AddFontResourceCOMMENT=Adds a font resource to the windows font table.MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+AddFontResource(<-CUR>`LPCSTR lpszFilename`);
+AdjustWindowRect.TMP TEMPLATE=AdjustWindowRectCOMMENT=Computes how big the entire window, for a client area.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+AdjustWindowRect(<-CUR>`RECT FAR* lprc`, `DWORD dwStyle`, `BOOL fMenu`);
+AdjustWindowRectEx.TMP TEMPLATE=AdjustWindowRectExCOMMENT=Computes the required size of the rectangle of a window.MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+AdjustWindowRectEx(<-CUR>`RECT FAR* lprc`, `DWORD dwStyle`, `BOOL fMenu`, `DWORD dwExStyle`);
+AllocDiskSpace.TMP TEMPLATE=AllocDiskSpaceCOMMENT=Creates a file to check the amount of disk space availableMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+AllocDiskSpace(<-CUR>`long lLeft`, `UINT uDrive`);
+AllocDStoCSAlias.TMP TEMPLATE=AllocDStoCSAliasCOMMENT=Accepts data segment selector & returns code-segment selecMINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+AllocDStoCSAlias(<-CUR>`UINT uSelector`);
+AllocFileHandles.TMP TEMPLATE=AllocFileHandlesCOMMENT=Allocates file handles until only the spec. amount remainsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+AllocFileHandles(<-CUR>`int Left`);
+AllocGDIMem.TMP TEMPLATE=AllocGDIMemCOMMENT=Allocates GDI mem until only the specified amount remains.MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+AllocGDIMem(<-CUR>`UINT uLeft`);
+AllocMem.TMP TEMPLATE=AllocMemCOMMENT=Allocates global memory until the specified amount remainsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+AllocMem(<-CUR>`DWORD dwLeft`);
+AllocResource.TMP TEMPLATE=AllocResourceCOMMENT=Allocates global memory to hold a resource.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+AllocResource(<-CUR>`HINSTANCE hinst`, `HRSRC hrsrc`, `DWORD cbResource`);
+AllocSelector.TMP TEMPLATE=AllocSelectorCOMMENT=Allocates a new selector.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+AllocSelector(<-CUR>`UINT uSelector`);
+AllocUserMem.TMP TEMPLATE=AllocUserMemCOMMENT=Allocates user memory until the specified amount remains.MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+AllocUserMem(<-CUR>`UINT uContig`);
+AnimatePalette.TMP TEMPLATE=AnimatePaletteCOMMENT=Replaces entries in the specified logical paletteMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+AnimatePalette(<-CUR>`HPALETTE hpal`, `UINT iStart`, `UINT cEntries`, `const PALETTEENTRY FOR* lppe`);
+AnsiNext.TMP TEMPLATE=AnsiNextCOMMENT=Moves to the next character in a string.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+AnsiNext(<-CUR>`LPCSTR lpchCurrentChar`);
+AnsiPrev.TMP TEMPLATE=AnsiPrevCOMMENT=Move to the previous character in the stringMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+AnsiPrev(<-CUR>`LPCSTR lpchStart`, `LPCSTR lpchCurrentChar`);
+AnsiToOem.TMP TEMPLATE=AnsiToOemCOMMENT=Converts a string from ANSI to OEM character set.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+AnsiToOem(<-CUR>`const char_huge* hpszWindows`, `char_huge hpszOem`);
+AnsiToOemBuff.TMP TEMPLATE=AnsiToOemBuffCOMMENT=Converts default Win ANSI to OEM characters.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+AnsiToOemBuff(<-CUR>`LPCSTR lpszWindowsStr`, `LPSTR lpszOemStr`, `UINT cbWindowsStr`);
+AnsiUpper.TMP TEMPLATE=AnsiUpperCOMMENT=Converts character strings to uppercase.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+AnsiUpper(<-CUR>`LPSTR lpszString`);
+AnsiUpperBuff.TMP TEMPLATE=AnsiUpperBuffCOMMENT=Converts character strings in a buffer to uppercase.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+AnsiUpperBuff(<-CUR>`LPSTR lpszString`, `UINT cbString`);
+AnyPopup.TMP TEMPLATE=AnyPopupCOMMENT=Determines if any popup windows are onscreen.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+AnyPopup(void);<-CUR>
+AppendMenu.TMP TEMPLATE=AppendMenuCOMMENT=Appends a new item to the end of a menuMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+AppendMenu(<-CUR>`HMENU hmenu`, `UINT fuflags`, `UINT idNewItem`, `LPCSTR ipNewItem`);
+Arc.TMP TEMPLATE=ArcCOMMENT=Draws an eppliptical arcMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+Arc(<-CUR>`int nLeftRect`, `int nTopRect`, `int nRightRec`, `nBottomRect`, `int nXStartArc`, `int nYStartArc`, `int nXEndArc`, `int nYEndArc`);
+ArrangeIconicWindows.TMP TEMPLATE=ArrangeIconicWindowsCOMMENT=Arranges all minimized child windows of the parent window.MINMATCH=20EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ArrangeIconicWindows(<-CUR>`HWND hwnd`);
+BeginDeferWindowPos.TMP TEMPLATE=BeginDeferWindowPosCOMMENT=Begins rapid movement of a window on the screen.MINMATCH=19EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+BeginDeferWindowPos(<-CUR>`int cWindows`);
+BeginPaint.TMP TEMPLATE=BeginPaintCOMMENT=Prepares the window's client area for painting.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+BeginPaint(<-CUR>`HWND hwnd`, `PAINTSTRUCT FAR* lpps`);
+BitBlt.TMP TEMPLATE=BitBltCOMMENT=Copies bitmap from memory device context to another deviceMINMATCH=6EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+BitBlt(<-CUR>`HDC hdcDest`, `int nXDest`, `int nYDest`, `int nWidth`, `int nHeight`, `HDC hdcSrc`, `int nXSrc`, `int nYSrc`, `DWORD dwRop`);
+BringWindowToTop.TMP TEMPLATE=BringWindowToTopCOMMENT=Brings a given window to the top of the stack of windowsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+BringWindowToTop(<-CUR>`HWND hwnd`);
+BuildCommDCB.TMP TEMPLATE=BuildCommDCBCOMMENT=Converts command string  to fill DCB fieldsMINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+BuildCommDCB(<-CUR>`LPCSTR lpszDef`, `DCB FAR* lpdcb`);
+CallMsgFilter.TMP TEMPLATE=CallMsgFilterCOMMENT=Activates a message filter function.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CallMsgFilter(<-CUR>`MSG FAR* lpmsg`, `int nCode`);
+CallNextHookEx.TMP TEMPLATE=CallNextHookExCOMMENT=Passes hook info to the next hook func in the hook chainMINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CallNextHookEx(<-CUR>`HHOOK hHook`, `int nCode`, `WPARAM wParam`, `LPARAM lParam`);
+CallWindowProc.TMP TEMPLATE=CallWindowProcCOMMENT=Passes message parameters to a messge processing function.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CallWindowProc(<-CUR>`WNDPROC wndprcPrev`, `HWND hwnd`, `UINT uMsg`, `WPARAM wParam`, `LPARAM lParam`);
+Catch.TMP TEMPLATE=CatchCOMMENT=Captures current executable environment & copies to bufferMINMATCH=5EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+Catch(<-CUR>`int FAR* lpCatchBuf`);
+ChangeClipboardChain.TMP TEMPLATE=ChangeClipboardChainCOMMENT=Removes clipboard viewer prog from chain of viewer progsMINMATCH=20EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ChangeClipboardChain(<-CUR>`HWND hwnd`, `HWND hwndNext`);
+ChangeMenu.TMP TEMPLATE=ChangeMenuCOMMENT=Allows manipulation of menusMINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ChangeMenu(<-CUR>`HMENU hMenu`, `UINT `, `LPCSTR`, `UINT`, `UINT`);
+CheckDlgButton.TMP TEMPLATE=CheckDlgButtonCOMMENT=Checks or removes a check from a dialog box control.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CheckDlgButton(<-CUR>`HWND hwndDlg`, `int idButton`, `UINT uCheck`);
+CheckMenuItem.TMP TEMPLATE=CheckMenuItemCOMMENT=Checks or Unchecks a specified menu itemMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CheckMenuItem(<-CUR>`HMENU hmenu`, `UINT idCheckItem`, `UINT uCheck`);
+CheckRadioButton.TMP TEMPLATE=CheckRadioButtonCOMMENT=Selects or Unselects a specified radio buttonMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CheckRadioButton(<-CUR>`HWND hwndDlg`, `int idFirstButton`,`int idLastButton`, `int idCheckButton`);
+ChildWindowFromPoint.TMP TEMPLATE=ChildWindowFromPointCOMMENT=Determines if any child windows contain the given pointMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ChildWindowFromPoint(<-CUR>`HWND hwndParent`, `POINT pt`);
+ChooseColor.TMP TEMPLATE=ChooseColorCOMMENT=Creates dialog box from which the user can select a colorMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ChooseColor(<-CUR>`CHOOSECOLOR FAR* lpcc`);
+ChooseFont.TMP TEMPLATE=ChooseFontCOMMENT=Creates dialog box so user can select a fontMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ChooseFont(<-CUR>`CHOOSEFONT FAR* lpcf`);
+Chord.TMP TEMPLATE=ChordCOMMENT=Draws a chord segment with  selected pen, fills with brushMINMATCH=5EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+Chord(<-CUR>`HDC hdc`, `int nLeftRect`, `int nTopRect`, `int nRightRect`, `int nBottomRect`, `int nXStartLine`, `int nYStartLine`, `int nXEndLine`, `int nYEndLine`);
+ClassFirst.TMP TEMPLATE=ClassFirstCOMMENT=Gets info about the first class in the Windows class listMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ClassFirst(<-CUR>`CLASSENTRY FAR* lpce`);
+ClassNext.TMP TEMPLATE=ClassNextCOMMENT=Gets info about the next class in the Windows listMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ClassNext(<-CUR>`CLASSENTRY FAR* lpce`);
+ClearCommBreak.TMP TEMPLATE=ClearCommBreakCOMMENT=Restores character trans and clears the comm device breakMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ClearCommBreak(<-CUR>`int idComDev`)
+ClientToScreen.TMP TEMPLATE=ClientToScreenCOMMENT=Converts a point from client coords to screen coords.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ClientToScreen(<-CUR>`HWND hwnd`, `POINT FAR* lppt`);
+ClipCursor.TMP TEMPLATE=ClipCursorCOMMENT=Confines the mouse cursor to an area on the screen.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ClipCursor(<-CUR>`const RECT FAR* lprc`);
+CloseClipboard.TMP TEMPLATE=CloseClipboardCOMMENT=Closes the clipboardMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CloseClipboard(void);<-CUR>
+CloseComm.TMP TEMPLATE=CloseCommCOMMENT=Closes the specified comm deviceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CloseComm(<-CUR>`int idComDev`);
+CloseDriver.TMP TEMPLATE=CloseDriverCOMMENT=Closes an installable driverMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CloseDriver(<-CUR>`HDRVR hdrvr`, `LPARAM lParam1`, `LPARAM lParam2`);
+CloseMetaFile.TMP TEMPLATE=CloseMetaFileCOMMENT=Closes a metafile device and creates a handle for itMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CloseMetaFile(<-CUR>`HDC hdc`);
+CloseSound.TMP TEMPLATE=CloseSoundCOMMENT=Replaced by multimedia functionsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CloseSound(void);<-CUR>
+CloseWindow.TMP TEMPLATE=CloseWindowCOMMENT=Minimizes the specified windowMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CloseWindow(<-CUR>`HWND hwnd`);
+CombineRgn.TMP TEMPLATE=CombineRgnCOMMENT=Logically combines two regions into one region.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CombineRgn(<-CUR>`HRGN hrgnDest`, `HRGN hrgnSrc1`, `HRGN hrgnSrc2`, `int fCombineMode`);
+CommDlgExtendedError.TMP TEMPLATE=CommDlgExtendedErrorCOMMENT=Identifies the cause of the most recent error in dialogsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CommDlgExtendedError(void);<-CUR>
+CopyCursor.TMP TEMPLATE=CopyCursorMINMATCH=10COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+CopyCursor(<-CUR>`HINSTANCE`, `HCURSOR`);
+CopyIcon.TMP TEMPLATE=CopyIconMINMATCH=8COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+CopyIcon(<-CUR>`HINSTANCE`, `HICON`);
+CopyLZFile.TMP TEMPLATE=CopyLZFileCOMMENT=Copies & decompresses a source file to a destination fileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CopyLZFile(<-CUR>`HFILE hfSource`, `HFILE hfDest`);
+CopyMetaFile.TMP TEMPLATE=CopyMetaFileCOMMENT=Copies a metafile to disk file or memory metafile.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CopyMetaFile(<-CUR>`HMETAFILE`, `LPCSTR`);
+CopyRect.TMP TEMPLATE=CopyRectCOMMENT=Copies the coordinates of one rectange into another.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CopyRect(<-CUR>`RECT FAR*`, `const RECT FAR*`);
+CountClipboardFormats.TMP TEMPLATE=CountClipboardFormatsCOMMENT=Retreives the number of data formats currenlty in the clipMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CountClipboardFormats(void);<-CUR>
+CountVoiceNotes.TMP TEMPLATE=CountVoiceNotesCOMMENT=Replaced by multimedia functionsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CountVoiceNotes(<-CUR>`int nvoice`);
+CPIApplet.TMP TEMPLATE=CPIAppletCOMMENT=Serves a an entry point for the control panel DLLMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CPIApplet(<-CUR>`HWND hwndCPl`, `UINT iMessage`, `LPARAM lParam1`, `LPARAM lParam2`);
+CreateBitmap.TMP TEMPLATE=CreateBitmapCOMMENT=Creates a DDB bitmap based on an array of color bit valuesMINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreateBitmap(<-CUR>`int`, `int`, `UINT`, `UINT`, `const void FAR*`);
+CreateBitmapIndirect.TMP TEMPLATE=CreateBitmapIndirectCOMMENT=Creates a bitmap of the type specifiedMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreateBitmapIndirect(<-CUR>`BITMAP FAR* lpbm`);
+CreateBrushIndirect.TMP TEMPLATE=CreateBrushIndirectCOMMENT=Creates a brush from a bitmap or stock brush shapeMINMATCH=19EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreateBrushIndirect(<-CUR>`LOGBRUSH FAR*`);
+CreateCaret.TMP TEMPLATE=CreateCaretCOMMENT=Creates a caret shape.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreateCaret(<-CUR>`HWND`, `HBITMAP`, `int`, `int`);
+CreateCompatibleBitmap.TMP TEMPLATE=CreateCompatibleBitmapCOMMENT=Creates a memory bitmap that is compatible with a device.MINMATCH=22EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreateCompatibleBitmap(<-CUR>`HDC`, `int`, `int`);
+CreateCompatibleDC.TMP TEMPLATE=CreateCompatibleDCMINMATCH=18COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+CreateCompatibleDC(<-CUR>`HDC`);
+CreateCursor.TMP TEMPLATE=CreateCursorCOMMENT=Creates a cursor of the specified typeMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreateCursor(<-CUR>`HINSTANCE hinst`, `int xHotSpot`, `int yHotSpot`, `int nWidth`, `int nHeight`, `const void FAR* lpvANDplane`, `const void FAR* lpvXORplane`);
+CreateDC.TMP TEMPLATE=CreateDCCOMMENT=Creates a device contex to a physical device, ie printerMINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreateDC(<-CUR>`LPCSTR`, `LPCSTR`, `LPCSTR`, `const void FAR*`);
+CreateDialog.TMP TEMPLATE=CreateDialogCOMMENT=Creates a modeless dialog box.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreateDialog(<-CUR>`HINSTANCE`, `LPCSTR`, `HWND`, `DLGPROC`);
+CreateDialogIndirect.TMP TEMPLATE=CreateDialogIndirectCOMMENT=Creates a modeless dialog box from the specified typeMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreateDialogIndirect(<-CUR>`HINSTANCE hinst`, `const void FAR* lpvDlgTmp`, `HWND hwndOwner`, `DLGPROC dlgprc`);
+CreateDialogIndirectParam.TMP TEMPLATE=CreateDialogIndirectPaCOMMENT=Creates a modeless dialog box from a template in memoryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreateDialogIndirectParam(<-CUR>`HINSTANCE hinst`, `const void FAR *lpvDlgTemp`, `HWND hwndOwner`, `DLGPROC dlgprc`, `LPARAM LParamInit`);
+CreateDialogParam.TMP TEMPLATE=CreateDialogParamCOMMENT=CreateDialog + passes 32bit value to dialog box functionMINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreateDialogParam(<-CUR>`HINSTANCE`, `LPCSTR`, `HWND`, `DLGPROC`, `LPARAM`);
+CreateDIBitmap.TMP TEMPLATE=CreateDIBitmapCOMMENT=Creates a memory DDB bitmap based on DIB data.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreateDIBitmap(<-CUR>`HDC`, `BITMAPINFOHEADER FAR*`, `DWORD`, `const void FAR*`, `BITMAPINFO FAR*`, `UINT`);
+CreateDIBPatternBrush.TMP TEMPLATE=CreateDIBPatternBrushCOMMENT=Creates a brush that has a pattern specified by a bitmapMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreateDIBPatternBrush(<-CUR>`HGLOBAL hglbDIBPacked`, `UINT fnColorSpec`);
+CreateDiscardableBitmap.TMP TEMPLATE=CreateDiscardableBitmaCOMMENT=Creates a discardable bitmap with the given deviceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreateDiscardableBitmap(<-CUR>`HDC hdc`, `int nWidth`, `int nHeight`);
+CreateEllipticRgn.TMP TEMPLATE=CreateEllipticRgnCOMMENT=Creates an elliptical regionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreateEllipticRgn(<-CUR>`int nLeftRect`, `int nTopRect`, `int nRightRect`, `int nBottomRect`);
+CreateEllipticRgnIndirect.TMP TEMPLATE=CreateEllipticRgnIndirectMINMATCH=25COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+CreateEllipticRgnIndirect(<-CUR>`const RECT FAR*`);
+CreateFont.TMP TEMPLATE=CreateFontCOMMENT=Creates a logical font, ready to be used in text output.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreateFont(<-CUR>`int`, `int`, `int`, `int`, `int`, `BYTE`, `BYTE`, `BYTE`, `BYTE`, `BYTE`, `BYTE`, `BYTE`, `BYTE`, `LPCSTR`);
+CreateFontIndirect.TMP TEMPLATE=CreateFontIndirectCOMMENT=Creates a logical font with the specified characteristicsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreateFontIndirect(<-CUR>`const LOGFONT FAR* lplf`);
+CreateHatchBrush.TMP TEMPLATE=CreateHatchBrushCOMMENT=Creates a brush with the specified pattern and colorMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreateHatchBrush(<-CUR>`int fnStyle`, `COLORREF clrref`);
+CreateIC.TMP TEMPLATE=CreateICCOMMENT=Creates an information context for the specified deviceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreateIC(<-CUR>`LPCSTR lpszDriver`, `LPCSTR lpszDevice`, `LPCSTR lpszOutput`, `const void FAR* lpvInitData`);
+CreateIcon.TMP TEMPLATE=CreateIconCOMMENT=Creates an icon with the specified attributesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreateIcon(<-CUR>`HINSTANCE hinst`, `int nWidht`, `int nHeight`, `BYTE bPlanes`, `BYTE bBitsPixel`, `const void FAR* lpvANDbits`, `const void FAR* lpvXORBits`);
+CreateMenu.TMP TEMPLATE=CreateMenuCOMMENT=Creates a new, empty menu.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreateMenu(<-CUR>`void`);
+CreateMetaFile.TMP TEMPLATE=CreateMetaFileCOMMENT=Creates a metafile device context, to recieve GDI info.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreateMetaFile(<-CUR>`LPCSTR`);
+CreatePalette.TMP TEMPLATE=CreatePaletteCOMMENT=Creates a logical palette.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreatePalette(<-CUR>`const LOGPALETTE FAR*`);
+CreatePatternBrush.TMP TEMPLATE=CreatePatternBrushCOMMENT=Creates a brush based on a bitmap.MINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreatePatternBrush(<-CUR>`HBITMAP`);
+CreatePen.TMP TEMPLATE=CreatePenCOMMENT=Creates a logical pen.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreatePen(<-CUR>`int`, `int`, `COLORREF`);
+CreatePenIndirect.TMP TEMPLATE=CreatePenIndirectCOMMENT=Creates a pen that has the specified characteristicsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreatePenIndirect(<-CUR>`LOGPEN FAR* lplgpn`);
+CreatePolygonRgn.TMP TEMPLATE=CreatePolygonRgnCOMMENT=Creates an arbitrary, shaped poligonal region.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreatePolygonRgn(<-CUR>`const POINT FAR*`, `int`, `int`);
+CreatePolyPolygonRgn.TMP TEMPLATE=CreatePolyPolygonRgnCOMMENT=Create a region consisting of a series of closed polygonsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreatePolyPolygonRgn(<-CUR>`const POINT FAR* lppt`, `const int FAR* lpnPolyCount`, `int cIntegers`, `int fnPolyFillMode`);
+CreatePopupMenu.TMP TEMPLATE=CreatePopupMenuCOMMENT=Creates an empty popup menuMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreatePopupMenu(void);<-CUR>
+CreateRectRgn.TMP TEMPLATE=CreateRectRgnCOMMENT=Creates a rectangular region.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreateRectRgn(<-CUR>`int`, `int`, `int`, `int`);
+CreateRectRgnIndirect.TMP TEMPLATE=CreateRectRgnIndirectCOMMENT=Creates a rectangular region using the rect structureMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreateRectRgnIndirect(<-CUR>`const REC FAR* lprc`);
+CreateRoundRectRgn.TMP TEMPLATE=CreateRoundRectRgnCOMMENT=Creates a rectangular region with rounded corners.MINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreateRoundRectRgn(<-CUR>`int`, `int`, `int`, `int`, `int`, `int`);
+CreateScalableFontResource.TMP TEMPLATE=CreateScalableFontResoCOMMENT=Creates a font resource file for the specified fontMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreateScalableFontResource(<-CUR>`UINT fHidden`, `LPCSTR lpszResourceFile`, `LPCSTR lpszFontFile`, `LPCSTR lpszCurrentPath`);
+CreateSolidBrush.TMP TEMPLATE=CreateSolidBrushCOMMENT=Creatres a brush with solid color.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreateSolidBrush(<-CUR>`COLORREF`);
+CreateWindow.TMP TEMPLATE=CreateWindowCOMMENT=Creates an overlapped, popup, or child windowMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+CreateWindow(<-CUR>`LPCSTR lpszClassName`, `LPCSTR lpszWindowName`, `DWORD dwstyle`, `int x`, `int y`, `int nWidth`, `int nHeight`, `HWND hwndParent`, `HMENU hmenu`, `HINSTANCE hinst`, `void FAR* lpvParam`);
+CreateWindowEx.TMP TEMPLATE=CreateWindowExCOMMENT=Creates new windows with an extended style.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+CreateWindowEx(<-CUR>`DWORD`, `LPCSTR`, `LPCSTR`, `DWORD`, `int`, `int`, `int`, `int`, `HWND`, `HMENU`, `HINSTANCE`, `void FAR*`);
+DdeAbandonTransaction.TMP TEMPLATE=DdeAbandonTransactionCOMMENT=Abandons the specified transactionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeAbandonTransaction(<-CUR>`DWORD idInst`, `HCONV hConv`, `DWORD idTransaction`);
+DdeAccessData.TMP TEMPLATE=DdeAccessDataCOMMENT=Provides access to the given global memory objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeAccessData(<-CUR>`HDDEDATA hData`, `DWORD FAR* lpcbData`);
+DdeAddData.TMP TEMPLATE=DdeAddDataCOMMENT=Adds data to the given memory objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeAddData(<-CUR>`HDDEDATA hData`, `void FAR*`, `DWORD cbAddData`, `DWORD cbAddData`, `DWORD offObj`);
+DdeClientTransaction.TMP TEMPLATE=DdeClientTransactionCOMMENT=Begins transmission between a client and a serverMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeClientTransaction(<-CUR>`void FAR* lpvData`, `DWORD cbData`, `HCONV hConv`, `HSZ hszItem`, `UINT uFMT`, `UINT uType`, `DWORD uTimeout`, `DWORD FAR* lpuResult`);
+DdeCmpStringHandles.TMP TEMPLATE=DdeCmpStringHandlesCOMMENT=Compares the values of two string handlesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeCmpStringHandles(<-CUR>`HSZ hsz1`, `HSZ hsz2`);
+DdeConnect.TMP TEMPLATE=DdeConnectCOMMENT=Establishes a conversation with a server applicationMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeConnect(<-CUR>`DWORD idInst`, `HSZ hszService`, `HSZ hszTopic`, `CONVCONTEXT FAR* pCC`);
+DdeConnectList.TMP TEMPLATE=DdeConnectListCOMMENT=Establishes conversations with all supported serversMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeConnectList(<-CUR>`DWORD idInst`, `HSZ hszService`, `HSZ hszTopic`, `HCONVLIST hConvList`, `CONVCONTEXT FAR* pCC`);
+DdeCreateDataHandle.TMP TEMPLATE=DdeCreateDataHandleCOMMENT=Creates and fills a global memory objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeCreateDataHandle(<-CUR>`DWORD idInst`, `void FAR* lpvSrvBuf`, `DWORD cbInitData`, `DWORD offSrcBuf`, `HSZ hszItem`, `UINT uFmt`, `UINT afCmd`);
+DdeCreateStringHandle.TMP TEMPLATE=DdeCreateStringHandleCOMMENT=Creates a handle that identifies the string pointed toMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeCreateStringHandle(<-CUR>`DWORD idInst`, `LPCSTR lpszString`, `int codepage`);
+DdeDisconnect.TMP TEMPLATE=DdeDisconnectCOMMENT=Terminates a conversationMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeDisconnect(<-CUR>`HCONV hConv`);
+DdeDisconnectList.TMP TEMPLATE=DdeDisconnectListCOMMENT=Disconnects all conversations associated with the listMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeDisconnectList(<-CUR>`HCONVLIST hConvList`);
+DdeEnableCallback.TMP TEMPLATE=DdeEnableCallbackCOMMENT=Enables or disables trans for a specific conversationMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeEnableCallback(<-CUR>`DWORD idInst`, `HCONV hConv`, `UINT uCmd`);
+DdeFreeDataHandle.TMP TEMPLATE=DdeFreeDataHandleCOMMENT=Frees a global memory ofject and deletes it's data handleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeFreeDataHandle(<-CUR>`HDDEDATA hData`);
+DdeFreeStringHandle.TMP TEMPLATE=DdeFreeStringHandleCOMMENT=Frees a string handle in the calling applicationMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeFreeStringHandle(<-CUR>`DWORD idInst`, `HSZ hsz`);
+DdeGetData.TMP TEMPLATE=DdeGetDataCOMMENT=Copies memory from given global object to local bufferMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeGetData(<-CUR>`HDDEDATA hData`, `void FAR* pDest`, `DWORD cbMax`, `DWORD offSrc`);
+DdeGetLastError.TMP TEMPLATE=DdeGetLastErrorCOMMENT=Returns the latest error value from the DDEMLMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeGetLastError(<-CUR>`DWORD idInst`);
+DdeInitialize.TMP TEMPLATE=DdeInitializeCOMMENT=Registers an application with the DDEMLMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeInitialize(<-CUR>`DWORD FAR* lpidInst`, `PFNCALLBACK pfnCallback`, `DWORD afCmd`, `DWORD uRes`);
+DdeKeepStringHandle.TMP TEMPLATE=DdeKeepStringHandleCOMMENT=Increments the usage count associated with the givenMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeKeepStringHandle(<-CUR>`DWORD idInst`, `HSZ hsz`);
+DdeNameService.TMP TEMPLATE=DdeNameServiceCOMMENT=Registers/unregisters the service names that are supportedMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeNameService(<-CUR>`DWORD idInst`, `HSZ hsz1`, `HSZ hsz2`, `UINT afCmd`);
+DdePostAdvise.TMP TEMPLATE=DdePostAdviseCOMMENT=Causes the system to send an XTYP_ADVREQ transactionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdePostAdvise(<-CUR>`DWORD idInst`, `HSZ hszTopic`, `HSZ hszItem`);
+DdeQueryConvinfo.TMP TEMPLATE=DdeQueryConvinfoCOMMENT=Retreives information about a DDE transactionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeQueryConvinfo(<-CUR>`HCONV hConv`, `DWORD idTransaction`, `CONVINFO FAR* lpConvInfo`);
+DdeQueryNextServer.TMP TEMPLATE=DdeQueryNextServerCOMMENT=Obtains the next conversion handle in the given listMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeQueryNextServer(<-CUR>`HCONVLIST hConvList`, `HCONV hConvPrev`);
+DdeQueryString.TMP TEMPLATE=DdeQueryStringCOMMENT=Copies text associated with a string handle into a bufferMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeQueryString(<-CUR>`DWORD idInst`, `HSZ hsz`, `LPSTR lpsz`, `DWORD cchMax`, `int codepage`);
+DdeReconnect.TMP TEMPLATE=DdeReconnectCOMMENT=Allows a DDE client to reestablish a conversation MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeReconnect(<-CUR>`HCONV hConv`);
+DdeSetUserHandle.TMP TEMPLATE=DdeSetUserHandleCOMMENT=Associates an app defined 32-bit value with a conv handleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeSetUserHandle(<-CUR>`HCONV hConv`, `DWORD id`, `DWORD hUser`);
+DdeUnaccessData.TMP TEMPLATE=DdeUnaccessDataCOMMENT=Frees a global memory objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeUnaccessData(<-CUR>`HDDEDATA hData`);
+DdeUnitialize.TMP TEMPLATE=DdeUnitializeCOMMENT=Frees all DDEML resources assaciated with the calling appMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DdeUnitialize(<-CUR>`DWORD idInst`);
+DebugBreak.TMP TEMPLATE=DebugBreakCOMMENT=MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DebugBreak(<-CUR>`void`);
+DebugOutput.TMP TEMPLATE=DebugOutputCOMMENT=Sends a message to the debugging terminalMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DebugOutput(<-CUR>`UINT flags`, `LPCSTR lpszFmt`);
+DefDlgProc.TMP TEMPLATE=DefDlgProcCOMMENT=Provides default mesage processing logic for dlgboxes.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+DefDlgProc(<-CUR>`HWND`, `UINT`, `WPARAM`, `LPARAM`);
+DefDriverProc.TMP TEMPLATE=DefDriverProcMINMATCH=13COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+DefDriverProc(<-CUR>`DWORD dwDriverIdentifier`, `HDRVR driverID`, `UINT message`, `LPARAM lParam1`, `LPARAM lParam2`);
+DeferWindowPos.TMP TEMPLATE=DeferWindowPosCOMMENT=Updates the given internal structure for the given windowMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DeferWindowPos(<-CUR>`HDWP hdwp`, `HWND hwnd`, `HWND hwndInsertAfter`, `int x`, `int y`, `int cx`, `int cy`, `UINT flags`);
+DefFrameProc.TMP TEMPLATE=DefFrameProcMINMATCH=12COMMENT=Provides default message processing for the window function (MDI).EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+DefFrameProc(<-CUR>`HWND`, `HWND`, `UINT`, `WPARAM`, `LPARAM`);
+DefHookProc.TMP TEMPLATE=DefHookProcCOMMENT=Function has been replaced by CallNextHookExMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DefHookProc(<-CUR>`int nCode`, `UINT uParam`, `DWORD dwParam`, `HHOOK FAR* lphhook`);
+DefMDIChildProc.TMP TEMPLATE=DefMDIChildProcCOMMENT=Provides default processing for any windows messagesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DefMDIChildProc(<-CUR>`HWND hwnd`, `UINT uMsg`, `WPARAM wParam`, `LPARAM lParam`);
+DefWindowProc.TMP TEMPLATE=DefWindowProcMINMATCH=13COMMENT=Provides the fefault processing for windows messages.EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+DefWindowProc(<-CUR>`HWND`, `UINT`, `WPARAM`, `LPARAM`);
+DeleteAtom.TMP TEMPLATE=DeleteAtomMINMATCH=10COMMENT=Deletes an item from the local atom table.EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+DeleteAtom(<-CUR>`ATOM`);
+DeleteDC.TMP TEMPLATE=DeleteDCMINMATCH=8COMMENT=Deletes a device contextEXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+DeleteDC(<-CUR>`HDC`);
+DeleteMenu.TMP TEMPLATE=DeleteMenuMINMATCH=10COMMENT=Removes an item from a menu.EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+DeleteMenu(<-CUR>`HMENU`, `UINT`, `UINT`);
+DeleteMetaFile.TMP TEMPLATE=DeleteMetaFileCOMMENT=Invalidates the given metafile handleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DeleteMetaFile(<-CUR>`HMETAFILE hmf`);
+DeleteObject.TMP TEMPLATE=DeleteObjectMINMATCH=12COMMENT=Removes pens,brushes,fonts,bitmaps,regions,and palettes from memory.EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+DeleteObject(<-CUR>`HGDIOBJ`);
+DestroyCaret.TMP TEMPLATE=DestroyCaretCOMMENT=destroies the current caret shapeMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DestroyCaret(void);<-CUR>
+DestroyCursor.TMP TEMPLATE=DestroyCursorMINMATCH=13COMMENT=Deletes a cursor created with CreateCursor().EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+DestroyCursor(<-CUR>`HCURSOR`);
+DestroyIcon.TMP TEMPLATE=DestroyIconMINMATCH=11COMMENT=Destroys an icon that was created with CreateIcon().EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+DestroyIcon(<-CUR>`HICON`);
+DestroyMenu.TMP TEMPLATE=DestroyMenuCOMMENT=Removes a menu from memory.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+DestroyMenu(<-CUR>`HMENU`);
+DestroyWindow.TMP TEMPLATE=DestroyWindowCOMMENT=Removes a window from the system.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+DestroyWindow(<-CUR>`HWND`);
+DeviceCapabilities.TMP TEMPLATE=DeviceCapabilitiesCOMMENT=Retreives the capabilities of the printer device driverMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DeviceCapabilities(<-CUR>`LPSTR lpszDevice`, `LPSTR lpszPort`, `WORD fwCapability`, `LPSTR lpszOutput`, `LPDEVMODE lpdm`);
+DeviceMode.TMP TEMPLATE=DeviceModeCOMMENT=Sets the current printing modes for a specified deviceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DeviceMode(<-CUR>`HWND hwnd`, `HANDLE hModule`, `LPSTR lpszModule`, `LPSTR lpszOutput`);
+DialogBox.TMP TEMPLATE=DialogBoxCOMMENT=Creates a modal dialog box.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+DialogBox(<-CUR>`HINSTANCE`, `LPCSTR`, `HWND`, `DLGPROC`);
+DialogBoxIndirect.TMP TEMPLATE=DialogBoxIndirectCOMMENT=Creates a modal dialog box from a template in memoryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DialogBoxIndirect(<-CUR>`HINSTANCE hinst`,  `HGLOBAL hglbDlgTemp`, `HWND hwndOwner`, `DLGPROC dlgprc`);
+DialogBoxIndirectParam.TMP TEMPLATE=DialogBoxIndirectParamCOMMENT=Creates a modal dialog box from a template in memoryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DialogBoxIndirectParam(<-CUR>`HINSTANCE hinst`, `HGLOBAL hglbDlgTemp`, `HWND hwndOwner`, `DLGPROC dlgprc`, `LPARAM lParamInit`);
+DialogBoxParam.TMP TEMPLATE=DialogBoxParamCOMMENT=Creates a modal dialog, and passes a 32bit data itemMINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+DialogBoxParam(<-CUR>`HINSTANCE`, `LPCSTR`, `HWND`, `DLGPROC`, `LPARAM`);
+DirectedYield.TMP TEMPLATE=DirectedYieldCOMMENT=Puts the current task to sleep and awakens the given taskMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DirectedYield(<-CUR>`HTASK htask`);
+DispatchMessage.TMP TEMPLATE=DispatchMessageCOMMENT=Dispatches a message to a windowMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DispatchMessage(<-CUR>`const MSG FAR* lpmsg`);
+DlgDirList.TMP TEMPLATE=DlgDirListCOMMENT=Fills list box control in dialog box with set of filenamesMINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+DlgDirList(<-CUR>`HWND`, `LPSTR`, `int`, `int`, `UINT`);
+DlgDirListComboBox.TMP TEMPLATE=DlgDirListComboBoxCOMMENT=Fills combobox control with a set of file names.MINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+DlgDirListComboBox(<-CUR>`HWND`, `LPSTR`, `int`, `int`, `UINT`);
+DlgDirSelect.TMP TEMPLATE=DlgDirSelectCOMMENT=This function retreives the current selectionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DlgDirSelect(<-CUR>`HWND hwndDlg`, `LPSTR lpszPath`, `int idListBox`)
+DlgDirSelectComboBox.TMP TEMPLATE=DlgDirSelectComboBoxCOMMENT=Retreives the current selection from a list of a combo boxMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DlgDirSelectComboBox(<-CUR>`HWND hwndDlg`, `LPSTR lpszPath`, `int idComboBox`);
+DlgDirSelectComboBoxEx.TMP TEMPLATE=DlgDirSelectComboBoxExCOMMENT=Retreives the current selection from the list boxMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DlgDirSelectComboBoxEx(<-CUR>`HWND hwndDlg`, `LPSTR lpszPath`, `int cbPath`, `int idComboBox`);
+DlgDirSelectEx.TMP TEMPLATE=DlgDirSelectExMINMATCH=14COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+DlgDirSelectEx(<-CUR>`HWND`, `LPSTR`, `int`, `int`);
+DPtoLP.TMP TEMPLATE=DPtoLPCOMMENT=Converts from device points to logical points.MINMATCH=6EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+DPtoLP(<-CUR>`HDC`, `POINT FAR*`, `int`);
+DragAcceptFiles.TMP TEMPLATE=DragAcceptFilesCOMMENT=Registers whether a given windows accepts dropped filesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DragAcceptFiles(<-CUR>`HWND hwnd`, `BOOL fAccept`);
+DragFinish.TMP TEMPLATE=DragFinishCOMMENT=Releases memory that was allocated for use when draggingMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DragFinish(<-CUR>`HDROP hDrop`);
+DragQueryFile.TMP TEMPLATE=DragQueryFileCOMMENT=Retreive the number of dropped files and their filenamesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DragQueryFile(<-CUR>`HDROP hDrop`, `UINT iFile`, `LPSTR lpszFile`, `UINT cb`);
+DragQueryPoint.TMP TEMPLATE=DragQueryPointCOMMENT=Retreive the window coordinates when a file is droppedMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DragQueryPoint(<-CUR>`HDROP hDrop`, `POINT FAR* lppt`);
+DrawFocusRect.TMP TEMPLATE=DrawFocusRectCOMMENT=Draws or removes a dashed line around a rectangle.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+DrawFocusRect(<-CUR>`HDC`, `const RECT FAR*`);
+DrawIcon.TMP TEMPLATE=DrawIconCOMMENT=Draws icon on a device.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+DrawIcon(<-CUR>`HDC`, `int`, `int`, `HICON`);
+DrawMenuBar.TMP TEMPLATE=DrawMenuBarCOMMENT=Forces repainting of the window's menu bar.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+DrawMenuBar(<-CUR>`HWND`);
+DrawText.TMP TEMPLATE=DrawTextCOMMENT=Formats text string to fit within bounds of a rectangle.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+DrawText(<-CUR>`HDC`, `LPCSTR`, `int`, `RECT FAR*`, `UINT`);
+DriverProc.TMP TEMPLATE=DriverProcCOMMENT=Processes the specified messageMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+DriverProc(<-CUR>`DWORD dwDriverIdentifier`, `HDRVR hDriver`, `UINT wMessage`, `LPARAM lParam1`, `LPARAM lParam2`);
+Ellipse.TMP TEMPLATE=EllipseCOMMENT=Draws an ellipse.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+Ellipse(<-CUR>`HDC`, `int`, `int`, `int`, `int`);
+EmptyClipboard.TMP TEMPLATE=EmptyClipboardCOMMENT=Empties clipboard and frees the data associated with it.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+EmptyClipboard(<-CUR>`void`);
+EnableCommNotification.TMP TEMPLATE=EnableCommNotificationMINMATCH=22COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+EnableCommNotification(<-CUR>`int`, `HWND`, `int`, `int`);
+EnableHardwareInput.TMP TEMPLATE=EnableHardwareInputCOMMENT=Enables or disables the mouse and keyboard.MINMATCH=19EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+EnableHardwareInput(<-CUR>`BOOL`);
+EnableMenuItem.TMP TEMPLATE=EnableMenuItemCOMMENT=Changes a menu item to/from enable and grayed.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+EnableMenuItem(<-CUR>`HMENU`, `UINT`, `UINT`);
+EnableScrollBar.TMP TEMPLATE=EnableScrollBarCOMMENT=Enables/Disable one or both arrows of the scroll barMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+EnableScrollBar(<-CUR>`HWND hwnd`, `int fnSBFlags`, `UINT fuArrowFlags`);
+EnableWindow.TMP TEMPLATE=EnableWindowCOMMENT=Enable/disables mouse & keyboard input or specified windowMINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+EnableWindow(<-CUR>`HWND`, `BOOL`);
+EndDeferWindowPos.TMP TEMPLATE=EndDeferWindowPosMINMATCH=17COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+EndDeferWindowPos(<-CUR>`HDWP`);
+EndDialog.TMP TEMPLATE=EndDialogCOMMENT=Closes modal dialog & returns control to calling function.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+EndDialog(<-CUR>`HWND`, `int`);
+EndDoc.TMP TEMPLATE=EndDocCOMMENT=Ends a print jobMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+EndDoc(<-CUR>`HDC hdc`);
+EndPage.TMP TEMPLATE=EndPageMINMATCH=7COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+EndPage(<-CUR>`HDC`);
+EndPaint.TMP TEMPLATE=EndPaintCOMMENT=Marks the end of painting in the current windowMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+EndPaint(<-CUR>`HWND hwnd`, `const PAINTSTRUCT FAR* lpps`);
+EnumChildWindows.TMP TEMPLATE=EnumChildWindowsCOMMENT=Enumerates the child windows that belong to the parentMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+EnumChildWindows(<-CUR>`HWND hwndParent`, `WNDENUMPROC wndenmprc`, `LPARAM lParam`);
+EnumClipboardFormats.TMP TEMPLATE=EnumClipboardFormatsCOMMENT=Lists all of the formats available in the clipboard.MINMATCH=20EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+EnumClipboardFormats(<-CUR>`UINT`);
+EnumFontFamilies.TMP TEMPLATE=EnumFontFamiliesMINMATCH=16COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+EnumFontFamilies(<-CUR>`HDC`, `LPCSTR`, `FONTENUMPROC`, `LPSTR`);
+EnumFonts.TMP TEMPLATE=EnumFontsCOMMENT=Finds all fonts available on a given device.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+EnumFonts(<-CUR>`HDC hDC`, `LPCSTR lpFacename`, `OLDFONTENUMPROC lpFontFunc`, `LPSTR lpData`);
+EnumMetaFile.TMP TEMPLATE=EnumMetaFileCOMMENT=Plays a memory metafile back one GDI fucntion at a time.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+EnumMetaFile(<-CUR>`HDC (handle of decive content)`, `HMETAFILE (hadle of metafile)`, `MFENUMPROC (address of callback function)`, `LPARAM (application-defined data)`);
+EnumObjects.TMP TEMPLATE=EnumObjectsCOMMENT=Enumerates pens & brushes available in given dev contentMINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+EnumObjects(<-CUR>`HDC hdc`, `int fnObjectType`, `GOBJENUMPROC goenmprc`, `LPARAM lParam`);
+EnumProps.TMP TEMPLATE=EnumPropsCOMMENT=Enumerates all entries in property list of given windowMINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+EnumProps(<-CUR>`HWND hwnd`, `PROPENUMPROC prpenmprc`);
+EnumTaskWindows.TMP TEMPLATE=EnumTaskWindowsCOMMENT=Enumerates all windows associated with the given task.MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+EnumTaskWindows(<-CUR>`HTASK htask`, `WNDENUMPROC wndenmprc`, `LPARAM lParam`);
+EnumWindows.TMP TEMPLATE=EnumWindowsCOMMENT=Enumerates all parent windows by passing the window handleMINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+EnumWindows(<-CUR>`WNDENUMPROC wndenmprc`, `LPARAM lParam`);
+EqualRect.TMP TEMPLATE=EqualRectCOMMENT=Determines if two rectangles are equalMINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+EqualRect(<-CUR>`const RECT FAR* lprc1`, `const RECT FAR* lprc2`);
+EqualRgn.TMP TEMPLATE=EqualRgnCOMMENT=Determines whether two given regions are identicalMINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+EqualRgn(<-CUR>`HRGN hrgnSrc1`, `HRGN hrgnSrc2`);
+Escape.TMP TEMPLATE=EscapeCOMMENT=Allows access to capabilities not available thru GDIMINMATCH=6EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+Escape(<-CUR>`HDC hdc`, `int nEscape`, `int cbInput`, `LPCSTR lpszInData`, `void FAR* lpvOutData`);
+EscapeCommFunction.TMP TEMPLATE=EscapeCommFunctionCOMMENT=Directs comm device to carry out extended functionMINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+EscapeCommFunction(<-CUR>`int idComDev`, `int nFunction`);
+ExcludeClipRect.TMP TEMPLATE=ExcludeClipRectCOMMENT=Creates a new clipping region (current - specified region)MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ExcludeClipRect(<-CUR>`HDC hdc`, `int nLeftRect`, `int nTopRect`, `int nRightRect`, `int nBottomRect`);
+ExcludeUpdateRgn.TMP TEMPLATE=ExcludeUpdateRgnCOMMENT=Prevents drawing within invalid areas of a windowMINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ExcludeUpdateRgn(<-CUR>`HDC hdc`, `HWND hwnd`);
+ExitWindows.TMP TEMPLATE=ExitWindowsCOMMENT=Can restart or terminate windowsMINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ExitWindows(<-CUR>`DWORD dwReturnCode`, `UINT wReserved`);
+ExitWindowsExec.TMP TEMPLATE=ExitWindowsExecCOMMENT=Terminates Windows,runs a DOS app, then restarts windowsMINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ExitWindowsExec(<-CUR>`LPCSTR lpszExe`, `LPCSTR lpszParams`);
+ExtDeviceMode.TMP TEMPLATE=ExtDeviceModeCOMMENT=Retreives/modifies device information for a given printerMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ExtDeviceMode(<-CUR>`HWND hwnd`, `HANDLE hDriver`, `LPDEVMODE lpdmOutput`, `LPSTR lpszDevice`, `LPSTR lpszPort`, `LPDEVMODE lpdmInput`, `LPSTR lpszProfile`, `WORD fwMode`);
+ExtFloodFill.TMP TEMPLATE=ExtFloodFillCOMMENT=Fills an area of the screen using the current brushMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ExtFloodFill(<-CUR>`HDC hdc`, `int nXStart`, `int nYStart`, `COLORREF clrref`, `UINT fuFillType`);
+ExtractIcon.TMP TEMPLATE=ExtractIconCOMMENT=Reteives the handle of an icon from a specified fileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ExtractIcon(<-CUR>`HINSTANCE hinst`, `LPCSTR lpszExeName`, `UINT iIcon`);
+ExtTextOut.TMP TEMPLATE=ExtTextOutCOMMENT=Writes a character string within a rectangular regionMINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ExtTextOut(<-CUR>`HDC hdc`, `int nXStart`, `int nYStart`, `UINT fuOptions`, `const RECT FAR* lprc`, `LPCSTR lpszString`, `UINT cbString`, `int FAR* lpDx`);
+FatalAppExit.TMP TEMPLATE=FatalAppExitCOMMENT=Displays a message box and terminates the app when closedMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+FatalAppExit(<-CUR>`UINT fuAction`, `LPCSTR lpszMessageText`);
+FatalExit.TMP TEMPLATE=FatalExitCOMMENT=Sends current state of Windows to debuggerMINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+FatalExit(<-CUR>`int nErrCode`);
+FillRect.TMP TEMPLATE=FillRectCOMMENT=Fills the given rectange using the specified brush.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+FillRect(<-CUR>`HDC hdc`, `const RECT FAR* lprc`, `HBRUSH hrb`);
+FillRgn.TMP TEMPLATE=FillRgnCOMMENT=Fills the given region with the specified brush.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+FillRgn(<-CUR>`HDC hdc`, `HRGN hrgn`, `HBRUSH hbr`);
+FindAtom.TMP TEMPLATE=FindAtomCOMMENT=Searches the local atom table for a specified characterMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+FindAtom(<-CUR>`LPCSTR lpszString`);
+FindExecutable.TMP TEMPLATE=FindExecutableCOMMENT=Finds the executable that is associated with the filenameMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+FindExecutable(<-CUR>`LPCSTR lpszFile`, `LPCSTR lpszDir`, `LPSTR lpszResult`);
+FindResource.TMP TEMPLATE=FindResourceCOMMENT=Determines location of resource in the given resource fileMINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+FindResource(<-CUR>`HINSTANCE hinst`, `LPCSTR lpszName`, `LPCSTR lpszType`);
+FindText.TMP TEMPLATE=FindTextCOMMENT=Creates modeless dialog box for finding text within a docMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+FindText(<-CUR>`FINDREPLACE FAR* lpfr`);
+FindWindow.TMP TEMPLATE=FindWindowCOMMENT=Retrieves handle of window that matches class/window nameMINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+FindWindow(<-CUR>`LPCSTR lpszClassName`, `LPCSTR lpszWindow`);
+FlashWindow.TMP TEMPLATE=FlashWindowCOMMENT=Flashes given window once by changing color of title barMINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+FlashWindow(<-CUR>`HWND hwnd`, `BOOL fInvert`);
+FloodFill.TMP TEMPLATE=FloodFillCOMMENT=Fills an area of the screen with the current brush.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+FloodFill(<-CUR>`HDC hdc`, `int nXStart`, `int nYStart`, `COLORREF clrref`);
+FlushComm.TMP TEMPLATE=FlushCommCOMMENT=Flushes all character from the queue of a comm deviceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+FlushComm(<-CUR>`int idComDev`, `int fnQueue`);
+FrameRect.TMP TEMPLATE=FrameRectCOMMENT=Draws a border around a rectangle using specified brushMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+FrameRect(<-CUR>`HDC hdc`, `const RECT FAR* lprc`, `HBRUSH hbr`);
+FrameRgn.TMP TEMPLATE=FrameRgnCOMMENT=Draws a border around the given regionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+FrameRgn(<-CUR>`HDC hdc`, `HRGN hrgn`, `HBRUSH hbr`, `int nWidth`, `int nHeight`);
+FreeAllGDIMem.TMP TEMPLATE=FreeAllGDIMemCOMMENT=Frees all memory allocated by the AllocGDIMem functionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+FreeAllGDIMem(void)<-CUR>;
+FreeAllMem.TMP TEMPLATE=FreeAllMemCOMMENT=Frees all memory allocated by the AllocMem functionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+FreeAllMem(void);<-CUR>
+FreeAllUserMem.TMP TEMPLATE=FreeAllUserMemCOMMENT=Frees all memory allocated by the AllocUserMem functionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+FreeAllUserMem(void);<-CUR>
+FreeLibrary.TMP TEMPLATE=FreeLibraryCOMMENT=Decrements by 1 the reference count of the loaded libraryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+FreeLibrary(<-CUR>`HINSTANCE hinst`);
+FreeModule.TMP TEMPLATE=FreeModuleCOMMENT=Decrements by 1 the reference count of the loaded moduleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+FreeModule(<-CUR>`HINSTANCE hinst`);
+FreeProcInstance.TMP TEMPLATE=FreeProcInstanceCOMMENT=Freees the specified function from the data segmentMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+FreeProcInstance(<-CUR>`FARPROC lpProc`);
+FreeResource.TMP TEMPLATE=FreeResourceCOMMENT=Decreases the reference count of loaded resource by one.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+FreeResource(<-CUR>`HGLOBAL hglbResource`);
+FreeSelector.TMP TEMPLATE=FreeSelectorCOMMENT=Frees a selector originally allocated by the AllocSelectorMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+FreeSelector(<-CUR>`UINT uSelector`);
+GetActiveWindow.TMP TEMPLATE=GetActiveWindowCOMMENT=Retreives the window handle of the active windowMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetActiveWindow(void);<-CUR>
+GetAspectRatioFilter.TMP TEMPLATE=GetAspectRatioFilterCOMMENT=Retrieves the setting for the current aspect-ratio filter.MINMATCH=20EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetAspectRatioFilter(<-CUR>`HDC hdc`);
+GetAspectRatioFilterEx.TMP TEMPLATE=GetAspectRatioFilterExCOMMENT=Retrieves the settings for the current aspet-ratio filter.MINMATCH=22EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetAspectRatioFilterEx(<-CUR>`HDC hdc`, `SIZE FAR* lpAspectRatio`);
+GetAsyncKeyState.TMP TEMPLATE=GetAsyncKeyStateCOMMENT=Determines whether a key is up or downMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetAsyncKeyState(<-CUR>`int vkey`);
+GetAtomHandle.TMP TEMPLATE=GetAtomHandleCOMMENT=Retreives the handle of the specified atomMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetAtomHandle(<-CUR>`ATOM atm`);
+GetAtomName.TMP TEMPLATE=GetAtomNameCOMMENT=Retrieves copy of string associated with local atom name.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetAtomName(<-CUR>`ATOM atm`, `LPSTR lpszBuffer`, `int cbBuffer`);
+GetBitmapBits.TMP TEMPLATE=GetBitmapBitsCOMMENT=Copies the bits of the specified bitmap into the bufferMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetBitmapBits(<-CUR>`HBITMAP hbm`, `LONG cbBuffer`, `void FAR* lpvBits`);
+GetBitmapDimension.TMP TEMPLATE=GetBitmapDimensionCOMMENT=Returns the width and the height of the specified bitmapMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetBitmapDimension(<-CUR>`HBITMAP hbm`);
+GetBitmapDimensionEx.TMP TEMPLATE=GetBitmapDimensionExCOMMENT=Returns the dimensions set by SetBitmapDimensionExMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetBitmapDimensionEx(<-CUR>`HBITMAP hBitmap`, `SIZE FAR* lpDimension`);
+GetBkColor.TMP TEMPLATE=GetBkColorCOMMENT=Returns the current background colorMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetBkColor(<-CUR>`HDC hdc`);
+GetBkMode.TMP TEMPLATE=GetBkModeCOMMENT=Returns the current backgound modeMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetBkMode(<-CUR>`HDC hdc`);
+GetBoundsRect.TMP TEMPLATE=GetBoundsRectCOMMENT=Returns the current accumulated bounding rectangleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetBoundsRect(<-CUR>`HDC hdc`, `RECT FAR*`, `UINT flags`);
+GetBrushOrg.TMP TEMPLATE=GetBrushOrgCOMMENT=Get the origin in device coordinates of the current brushMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetBrushOrg(<-CUR>`HDC hdc`);
+GetBrushOrgEx.TMP TEMPLATE=GetBrushOrgExCOMMENT=Retrieves the current brush for the given device context.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetBrushOrgEx(<-CUR>`HDC hDC`, `POINT FAR* lpPoint`);
+GetCapture.TMP TEMPLATE=GetCaptureCOMMENT=Retrieves a handle of window that has the mouse capture.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetCapture(void);
+GetCaretBlinkTime.TMP TEMPLATE=GetCaretBlinkTimeCOMMENT=Retrieves the caret blink rate.MINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetCaretBlinkTime(void);
+GetCaretPos.TMP TEMPLATE=GetCaretPosCOMMENT=Retreives the current position of the caretMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetCaretPos(<-CUR>`POINT FAR* lppt`);
+GetCharABCWidths.TMP TEMPLATE=GetCharABCWidthsCOMMENT=Retrieves withds of consecutive chars in specified rangeMINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetCharABCWidths(<-CUR>`HDC hdc`, `UINT uFirstChar`, `UINT uLastChar`, `ABC FAR* lpabc`);
+GetCharWidth.TMP TEMPLATE=GetCharWidthCOMMENT=Retrieves the widths of individual characters in a range.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetCharWidth(<-CUR>`HDC hdc`, `UINT uFirstChar`, `UINT uLastChar`, `int FAR* lpnWidths`);
+GetClassInfo.TMP TEMPLATE=GetClassInfoCOMMENT=Retrieves information about a window class.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetClassInfo(<-CUR>`HINSTANCE hinst`, `LPCSTR lpszClassName`, `WNDCLASS FAR* lpwc`);
+GetClassLong.TMP TEMPLATE=GetClassLongCOMMENT=Retrieves 32bit value a the offset into extra class memoryMINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetClassLong(<-CUR>`HWND hwnd`, `int offset`);
+GetClassName.TMP TEMPLATE=GetClassNameCOMMENT=Retreives the class name of a windowMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetClassName(<-CUR>`HWND hwnd`, `LPSTR lpszClassName`, `int cchClassName`);
+GetClassWord.TMP TEMPLATE=GetClassWordCOMMENT=Retrieves 16bit value at offset into extra class memory.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetClassWord(<-CUR>`HWND hwnd`, `int offset`);
+GetClientRect.TMP TEMPLATE=GetClientRectCOMMENT=Retrieves the client coordinates of a window's client areaMINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetClientRect(<-CUR>`HWND hwnd`, `RECT FAR* lprc`);
+GetClipboardData.TMP TEMPLATE=GetClipboardDataCOMMENT=Retreives the handle of the current clipboard dataMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetClipboardData(<-CUR>`UINT uFormat`);
+GetClipboardFormatName.TMP TEMPLATE=GetClipboardFormatNameCOMMENT=Retreives the name of the registered clipboard formatMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetClipboardFormatName(<-CUR>`UINT uFormat`, `LPSTR lpszFormatName`, `int cbMax`);
+GetClipboardOwner.TMP TEMPLATE=GetClipboardOwnerCOMMENT=Retrieves handle of window that currently owns clipboard.MINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetClipboardOwner(void);
+GetClipboardViewer.TMP TEMPLATE=GetClipboardViewerCOMMENT=Retreives the handle of the first viewer in the chainMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetClipboardViewer(void);<-CUR>
+GetClipBox.TMP TEMPLATE=GetClipBoxCOMMENT=Retreive the size of the clipboardMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetClipBox(<-CUR>`HDC hdc`, `RECT FAR* lprc`);
+GetClipCursor.TMP TEMPLATE=GetClipCursorCOMMENT=Retrieves screen coordinates of rectangle where cursor isMINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetClipCursor(<-CUR>`RECT FAR* lprc`);
+GetCodeHandle.TMP TEMPLATE=GetCodeHandleCOMMENT=Determines which code segment contains specified funtionMINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetCodeHandle(<-CUR>`FARPROC lpProc`);
+GetCodeInfo.TMP TEMPLATE=GetCodeInfoCOMMENT=Retrieves pointer to structure having info about code segMINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetCodeInfo(<-CUR>`FARPROC lpProc`, `SEGINFO FAR* lpSegInfo`);
+GetCommError.TMP TEMPLATE=GetCommErrorCOMMENT=Retrieves most recent error value and current status.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetCommError(<-CUR>`int idComDev`, `COMSTAT FAR* lpStat`);
+GetCommEventMask.TMP TEMPLATE=GetCommEventMaskCOMMENT=Retreives and then clears the event word for the comm devMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetCommEventMask(<-CUR>`int idComDev`, `int fnEvtClear`);
+GetCommState.TMP TEMPLATE=GetCommStateCOMMENT=Retreives the device control block for the deviceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetCommState(<-CUR>`int idComDev`, `DCB FAR* lpdcb`);
+GetCurrentPCB.TMP TEMPLATE=GetCurrentPCBCOMMENT=Returns the selector address of the current MS-DOS PDBMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetCurrentPCB(void);<-CUR>
+GetCurrentPosition.TMP TEMPLATE=GetCurrentPositionCOMMENT=Retreives the logical coordinates of the current positionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetCurrentPosition(<-CUR>`HDC hdc`);
+GetCurrentPositionEx.TMP TEMPLATE=GetCurrentPositionExCOMMENT=Retreives the current position in logical coordinatesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetCurrentPositionEx(<-CUR>`HDC hdc`, `POINT FAR* lpPoint`);
+GetCurrentTask.TMP TEMPLATE=GetCurrentTaskCOMMENT=Retrieves the handle of the current (running) task.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetCurrentTask(void);
+GetCurrentTime.TMP TEMPLATE=GetCurrentTimeCOMMENT=Retrieves number of milliseconds since Windows was startedMINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetCurrentTime(void);
+GetCursor.TMP TEMPLATE=GetCursorCOMMENT=Retrieves handle of current cursor.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetCursor(void);
+GetCursorPos.TMP TEMPLATE=GetCursorPosCOMMENT=Retreives the screen coordinates of the cursors positionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetCursorPos(<-CUR>`POINT FAR* lppt`);
+GetDC.TMP TEMPLATE=GetDCCOMMENT=Returns handle of device context for client area of windowMINMATCH=5EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetDC(<-CUR>`HWND hwnd`);
+GetDCEx.TMP TEMPLATE=GetDCExCOMMENT=Retrieves handle of device context for given window.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetDCEx(<-CUR>`register HWND hwnd`, `HRGN hrgnClip`, `DWORD fdwOptions`);
+GetDCOrg.TMP TEMPLATE=GetDCOrgCOMMENT=Retrieves coordinates of final translation origin for DCMINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetDCOrg(<-CUR>`HDC hdc`);
+GetDesktopWindow.TMP TEMPLATE=GetDesktopWindowCOMMENT=Retrieves hadle of desktop window.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetDesktopWindow(void);
+GetDeviceCaps.TMP TEMPLATE=GetDeviceCapsCOMMENT=Retrieves device-specific information about given disp devMINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetDeviceCaps(<-CUR>`HDC hdc`, `int iCapability`);
+GetDialogBaseUnits.TMP TEMPLATE=GetDialogBaseUnitsCOMMENT=Returns the dialog box base units used by WindowsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetDialogBaseUnits(void);<-CUR>
+GetDIBits.TMP TEMPLATE=GetDIBitsCOMMENT=Retreives the bits of the specified bitmap and copies themMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetDIBits(<-CUR>`HDC hdc`, `HBITMAP hbmp`, `UINT nSmartScan`, `UINT cScanLines`, `void FAR* lpvBits`, `BITMAPINFO FAR* lpbmi`, `UINT fuColorUse`);
+GetDlgCtrlID.TMP TEMPLATE=GetDlgCtrlIDCOMMENT=Returns a handle of a child window.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetDlgCtrlID(<-CUR>`HWND hwnd`);
+GetDlgItem.TMP TEMPLATE=GetDlgItemCOMMENT=Retreives the handle of a control that is in the given dlgMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetDlgItem(<-CUR>`HWND hwndDlg`, `int idControl`);
+GetDlgItemInt.TMP TEMPLATE=GetDlgItemIntCOMMENT=Translates the text of a control in the given dialog boxMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetDlgItemInt(<-CUR>`HWND hwndDlg`, `int idControl`, `BOOL FAR* lpfTranslated`, `BOOL fSigned`);
+GetDlgItemText.TMP TEMPLATE=GetDlgItemTextCOMMENT=Retreive the title or text associated with the dialog boxMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetDlgItemText(<-CUR>`HWND hwndDlg`, `int inControl`, `LPSTR lpsz`, `int cbMax`);
+GetDOSEnvironment.TMP TEMPLATE=GetDOSEnvironmentCOMMENT=Returns a far pointer to the environment stringMINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetDOSEnvironment(void);
+GetDoubleClickTime.TMP TEMPLATE=GetDoubleClickTimeCOMMENT=Returns the current double-click time for the mouse.MINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetDoubleClickTime(void);
+GetDriverInfo.TMP TEMPLATE=GetDriverInfoCOMMENT=Retrieves information about an installable driver.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetDriverInfo(<-CUR>`HDRVR hdrvr`, `DRIVERINFOSTRUCT FAR* lpdis`);
+GetDriverModuleHandle.TMP TEMPLATE=GetDriverModuleHandleCOMMENT=Retrieves instance handle of module that contains driver.MINMATCH=21EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetDriverModuleHandle(<-CUR>`HDRVR hdrvr`);
+GetDriveType.TMP TEMPLATE=GetDriveTypeCOMMENT=Determines if disk drive is removable, fixed, or remoteMINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetDriveType(<-CUR>`int DriveNumber`);
+GetExpandedName.TMP TEMPLATE=GetExpandedNameCOMMENT=Retreives the original name of the compressed fileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetExpandedName(<-CUR>`LPCSTR lpszSource`, `LPSTR lpszBuffer`);
+GetFileResource.TMP TEMPLATE=GetFileResourceCOMMENT=Copies specified resource from specified file to bufferMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetFileResource(<-CUR>`LPCSTR lpszFileName`, `LPCSTR lpszResType`, `LPCSTR lpszResID`, `DWORD dwFileOffset`, `DWORD dwResLen`, `void FAR* lpvData`);
+GetFileResourceSize.TMP TEMPLATE=GetFileResourceSizeCOMMENT=Searches the specified file for the resource of the typeMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetFileResourceSize(<-CUR>`LPCSTR lpszFileName`, `LPCSTR lpszResType`, `LPCSTR lpszResID`, `DWORD FAR* lpdwFileOffset`);
+GetFileTitle.TMP TEMPLATE=GetFileTitleCOMMENT=Returns the title of the funciton identified by the parmMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetFileTitle(<-CUR>`LPCSTR lpszFile`, `LPSTR lpszTitle`, `UINT cbBuf`);
+GetFileVersionInfo.TMP TEMPLATE=GetFileVersionInfoCOMMENT=Returns version information about the specified fileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetFileVersionInfo(<-CUR>`LPCSTR lpszFilename`, `DWORD handle`, `DWORD cbBuf`, `void FAR* lpvData`);
+GetFileVersionInfoSize.TMP TEMPLATE=GetFileVersionInfoSizeCOMMENT=Determines whether it can obtain version info for the fileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetFileVersionInfoSize(<-CUR>`LPCSTR lpszFileName`, `DWORD FAR* lpdwHandle`);
+GetFocus.TMP TEMPLATE=GetFocusCOMMENT=Retreives handle of the window that has the input focusMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetFocus(void);<-CUR>
+GetFontData.TMP TEMPLATE=GetFontDataCOMMENT=Retrieves font-metric info from a scalable font file.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetFontData(<-CUR>`HDC hdc`, `DWORD dwTable`, `DWORD dwOffset`, `void FAR* lpvBuffer`, `DWORD cbData`);
+GetFreeFileHandles.TMP TEMPLATE=GetFreeFileHandlesCOMMENT=Returns # of file handles available to current intsanceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetFreeFileHandles(void);<-CUR>
+GetFreeSpace.TMP TEMPLATE=GetFreeSpaceCOMMENT=Scans global heap and returns number of bytes availableMINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetFreeSpace(<-CUR>`UINT fuFlags`);
+GetFreeSystemResources.TMP TEMPLATE=GetFreeSystemResourcesCOMMENT=Returns percentage of free space for system resources.MINMATCH=22EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetFreeSystemResources(<-CUR>`UINT fusysResource`);
+GetGlyphOutline.TMP TEMPLATE=GetGlyphOutlineCOMMENT=Retrieves outline curve/bitmap for outline char in fontMINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetGlyphOutline(<-CUR>`HDC hdc`, `UINT uChar`, `UINT fuFormat`, `LPGLYPHMETRICS lpgm`, `DWORD cbBuffer`, `void FAR* lpBuffer`, `LPMAT2 lpmat2`);
+GetInputState.TMP TEMPLATE=GetInputStateCOMMENT=Checks if there are input events that require processingMINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetInputState(void);
+GetInstanceData.TMP TEMPLATE=GetInstanceDataCOMMENT=Copies data from a previous instance of applicationMINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetInstanceData(<-CUR>`HINSTANCE hinst`, `BYTE npbData`, `int cbData`);
+GetKBCodePage.TMP TEMPLATE=GetKBCodePageCOMMENT=Returns the current Windows code page.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetKBCodePage(void);
+GetKerningPairs.TMP TEMPLATE=GetKerningPairsCOMMENT=Retrieves char kerning pairs for currently selected font MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetKerningPairs(<-CUR>`HDC hdc`, `int cPairs`, `KERNINGPAIR FAR* lpkmpair`);
+GetKeyboardState.TMP TEMPLATE=GetKeyboardStateCOMMENT=Copies the status of  256 virtual-keybd keys to bufferMINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetKeyboardState(<-CUR>`BYTE FAR* lpbKeyState`);
+GetKeyboardType.TMP TEMPLATE=GetKeyboardTypeCOMMENT=Retrieves information about the current keyboard.MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetKeyboardType(<-CUR>`int fnKeybInfo`);
+GetKeyNameText.TMP TEMPLATE=GetKeyNameTextCOMMENT=Retreives a a string that represents the name of a keyMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetKeyNameText(<-CUR>`LONG lParam`, `LPSTR lpszBuffer`, `int cbMaxKey`);
+GetKeyState.TMP TEMPLATE=GetKeyStateCOMMENT=Retrieves the state of the specified virtual key.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetKeyState(<-CUR>`int vkey`);
+GetLastActivePopup.TMP TEMPLATE=GetLastActivePopupCOMMENT=Determines which pop-up was the most recently activeMINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetLastActivePopup(<-CUR>`HWND hwndOwner`);
+GetMapMode.TMP TEMPLATE=GetMapModeCOMMENT=Retreives the current mapping modeMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetMapMode(<-CUR>`HDC hdc`);
+GetMenu.TMP TEMPLATE=GetMenuCOMMENT=Retrieves handle of menu associated with given window.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetMenu(<-CUR>`HWND hwnd`);
+GetMenuCheckMarkDimensions.TMP TEMPLATE=GetMenuCheckMarkDimensCOMMENT=Returns the dimensions default menu check mark bitmapMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetMenuCheckMarkDimensions(void);<-CUR>
+GetMenuItemCount.TMP TEMPLATE=GetMenuItemCountCOMMENT=Determines number of items in a pop-up or top-level menu.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetMenuItemCount(<-CUR>`HMENU hmenu`);
+GetMenuItemID.TMP TEMPLATE=GetMenuItemIDCOMMENT=Retreives the identifier for a menu item at the given posMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetMenuItemID(<-CUR>`HMENU hmenu`, `int pos`);
+GetMenuState.TMP TEMPLATE=GetMenuStateCOMMENT=Retreives the status flags for the specified menu itemMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetMenuState(<-CUR>`HMENU hmenu`, `UINT idItem`, `UINT fuFlags`);
+GetMenuString.TMP TEMPLATE=GetMenuStringCOMMENT=Copies the label of a menu item into a buffer.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetMenuString(<-CUR>`HMENU hmenu`, `UINT idItem`, `LPSTR lpsz`, `int cbMax`, `UINT fwFlags`);
+GetMessage.TMP TEMPLATE=GetMessageCOMMENT=Retrieves msg from app's msg queue and into msg structure.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetMessage(<-CUR>`MSG FAR* lpmsg`, `HWND hwnd`, `UINT uMsgFilterMin`, `UINT uMsgFilterMax`);
+GetMessageExtraInfo.TMP TEMPLATE=GetMessageExtraInfoCOMMENT=Retrieves extra info associated with last msg retrievedMINMATCH=19EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetMessageExtraInfo(void);
+GetMessagePos.TMP TEMPLATE=GetMessagePosCOMMENT=Returns a long value that represents a curson positionMINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetMessagePos(void);
+GetMessageTime.TMP TEMPLATE=GetMessageTimeCOMMENT=Returns the message time for the last message retreivedMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetMessageTime(void);<-CUR>
+GetMetaFile.TMP TEMPLATE=GetMetaFileCOMMENT=Creates a handle of a specified metafile.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetMetaFile(<-CUR>`LPCSTR lpszFile`);
+GetMetaFileBits.TMP TEMPLATE=GetMetaFileBitsCOMMENT=Returns handle of object w/metafile as collection of bitsMINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetMetaFileBits(<-CUR>`HMETAFILE hmf`);
+GetModuleFileName.TMP TEMPLATE=GetModuleFileNameCOMMENT=Retreives the full path and filename of the exec fileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetModuleFileName(<-CUR>`HINSTANCE hinst`, `LPSTR lpszFilename`, `int cbFileName`);
+GetModuleHandle.TMP TEMPLATE=GetModuleHandleCOMMENT=Retrieves the handle of the specified module.MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetModuleHandle(<-CUR>`LPCSTR lpszModuleName`);
+GetModuleUsage.TMP TEMPLATE=GetModuleUsageMINMATCH=14COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+GetModuleUsage(<-CUR>`HINSTANCE`);
+GetNearestColor.TMP TEMPLATE=GetNearestColorMINMATCH=15COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+GetNearestColor(<-CUR>`HDC`, `COLORREF`);
+GetNearestPaletteIndex.TMP TEMPLATE=GetNearestPaletteIndexMINMATCH=22COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+GetNearestPaletteIndex(<-CUR>`HPALETTE`, `COLORREF`);
+GetNextDlgGroupItem.TMP TEMPLATE=GetNextDlgGroupItemMINMATCH=19COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+GetNextDlgGroupItem(<-CUR>`HWND`, `HWND`, `BOOL`);
+GetNextDlgTabItem.TMP TEMPLATE=GetNextDlgTabItemCOMMENT=Retreives the handle of the first WS_TABSTOP controlMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetNextDlgTabItem(<-CUR>`HWND hwndDlg`, `HWND hwndCtrl`, `BOOL fPrevious`);
+GetNextDriver.TMP TEMPLATE=GetNextDriverMINMATCH=13COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+GetNextDriver(<-CUR>`HDRVR`, `DWORD`);
+GetNextWindow.TMP TEMPLATE=GetNextWindowCOMMENT=Searches for the handle of the next windowMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetNextWindow(<-CUR>`HWND hwnd`, `UINT uFlag`);
+GetNumTasks.TMP TEMPLATE=GetNumTasksMINMATCH=11COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+GetNumTasks(<-CUR>`void`);
+GetObject.TMP TEMPLATE=GetObjectMINMATCH=9COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+GetObject(<-CUR>`HGDIOBJ`, `int`, `void FAR*`);
+GetOpenClipboardWindow.TMP TEMPLATE=GetOpenClipboardWindowMINMATCH=22COMMENT=EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2
+GetOpenClipboardWindow(<-CUR>`void`);
+GetOpenFileName.TMP TEMPLATE=GetOpenFileNameCOMMENT=Creates a system defined dialog boxMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetOpenFileName(<-CUR>`OPENFILENAME FAR* lpofn`);
+GetOutlineTextMetrics.TMP TEMPLATE=GetOutlineTextMetricsCOMMENT=Retrieves metric information for TrueType fonts.MINMATCH=21EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetOutlineTextMetrics(<-CUR>`HDC hdc`, `UINT cbData`, `OUTLINETEXTMETRIC FAR* lpotm`);
+GetPaletteEntries.TMP TEMPLATE=GetPaletteEntriesCOMMENT=Retreives range of palette entries in a logical paletteMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetPalleteEntries(<-CUR>`HPALETTE hpal`, `UINT iStart`, `UINT cEntries`, `PALETTEENTRY FAR* lppe`);
+GetParent.TMP TEMPLATE=GetParentCOMMENT=Retrieves the handle of the given window's parent window.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetParent(<-CUR>`HWND hwnd`);
+GetPixel.TMP TEMPLATE=GetPixelCOMMENT=Returns the RGB color value of the specified pixel MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetPixel(<-CUR>`HDC hdc`, `int nXPos`, `int nYPos`);
+GetPolyFillMode.TMP TEMPLATE=GetPolyFillModeCOMMENT=Retreives the current polygon-filling modeMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetPolyFillMode(<-CUR>`HDC hdc`);
+GetPriorityClipboardFormat.TMP TEMPLATE=GetPriorityClipboardFoCOMMENT=Retreives the first clipboard format in a listMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetPriorityClipboardFormat(<-CUR>`UINT FAR* lpuPrioriyList`, `int cEntries`);
+GetPrivateProfileInt.TMP TEMPLATE=GetPrivateProfileIntCOMMENT=Retrieves integer from a section of a initialization file.MINMATCH=20EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetPrivateProfileInt(<-CUR>`LPCSTR lpszSection`, `LPCSTR lpszEntry`, `int default`, `LPCSTR lpszFilename`);
+GetPrivateProfileString.TMP TEMPLATE=GetPrivateProfileStrinCOMMENT=Retreives a character string from the specified sectionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetPrivateProfileString(<-CUR>`LPCSTR lpszSection`, `LPCSTR lpszEntry`, `LPCSTR lpszDefault`, `LPSTR lpszReturnBuffer`, `int cbReturnBuffer`, `LPCSTR lpszFilename`);
+GetProcAddress.TMP TEMPLATE=GetProcAddressCOMMENT=Retrieves the address of the given module function.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetProcAddress(<-CUR>`HINSTANCE hinst`, `LPCSTR lpszProcName`);
+GetProfileInt.TMP TEMPLATE=GetProfileIntCOMMENT=Returns a value from a specified section of WIN.INIMINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetProfileInt(<-CUR>`LPCSTR lpszSection`, `LPCSTR lpszEntry`, `int default`);
+GetProfileString.TMP TEMPLATE=GetProfileStringCOMMENT=Retreives a string associated with an entry within win.iniMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetProfileString(<-CUR>`LPCSTR lpszSection`, `LPCSTR lpszEntry`, `LPCSTR lpszDefault`, `LPSTR lpszReturnBuffer`, `int cbReturnBuffer`);
+GetProp.TMP TEMPLATE=GetPropCOMMENT=Retreives the data handle from the property listMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetProp(<-CUR>`HWND hwnd`, `LPCSTR lpsz`);
+GetQueueStatus.TMP TEMPLATE=GetQueueStatusCOMMENT=Returns value that indicates type of msg in the queue.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetQueueStatus(<-CUR>`UINT fuFlags`);
+GetRasterizerCaps.TMP TEMPLATE=GetRasterizerCapsCOMMENT=Returns flags indicating if TrueType fonts are installed.MINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetRasterizerCaps(<-CUR>`RASTERIZER_STATUS FAR* lpraststat`, `int cb`);
+GetRgnBox.TMP TEMPLATE=GetRgnBoxCOMMENT=Returns the coords of bounding rectangle of given region.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetRgnBox(<-CUR>`HRGN hrgn`, `RECT FAR* lprc`);
+GetROP2.TMP TEMPLATE=GetROP2COMMENT=Retreives the current drawing modeMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetROP2(<-CUR>`HDC hdc`);
+GetSaveFileName.TMP TEMPLATE=GetSaveFileNameCOMMENT=Creates a dialog box to save a fileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetSaveFileName(<-CUR>`OPENFILENAME FAR* lpofn`);
+GetScrollPos.TMP TEMPLATE=GetScrollPosCOMMENT=Retreives the current position of the scroll boxMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetScrollPos(<-CUR>`HWND hwnd`, `int fnBar`);
+GetScrollRange.TMP TEMPLATE=GetScrollRangeCOMMENT=Retreives the min/max scroll positions for the scroll barMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetScrollRange(<-CUR>`HWND hwnd`, `int fnBar`, `int FAR* lpnMinPos`, `int FAR* lpnMaxPos`);
+GetSelectorBase.TMP TEMPLATE=GetSelectorBaseCOMMENT=Retrieves the base address of a selector.MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetSelectorBase(<-CUR>`UINT uSelector`);
+GetSelectorLimit.TMP TEMPLATE=GetSelectorLimitCOMMENT=Retrieves the limit of a selector.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetSelectorLimit(<-CUR>`UINT uSelector`);
+GetStockObject.TMP TEMPLATE=GetStockObjectCOMMENT=Retrieves handle of predefined  pens, brushes, or fonts.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetStockObject(<-CUR>`int fnObject`);
+GetStretchBltMode.TMP TEMPLATE=GetStretchBltModeCOMMENT=Retreives the current bitmap stretching modeMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetStretchBltMode(<-CUR>`HDC hdc`);
+GetSubMenu.TMP TEMPLATE=GetSubMenuCOMMENT=Returns the handle of a pop-up menu.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetSubMenu(<-CUR>`HMENU hmenu`, `int nPos`);
+GetSysColor.TMP TEMPLATE=GetSysColorCOMMENT=Retrieves currrent color of specified display element.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetSysColor(<-CUR>`int nDspElemnt`);
+GetSysModalWindow.TMP TEMPLATE=GetSysModalWindowCOMMENT=Retrieves the handle of the system-modal window.MINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetSysModalWindow(void);
+GetSystemDebugState.TMP TEMPLATE=GetSystemDebugStateCOMMENT=Retrieves information about the state of the system.MINMATCH=19EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetSystemDebugState(void);
+GetSystemDir.TMP TEMPLATE=GetSystemDirCOMMENT=Retreives the path of the windows system directoryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetSystemDir(<-CUR>`LPCSTR lpszWinDir`, `LPSTR lpszBuf`, `int cbBuf`);
+GetSystemDirectory.TMP TEMPLATE=GetSystemDirectoryCOMMENT=Retreives the path of the windows system directoryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetSystemDirectory(<-CUR>`LPSTR lpszSysPath`, `UINT cbSysPath`);
+GetSystemMenu.TMP TEMPLATE=GetSystemMenuCOMMENT=Allows the app to access the system menu for mods.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetSystemMenu(<-CUR>`HWND hwnd`, `BOOL fRevert`);
+GetSystemMetrics.TMP TEMPLATE=GetSystemMetricsCOMMENT=Retrieves the system metrics.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetSystemMetrics(<-CUR>`int nIndex`);
+GetSystemPaletteEntries.TMP TEMPLATE=GetSystemPaletteEntriesCOMMENT=Retrieves range of palette entries from system palette.MINMATCH=23EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetSystemPaletteEntries(<-CUR>`HDC hdc`, `UINT iStart`, `UINT cEntries`, `PALETTEENTRY FAR* lppe`);
+GetSystemPaletteUse.TMP TEMPLATE=GetSystemPaletteUseCOMMENT=Determines if an app has access to entire system palette.MINMATCH=19EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetSystemPaletteUse(<-CUR>`HDC hdc`);
+GetTabbedTextExtent.TMP TEMPLATE=GetTabbedTextExtentCOMMENT=Compares the width and height of a character stringMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetTabbedTextExtent(<-CUR>`HDC hdc`, `LPCSTR lpszString`, `int cChars`, `int cTabs`, `int FAR* lpnTabs`);
+GetTempDrive.TMP TEMPLATE=GetTempDriveCOMMENT=Returns a letter that specifies disk drive for temp filesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetTempDrive(<-CUR>`char chDriveLetter`);
+GetTempFileName.TMP TEMPLATE=GetTempFileNameCOMMENT=Creates a temporary fileMINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetTempFileName(<-CUR>`BYTE bDriveLetter`, `LPCSTR lpszPrefixString`, `UINT uUnique`, `LPSTR lpszTempFileName`);
+GetTextAlign.TMP TEMPLATE=GetTextAlignCOMMENT=Retreives status of text-alignment flags for device MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetTextAlign(<-CUR>`HDC hdc`);
+GetTextCharacterExtra.TMP TEMPLATE=GetTextCharacterExtraCOMMENT=Retreives current setting for the amount of char spacingMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetTextCharacterExtra(<-CUR>`HDC hdc`);
+GetTextColor.TMP TEMPLATE=GetTextColorCOMMENT=Retreives the current text colorMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetTextColor(<-CUR>`HDC, hdc`);
+GetTextExtent.TMP TEMPLATE=GetTextExtentCOMMENT=Computes width & height of line of text using current fontMINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetTextExtent(<-CUR>`HDC hdc`, `LPCSTR lpszString`, `int cbString`);
+GetTextExtentPoint.TMP TEMPLATE=GetTextExtentPointCOMMENT=Computes width and height of the specified text string.MINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetTextExtentPoint(<-CUR>`HDC hdc`, `LPCSTR lpszString`, `int cbString`, `SIZE FAR* lpSize`);
+GetTextFace.TMP TEMPLATE=GetTextFaceCOMMENT=Copies typeface name of current font into buffer.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetTextFace(<-CUR>`HDC hdc`, `int cbBuffer`, `LPSTR lpszFace`);
+GetTextMetrics.TMP TEMPLATE=GetTextMetricsCOMMENT=Retrieves the metrics for the current font.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetTextMetrics(<-CUR>`HDC hdc`, `TEXTMETRIC FAR* lptm`);
+GetThresholdEvent.TMP TEMPLATE=GetThresholdEventCOMMENT=This function has been replacedMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetThresholdEvent(void);<-CUR>
+GetThresholdStatus.TMP TEMPLATE=GetThresholdStatusCOMMENT=Obsolete. Use windows multimedia audio functions instead.MINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetThresholdStatus(void);
+GetTickCount.TMP TEMPLATE=GetTickCountCOMMENT=Retreives # of milliseconds elapsed since windows startedMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetTickCount(void);<-CUR>
+GetTimerResolution.TMP TEMPLATE=GetTimerResolutionCOMMENT=Retrieves the number of microseconds per timer tick.MINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetTimerResolution(void);
+GetTopWindow.TMP TEMPLATE=GetTopWindowCOMMENT=Retrieves handle of top-level child windowMINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetTopWindow(<-CUR>`HWND hwnd`);
+GetUpdateRect.TMP TEMPLATE=GetUpdateRectCOMMENT=Gets coods of smallest rect that encloses update region.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetUpdateRect(<-CUR>`HWND hwnd`, `RECT FAR* lprc`, `BOOL fErase`);
+GetUpdateRgn.TMP TEMPLATE=GetUpdateRgnCOMMENT=Retreives the update region of the windowMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetUpdateRgn(<-CUR>`HWND hwnd`, `HRGN hrgn`, `BOOL fErase`);
+GetVersion.TMP TEMPLATE=GetVersionCOMMENT=Returns current version number of Windows and DOS.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetVersion(void);
+GetViewportExt.TMP TEMPLATE=GetViewportExtCOMMENT=Retreives the X and Y contents of the devices viewportMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetViewportExt(<-CUR>`HDC hdc`);
+GetViewportExtEx.TMP TEMPLATE=GetViewportExtExCOMMENT=Retreives the X and Y extents of the devices viewportMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetViewportExtEx(<-CUR>`HDC hdc`, `SIZE FAR* lpSize`);
+GetViewportOrg.TMP TEMPLATE=GetViewportOrgCOMMENT=Retreives X and Y coordinates of origin of the viewportMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetViewportOrg(<-CUR>`HDC hdc`);
+GetViewportOrgEx.TMP TEMPLATE=GetViewportOrgExCOMMENT=Retreives the X and Y coordinates of the viewport originMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetViewportOrgEx(<-CUR>`HDC hdc`, `POINT FAR* lpPoint`);
+GetWinDebugInfo.TMP TEMPLATE=GetWinDebugInfoCOMMENT=Retrieves current sys-debugging info for Win3.1 debug verMINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetWinDebugInfo(<-CUR>`WINDEBUGINFO FAR* lpwdi`, `UINT flags`);
+GetWindow.TMP TEMPLATE=GetWindowCOMMENT=Gets handle of window that has association ot given windowMINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetWindow(<-CUR>`HWND hwnd`, `UINT fuRel`);
+GetWindowDC.TMP TEMPLATE=GetWindowDCCOMMENT=Retrieves a device context for the entire window.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetWindowDC(<-CUR>`HWND hwnd`);
+GetWindowExt.TMP TEMPLATE=GetWindowExtCOMMENT=Returns the X and Y extents of the windowMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetWindowExt(<-CUR>`HDC hdc`);
+GetWindowExtEx.TMP TEMPLATE=GetWindowExtExCOMMENT=Retreives the X and Y extents of the windowMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetWindowExtEx(<-CUR>`HDC hdc`, `SIZE FAR* lpSize`);
+GetWindowLong.TMP TEMPLATE=GetWindowLongCOMMENT=Gets long value at specified offset into extra memoryMINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetWindowLong(<-CUR>`HWND hwnd`, `int nOffset`);
+GetWindowOrg.TMP TEMPLATE=GetWindowOrgCOMMENT=Retreives the X and Y coordinates of origin of windowMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetWindowOrg(<-CUR>`HDC hdc`);
+GetWindowOrgEx.TMP TEMPLATE=GetWindowOrgExCOMMENT=Retreive the X and Y coordinates of origin of windowMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetWindowOrgEx(<-CUR>`HDC hdc`, `POINT FAR* lpPoint`);
+GetWindowPlacement.TMP TEMPLATE=GetWindowPlacementCOMMENT=Retrieves show state and normal, minimized, and maximizedMINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetWindowPlacement(<-CUR>`HWND hwnd`, `WINDOWPLACEMENT FAR* lpwndpl`);
+GetWindowRect.TMP TEMPLATE=GetWindowRectCOMMENT=Retreives the dimensions of the bounding rectangleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetWindowRect(<-CUR>`HWND hwnd`, `RECT FAR* lprc`);
+GetWindowsDir.TMP TEMPLATE=GetWindowsDirCOMMENT=Retreives the path of the windows directoryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetWindowsDir(<-CUR>`LPCSTR lpszPath`, `LPSTR lpszPath`, `int cbPath`);
+GetWindowsDirectory.TMP TEMPLATE=GetWindowsDirectoryCOMMENT=Retrievs path of the Windows directory.MINMATCH=19EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetWindowsDirectory(<-CUR>`LPSTR lpszSysPath`, `UINT cbSysPath`);
+GetWindowTask.TMP TEMPLATE=GetWindowTaskCOMMENT=Searches for handle of task associated with a window.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetWindowTask(<-CUR>`HWND hwnd`);
+GetWindowText.TMP TEMPLATE=GetWindowTextCOMMENT=Copies text of a given windows title barMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetWindowText(<-CUR>`HWND hwnd`, `LPSTR lpsz`, `int cbMax`);
+GetWindowTextLength.TMP TEMPLATE=GetWindowTextLengthCOMMENT=Gets byte length of text in given window's title bar.MINMATCH=19EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetWindowTextLength(<-CUR>`HWND hwnd`);
+GetWindowWord.TMP TEMPLATE=GetWindowWordCOMMENT=Retrieves word value at specified offset MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetWindowWord(<-CUR>`HWND hwnd`, `int nOffset`);
+GetWinFlags.TMP TEMPLATE=GetWinFlagsCOMMENT=Gets curent Windows system and memory configuration.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GetWinFlags(void);
+GetWinMem32Version.TMP TEMPLATE=GetWinMem32VersionCOMMENT=Retreives the API version implemented by WINMEM32.DLLMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GetWinMem32Version(void);<-CUR>
+Global16PointerAlloc.TMP TEMPLATE=Global16PointerAllocCOMMENT=Converts a 16:32 pointer into a 16:16 pointerMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+Global16PointerAlloc(<-CUR>`WORD wSelector`, `DWORD dwOffest`, `LPDWORD lpBuffer`, `DWORD dwSize`, `WORD wFlags`);
+Global16PointerFree.TMP TEMPLATE=Global16PointerFreeCOMMENT=Frees the pointer allocated by Global16PointerAllocMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+Global16PointerFree(<-CUR>`WORD dSelector`, `DWORD dwAlias`, `WORD wFlags`);
+Global32Alloc.TMP TEMPLATE=Global32AllocCOMMENT=Allocates a memory object to be used as 16:32 code segmentMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+Global32Alloc(<-CUR>`DWORD dwSize`, `LPWORD lpSelector`, `DWORD dwMaxSize`, `WORD wFlags`);
+Global32CodeAlias.TMP TEMPLATE=Global32CodeAliasCOMMENT=Creates a 16:32 code segment alias selectorMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+Global32CodeAlias(<-CUR>`WORD wSelector`, `LPWORD lpAlias`, `WORD wFlags`);
+Global32CodeAliasFree.TMP TEMPLATE=Global32CodeAliasFreeCOMMENT=Frees the code segment created by Global32CodeAliasMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+Global32CodeAliasFree(<-CUR>`WORD wSelector`, `WORD wAlias`, `WORD wFlags`);
+Global32Free.TMP TEMPLATE=Global32FreeCOMMENT=Frees an object previously allocated by Global32AllocMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+Global32Free(<-CUR>`WORD wSelector`, `WORD wFlags`);
+Global32Realloc.TMP TEMPLATE=Global32ReallocCOMMENT=Changes the size of a previously allocated 32-bit objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+Global32Realloc(<-CUR>`WORD wSelctor`, `DWORD dwNewSize`, `WORD wFlags`);
+GlobalAddAtom.TMP TEMPLATE=GlobalAddAtomCOMMENT=Adds a string to the system atom tableMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GlobalAddAtom(<-CUR>`LPCSTR lpszString`);
+GlobalAlloc.TMP TEMPLATE=GlobalAllocCOMMENT=Allocates specified number of bytes from global heap.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GlobalAlloc(<-CUR>`UINT fuAlloc`, `DWORD cbAlloc`);
+GlobalCompact.TMP TEMPLATE=GlobalCompactCOMMENT=Rearrenges memory currently allocated to global heap.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GlobalCompact(<-CUR>`DWORD dwMinFree`);
+GlobalDeleteAtom.TMP TEMPLATE=GlobalDeleteAtomCOMMENT=Decrements reference count of global atom.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GlobalDeleteAtom(<-CUR>`ATOM atm`);
+GlobalDosAlloc.TMP TEMPLATE=GlobalDosAllocCOMMENT=Allocates global memory for DOS to use in real mode.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GlobalDosAlloc(<-CUR>`DWORD cbAlloc`);
+GlobalDosFree.TMP TEMPLATE=GlobalDosFreeCOMMENT=Frees a previously allocated global objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GlobalDosFree(<-CUR>`UINT uSelector`);
+GlobalEntryHandle.TMP TEMPLATE=GlobalEntryHandleCOMMENT=Fills specified structure with info about the memory blockMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GlobalEntryHandle(<-CUR>`GLOBALENTRY FAR* lpge`, `HGLOBAL hglb`);
+GlobalEntryModule.TMP TEMPLATE=GlobalEntryModuleCOMMENT=Fills specified structure with info about specific moduleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GlobalEntryModule(<-CUR>`GLOBALENTRY FAR* lpge`, `HMODULE hmod`, `WORD wSeg`);
+GlobalFindAtom.TMP TEMPLATE=GlobalFindAtomCOMMENT=Searches the system atom table for the specified stringMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GlobalFindAtom(<-CUR>`LPCSTR lpszString`);
+GlobalFirst.TMP TEMPLATE=GlobalFirstCOMMENT=Fills specified structure with info about the first objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GlobalFirst(<-CUR>`GLOBALENTRY FAR* lpge`, `WORD wFlags`);
+GlobalFix.TMP TEMPLATE=GlobalFixCOMMENT=Prevents global memory object from moving in linear memoryMINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GlobalFix(<-CUR>`HGLOBAL hglb`);
+GlobalFlags.TMP TEMPLATE=GlobalFlagsCOMMENT=Returns information about given global memory object.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GlobalFlags(<-CUR>`HGLOBAL hglb`);
+GlobalFree.TMP TEMPLATE=GlobalFreeCOMMENT=Frees global memory object and invalidates its handle.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GlobalFree(<-CUR>`HGLOBAL hgbl`);
+GlobalGetAtomName.TMP TEMPLATE=GlobalGetAtomNameCOMMENT=Gets copy of character string associated with global atom.MINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GlobalGetAtomName(<-CUR>`ATOM atom`, `LPSTR lpszBuffer`, `int cbBuffer`);
+GlobalHandle.TMP TEMPLATE=GlobalHandleCOMMENT=Retreives the memory handle of the global memory objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GlobalHandle(<-CUR>`UINT GlobalSel`);
+GlobalHandleToSel.TMP TEMPLATE=GlobalHandleToSelCOMMENT=Converts the given handle to a selectorMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GlobalHandleToSel(<-CUR>`HGLOBAL hglb`);
+GlobaIlnfo.TMP TEMPLATE=GlobalInfoCOMMENT=Fills specified structure with information about the heapMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GlobalInfo(<-CUR>`GLOBALINFO FAR* lpgi`);
+GlobalLock.TMP TEMPLATE=GlobalLockCOMMENT=Returns a pointer to the given global memory object.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GlobalLock(<-CUR>`HGLOBAL hglb`);
+GlobalLRUNewest.TMP TEMPLATE=GlobalLRUNewestCOMMENT=Moves global memory object to newest LRU pos in memory.MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GlobalLRUNewest(<-CUR>`HGLOBAL hglb`);
+GlobalROldest.TMP TEMPLATE=GlobalROldestCOMMENT=Moves a global memory object to the Oldest LRU positionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GlobalROldest(<-CUR>`HGLOBAL hlgb`);
+GlobalNext.TMP TEMPLATE=GlobalNextCOMMENT=Fills specified structure with info about the next objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GlobalNext(<-CUR>`GLOBALENTRY FAR* lpge`, `WORD flags`);
+GlobalNotify.TMP TEMPLATE=GlobalNotifyCOMMENT=Installs a notification procedure for the current task.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GlobalNotify(<-CUR>`GNOTIFYPROC lpNotifyProc`);
+GlobalPageLock.TMP TEMPLATE=GlobalPageLockCOMMENT=Increases page-lock count for memory associated w/selectorMINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GlobalPageLock(<-CUR>`HGLOBAL hglb`);
+GlobalPageUnlock.TMP TEMPLATE=GlobalPageUnlockCOMMENT=Decrements the page lock countMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GlobalPageUnlock(<-CUR>`HGLOBAL hglb`);
+GlobalReAlloc.TMP TEMPLATE=GlobalReAllocCOMMENT=Changes size/attribute of the given global memory objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GlobalReAlloc(<-CUR>`HGLOBAL hglb`, `DWORD cbNewSize`, `UINT fuAlloc`);
+GlobalSize.TMP TEMPLATE=GlobalSizeCOMMENT=Retrieves the current byte size of global memory object.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GlobalSize(<-CUR>`HGLOBAL hglb`);
+GlobalUnfix.TMP TEMPLATE=GlobalUnfixCOMMENT=Cancels the effects of the Global Fix functionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+GlobalUnfix(<-CUR>`HGLOBAL hglb`);
+GlobalUnlock.TMP TEMPLATE=GlobalUnlockCOMMENT=Unlocks the given global memory objectMINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GlobalUnlock(<-CUR>`HGLOBAL hglb`);
+GlobalUnWire.TMP TEMPLATE=GlobalUnWireCOMMENT=Should not be used in Windows 3.1MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GlobalUnWire(<-CUR>`HGLOBAL hglb`);
+GlobalWire.TMP TEMPLATE=GlobalWireCOMMENT=Should not be used in Windows 3.1MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GlobalWire(<-CUR>`HGLOBAL hglb`);
+GrayString.TMP TEMPLATE=GrayStringCOMMENT=Draws gray text at the given location.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+GrayString(<-CUR>`HDC hdc`, `HBRUSH hbr`, `GRAYSTRINGPROC gsprc`, `LPARAM lParam`, `int cch`, `int x`, `int y`, `int cx`, `int cy`);
+HideCaret.TMP TEMPLATE=HideCaretCOMMENT=Hides caret by removing it from the screen.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+HideCaret(<-CUR>`HWND hwnd`);
+HiliteMenuItem.TMP TEMPLATE=HiliteMenuItemCOMMENT=Highlight or remove highlighting from top-level menu item.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+HiliteMenuItem(<-CUR>`HWND hwnd`, `HMENU hmenu`, `UINT idHiliteItem`, `UINT fuHilite`);
+hmemcpy.TMP TEMPLATE=hmemcpyCOMMENT=copies bytes from a source buffer to a destination bufferMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+hmemcpy(<-CUR>`void _huge* hpvDest`, `const void _huge* hpvsource`, `long cbCopy`);
+InflateRect.TMP TEMPLATE=InflateRectCOMMENT=Increases/Decreases height/width of a rectangleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+InflateRect(<-CUR>`RECT FAR* lprc`, `int xAmt`, `int yAmt`);
+InitAtomTable.TMP TEMPLATE=InitAtomTableCOMMENT=Initializes local atom hash table and sets it to spec sizeMINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+InitAtomTable(<-CUR>`int cTableEntries`);
+InSendMessage.TMP TEMPLATE=InSendMessageCOMMENT=Specifies whether current window is processing a messageMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+InSendMessage(void);<-CUR>
+InsertMenu.TMP TEMPLATE=InsertMenuCOMMENT=Inserts new menu item into a menu, moving others down.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+InsertMenu(<-CUR>`HMENU hmenu`, `UINT idItem`, `UINT fuFlags`, `UINT ifNewItem`, `LPCSTR lpNewItem`);
+InterruptRegister.TMP TEMPLATE=InterruptRegisterCOMMENT=Installs callback function to handle all system interruptsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+InterruptRegister(<-CUR>`HTASK htask`, `FARPROC lpfnIntCallback`);
+InterruptUnRegister.TMP TEMPLATE=InterruptUnRegisterCOMMENT=Restores default interrupt handle for system interruptsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+InterruptUnRegister(<-CUR>`HTASK htask`);
+IntersectClipRect.TMP TEMPLATE=IntersectClipRectCOMMENT=Creates new clipping region from the two intersecting onesMINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IntersectClipRect(<-CUR>`HDC hdc`, `int nLeftREct`, `int nTopRect`, `int nRightRect`, `int nBottomRect`);
+IntersectRect.TMP TEMPLATE=IntersectRectCOMMENT=Calculates the intersection of two source rectangles.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IntersectRect(<-CUR>`RECT FAR* lprcDst`, `const RECT FAR* lprcSrc1`, `const RECT FAR* lprcSrc2`);
+InvalidateRect.TMP TEMPLATE=InvalidateRectCOMMENT=Adds a rectangle to a window's update region.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+InvalidateRect(<-CUR>`HWND hwnd`, `const RECT FAR* lprc`, `BOOL fErase`);
+InvalidateRgn.TMP TEMPLATE=InvalidateRgnCOMMENT=Adds a region to a window's update region.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+InvalidateRgn(<-CUR>`HWND hwnd`, `HRGN hrgn`, `BOOL fErase`);
+InvertRect.TMP TEMPLATE=InvertRectCOMMENT=Inverts a rectangular area.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+InvertRect(<-CUR>`HDC hdc`, `const RECT FAR* lprc`);
+InvertRgn.TMP TEMPLATE=InvertRgnCOMMENT=Inverts the colors in a given region.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+InvertRgn(<-CUR>`HDC hdc`, `HRGN hrgn`);
+IsBadCodePtr.TMP TEMPLATE=IsBadCodePtrCOMMENT=Determines whether a pointer to executable code is valid.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsBadCodePtr(<-CUR>`FARPROC lpfn`);
+IsBadHugeReadPtr.TMP TEMPLATE=IsBadHugeReadPtrCOMMENT=Determines if huge pointer to readable memory is vallid.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsBadHugeReadPtr(<-CUR>`const void _huge* lp`, `DWORD cb`);
+IsBadHugeWritePtr.TMP TEMPLATE=IsBadHugeWritePtrCOMMENT=Determines whether a huge pointer to memory is validMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+IsBadHugeWritePtr(<-CUR>`void _huge* lp`, `DWORD cb`);
+IsBadReadPtr.TMP TEMPLATE=IsBadReadPtrCOMMENT=Determines if a pointer to readable memory is valid.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsBadReadPtr(<-CUR>`const void FAR* lp`, `UINT cb`);
+IsBadStringPtr.TMP TEMPLATE=IsBadStringPtrCOMMENT=Determines whether a pointer to a string is validMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+IsBadStringPtr(<-CUR>`const void FAR* lpsz`, `UINT cchMax`);
+IsBadWritePtr.TMP TEMPLATE=IsBadWritePtrCOMMENT=Determines whether a pointer to writable memory is validMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+IsBadWritePtr(<-CUR>`void FAR* lp`, `UINT ch`);
+IsCharAlpha.TMP TEMPLATE=IsCharAlphaCOMMENT=Determines if char is in set of lang-defined alpha chars.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsCharAlpha(<-CUR>`char chTest`);
+IsCharAlphaNumeric.TMP TEMPLATE=IsCharAlphaNumericCOMMENT=Determines whether a character is alphnumericMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+IsCharAlphaNumeric(<-CUR>`char chTest`);
+IsCharLower.TMP TEMPLATE=IsCharLowerCOMMENT=Determines whether a char is lowercaseMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+IsCharLower(<-CUR>`char chTest`);
+IsCharUpper.TMP TEMPLATE=IsCharUpperCOMMENT=Determines if character is an uppercase characterMINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsCharUpper(<-CUR>`char chTest`);
+IsChild.TMP TEMPLATE=IsChildCOMMENT=Tests if given window is child or other direct descendant.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsChild(<-CUR>`HWND hwndParent`, `HWND hwndChild`);
+IsClipboardFormatAvailable.TMP TEMPLATE=IsClipboardFormatAvailableCOMMENT=Specifies if data of a certain format exists on clipboardMINMATCH=26EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsClipboardFormatAvailable(<-CUR>`UINT uFormat`);
+IsDBCSLeadByte.TMP TEMPLATE=IsDBCSLeadByteCOMMENT=Determines if char is a lead byte.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsDBCSLeadByte(<-CUR>`BYTE bTestChar`);
+IsDialogMessage.TMP TEMPLATE=IsDialogMessageCOMMENT=Determines if specified msg is for given modeless dlg.MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsDialogMessage(<-CUR>`HWND hwndDlg`, `MSG FAR* lpmsg`);
+IsDlgButtonChecked.TMP TEMPLATE=IsDlgButtonCheckedCOMMENT=Determines if a button has check mark and the state.MINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsDlgButtonChecked(<-CUR>`HWND hwndDlg`, `int idButton`);
+IsGDIObject.TMP TEMPLATE=IsGDIObjectCOMMENT=Determines if handle is not handle of GDI object.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsGDIObject(<-CUR>`HGDIOBJ hobj`);
+IsIconic.TMP TEMPLATE=IsIconicCOMMENT=Determines whether the given window is minimizedMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+IsIconic(<-CUR>`HWND hwnd`);
+IsMenu.TMP TEMPLATE=IsMenuCOMMENT=Determines if given handle is a menu handle.MINMATCH=6EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsMenu(<-CUR>`HMENU hmenu`);
+IsRectEmpty.TMP TEMPLATE=IsRectEmptyCOMMENT=Determines if the specified rectangle if empty.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsRectEmpty(<-CUR>`const RECT FAR* lprc`);
+IsTask.TMP TEMPLATE=IsTaskCOMMENT=Determines if the given task handle is valid.MINMATCH=6EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsTask(<-CUR>`HTASK htask`);
+IsWindow.TMP TEMPLATE=IsWindowCOMMENT=Determines if the given window handle is valid.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsWindow(<-CUR>`HWND hwnd`);
+IsWindowEnabled.TMP TEMPLATE=IsWindowEnabledCOMMENT=Determines wheter the current window is enabledMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+IsWindowEnabled(<-CUR>`HWND hwnd`);
+IsWindowVisible.TMP TEMPLATE=IsWindowVisibleCOMMENT=Determines the visibility of the given window.MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsWindowVisible(<-CUR>`HWND hwnd`);
+IsZoomed.TMP TEMPLATE=IsZoomedCOMMENT=Determines if the given window is maximized.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+IsZoomed(<-CUR>`HWND hwnd`);
+KillTimer.TMP TEMPLATE=KillTimerCOMMENT=Removes specified timer.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+KillTimer(<-CUR>`HWND hwnd`, `UINT idTimer`);
+LibMain.TMP TEMPLATE=LibMainCOMMENT=Is called by the system to initialize a DLLMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LibMain(<-CUR>`HINSTANCE hinst`, `WORD wDataSeg`, `WORD cbHeapSize`, `LPSTR lpszCmdLine`);
+LimitEmsPages.TMP TEMPLATE=LimitEmsPagesCOMMENT=This is an obsolete function and does nohting.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LimitEmsPages(<-CUR>`DWORD cAppKB`);
+LineDDA.TMP TEMPLATE=LineDDACOMMENT=Computes all successive points in a line.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LineDDA(<-CUR>`int nXStart`, `int nYStart`, `int nXEnd`, `int nYEnd`, `LINEDDAPROC lnddaprc`, `LPARAM lParam`);
+LineTo.TMP TEMPLATE=LineToCOMMENT=Draws a line from current to specified endpoint possition.MINMATCH=6EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LineTo(<-CUR>`HDC hdc`, `int nXEnd`, `int nYEnd`);
+LoadAccelerators.TMP TEMPLATE=LoadAcceleratorsCOMMENT=Loads the specified accelerator table.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LoadAccelerators(<-CUR>`HINSTANCE hinst`, `LPCSTR lpszTableName`);
+LoadBitmap.TMP TEMPLATE=LoadBitmapCOMMENT=Loads the specified bitmap resource from executable file.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LoadBitmap(<-CUR>`HINSTANCE hinst`, `LPCSTR lpszBitmap`);
+LoadCursor.TMP TEMPLATE=LoadCursorCOMMENT=Loads the specified cursor from executable.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LoadCursor(<-CUR>`HINSTANCE hinst`, `LPCSTR pszCursor`);
+LoadIcon.TMP TEMPLATE=LoadIconCOMMENT=Loads icon from the executable associated with it.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LoadIcon(<-CUR>`HINSTANCE hinst`, `LPCSTR pszIcon`);
+LoadLibrary.TMP TEMPLATE=LoadLibraryCOMMENT=Loads the specified library module.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LoadLibrary(<-CUR>`LPCSTR lpszLibFileName`);
+LoadMenu.TMP TEMPLATE=LoadMenuCOMMENT=Loads specified menu resourse from executable.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LoadMenu(<-CUR>`HINSTANCE hinst`, `LPCSTR lpszMenuName`);
+LoadMenuIndirect.TMP TEMPLATE=LoadMenuIndirectCOMMENT=Loads the specified menu template in memoryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LoadMenuIndirect(<-CUR>`const void FAR* lpmith`);
+LoadModule.TMP TEMPLATE=LoadModuleCOMMENT=Loads and executes a Windows app or creates new instance.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LoadModule(<-CUR>`LPCSTR lpszModuleName`, `LPVOID lpvParameterBlock`);
+LoadResource.TMP TEMPLATE=LoadResourceCOMMENT=Loads the specified resource in global memoryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LoadResource(<-CUR>`HINSTANCE hinst`, `HRSRC hrsrc`);
+LoadString.TMP TEMPLATE=LoadStringCOMMENT=Loads the specified string resource.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LoadString(<-CUR>`HINSTANCE hinst`, `UINT idResourse`, `LPSTR lpszBuffer`, `int cbBuffer`);
+LocalAlloc.TMP TEMPLATE=LocalAllocCOMMENT=Allocates specified number of bytes from the local heap.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LocalAlloc(<-CUR>`UINT fuAllocFlags`, `UINT fuAlloc`);
+LocalCompact.TMP TEMPLATE=LocalCompactCOMMENT=Rearranges local heap so specified amt of memory is freeMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LocalCompact(<-CUR>`UINT uMinFree`);
+LocalFirst.TMP TEMPLATE=LocalFirstCOMMENT=Fills specified structure with info about the first objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LocalFirst(<-CUR>`LOCALENTRY FAR* lple`, `HGLOBAL hglbHeap`);
+LocalFlags.TMP TEMPLATE=LocalFlagsCOMMENT=Retrieves info about the given local memory object.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LocalFlags(<-CUR>`HLOCAL hloc`);
+LocalFree.TMP TEMPLATE=LocalFreeCOMMENT=Frees given local memory objct and invalidates its handle.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LocalFree(<-CUR>`HLOCAL hloc`);
+LocalHandle.TMP TEMPLATE=LocalHandleCOMMENT=Retrieves handle of specified local memory object.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LocalHandle(<-CUR>`void NEAR* pvMem`);
+LocalInfo.TMP TEMPLATE=LocalInfoCOMMENT=Fills the structure with information about the local heapMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LocalInfo(<-CUR>`LOCALINFO FAR* lpli`, `HGLOBAL hglbHeap`);
+LocalInit.TMP TEMPLATE=LocalInitCOMMENT=Initializes a local heap in the specified segment.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LocalInit(<-CUR>`UINT uSegment`, `UINT uStartAddr`, `UINT uEndAddr`);
+LocalLock.TMP TEMPLATE=LocalLockCOMMENT=Gets pointer to the local memory object.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LocalLock(<-CUR>`HLOCAL hloc`);
+LocalNext.TMP TEMPLATE=LocalNextCOMMENT=MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LocalNext(<-CUR>`LOCALENTRY FAR* lple`);
+LocalReAlloc.TMP TEMPLATE=LocalReAllocCOMMENT=Changes the size or attributes of local memory objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LocalReAlloc(<-CUR>`HLOCAL hloc`, `UINT fuNewSize`, `UINT fuFlags`);
+LocalShrink.TMP TEMPLATE=LocalShrinkCOMMENT=Shrinks hte local heap in the given segment.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LocalShrink(<-CUR>`HLOCAL hloc`, `UINT cbNewSize`);
+LocalSize.TMP TEMPLATE=LocalSizeCOMMENT=Returns current size of given local memory object.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LocalSize(<-CUR>`HLOCAL hloc`);
+LocalUnlock.TMP TEMPLATE=LocalUnlockCOMMENT=Unlocks given local memory object.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LocalUnlock(<-CUR>`HLOCAL hloc`);
+LockInput.TMP TEMPLATE=LockInputCOMMENT=Locks input to all tasks except the currnt one.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LockInput(<-CUR>`HANDLE hReserved`, `HWND hwndInput`, `BOOL fLock`);
+LockResource.TMP TEMPLATE=LockResourceCOMMENT=Locks the given resource.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LockResource(<-CUR>`HGLOBAL hglb`);
+LockSegment.TMP TEMPLATE=LockSegmentCOMMENT=Locks specified discardable segment.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LockSegment(<-CUR>`UINT uSegment`);
+LockWindowUpdate.TMP TEMPLATE=LockWindowUpdateCOMMENT=Disables or reenables drawing in the given window.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LockWindowUpdate(<-CUR>`HWND hwndLock`);
+LogError.TMP TEMPLATE=LogErrorCOMMENT=Identifies the most recent system error.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+LogError(<-CUR>`UINT uErr`, `void FAR* lpvInfo`);
+LogParamError.TMP TEMPLATE=LogParamErrorCOMMENT=Identifies the most recent parameter validation errorMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LogParamError(<-CUR>`UINT uErr`, `FARPROC lpfn`, `void FAR* lpvParam`);
+LPtoDP.TMP TEMPLATE=LPtoDPCOMMENT=Converts logical coordinates into device coordinatesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LPtoDP(<-CUR>`HDC hdc`, `POINT FAR* lppt`, `int cPoints`);
+lstrcat.TMP TEMPLATE=lstrcatCOMMENT=appends one string to anotherMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+lstrcat(<-CUR>`LPSTR lpszString1`, `LPCSTR lpszString2`);
+lstrcmp.TMP TEMPLATE=lstrcmpCOMMENT=Compares two character strings.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+lstrcmp(<-CUR>`LPCSTR lpszString1`, `LPCSTR lpszString2`);
+lstrcmpi.TMP TEMPLATE=lstrcmpiCOMMENT=Compares 2 strings to each other(not case sensitive)MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+lstrcmpi(<-CUR>`LPCSTR lpszString1`, `LPCSTR lpszString2`);
+lstrcpy.TMP TEMPLATE=lstrcpyCOMMENT=Copies a string to a buffer.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+lstrcpy(<-CUR>`LPSTR lpszString1`, `LPCSTR lpszString2`);
+lstrlen.TMP TEMPLATE=lstrlenCOMMENT=Returns the length, in bytes, of the specifed string.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+lstrlen(<-CUR>`LPCSTR lpszString`);
+LZClose.TMP TEMPLATE=LZCloseCOMMENT=Closes a file opened by LZOpenFile or OpenFileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LZClose(<-CUR>`HFILE hf`);
+LZCopy.TMP TEMPLATE=LZCopyCOMMENT=Copies a source file to a destination fileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LZCopy(<-CUR>`HFILE hfSource`, `HFILE hfDest`);
+LZDone.TMP TEMPLATE=LZDoneCOMMENT=Frees buffers from the LZStart functionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LZDone(void);<-CUR>
+LZInit.TMP TEMPLATE=LZInitCOMMENT=Allocates memory for. creates, and initializes compressionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LZInit(<-CUR>`HFILE hfSrc`);
+LZOpenFile.TMP TEMPLATE=LZOpenFileCOMMENT=Creates, opens, reopens, or deletes the specified fileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LZOpenFile(<-CUR>`LPCSTR lpszFile`, `OFSTRUCT FAR* lpof`, `UINT style`);
+LZRead.TMP TEMPLATE=LZReadCOMMENT=Reads into a buffer bytes from a fileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LZRead(<-CUR>`HFILE hf`, `void FAR* lpvBuf`, `int cb`);
+LZSeek.TMP TEMPLATE=LZSeekCOMMENT=Moves a pointer to a new positionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LZSeek(<-CUR>`HFILE hf`, `long lOffset`, `int nOrigin`);
+LZStart.TMP TEMPLATE=LZStartCOMMENT=Allocates the buffers that CopyLZFile usesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+LZStart(void);<-CUR>
+MakeProcInstance.TMP TEMPLATE=MakeProcInstanceCOMMENT=Returns address of prolog code for an exported function.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+MakeProcInstance(<-CUR>`FARPROC lpProc`, `HINSTANCE hinst`);
+MapDialogRect.TMP TEMPLATE=MapDialogRectCOMMENT=Maps specified dialog box units to pixels.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+MapDialogRect(<-CUR>`HWND hwnd`, `RECT FAR* lprc`);
+MapVirtualKey.TMP TEMPLATE=MapVirtualKeyCOMMENT=Translates a virtual-key code into a scan codeMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+MapVirtualKey(<-CUR>`UINT uKeyCode`, `UINT fuMapType`);
+MapWindowPoints.TMP TEMPLATE=MapWindowPointsCOMMENT=Maps set of points from window to relative space of otherMINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+MapWindowPoints(<-CUR>`HWND hwndFrom`, `HWND hwndTo`, `POINT FAR* lppt`, `UINT cPoints`);
+MemManInfo.TMP TEMPLATE=MemManInfoCOMMENT=Fills the structure with info on the memory managerMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+MemManInfo(<-CUR>`MEMMANINFO FAR* lpmmi`);
+MemoryRead.TMP TEMPLATE=MemoryReadCOMMENT=Copies memory from the specified global heap to a bufferMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+MemoryRead(<-CUR>`WORD wSel`, `DWORD dwOffset`, `void FAR* lpvBuf`, `DWORD dwcb`);
+MemoryWrite.TMP TEMPLATE=MemoryWriteCOMMENT=Copies memory from a buffer to the heapMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+MemoryWrite(<-CUR>`WORD wSel`, `DWORD dwOffset`, `void FAR* lpvBuf`, `DWORD dwcb`);
+MessageBeep.TMP TEMPLATE=MessageBeepCOMMENT=Plays waveform sound corresponding to a given alert levelMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+MessageBeep(<-CUR>`UINT uAlert`);
+MessageBox.TMP TEMPLATE=MessageBoxCOMMENT=Creates, displays and operates a message-box window.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+MessageBox(<-CUR>`HWND hwndParent`, `LPCSTR lpszText`, `LPCSTR lpszTitle`, `UINT fuStyle`);
+ModifyMenu.TMP TEMPLATE=ModifyMenuCOMMENT=Changes an existing menu item.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ModifyMenu(<-CUR>`HMENU hmenu`, `UINT idItem`, `UINT fuFlags`, `UINT idNewItem`, `LPCSTR lpNewItem`);
+ModuleFindHandle.TMP TEMPLATE=ModuleFindHandleCOMMENT=Fills structure with information about the moduleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ModuleFindHandle(<-CUR>`MODULEENTRY FAR* lpme`, `HMODULE hmod`);
+ModuleFindName.TMP TEMPLATE=ModuleFindNameCOMMENT=Fills the structure with information about the moduleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ModuleFindName(<-CUR>`MODULEENTRY FAR* lpme`, `LPCSTR lpszName`);
+ModuleFirst.TMP TEMPLATE=ModuleFirstCOMMENT=Fills structure with info about the first moduleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ModuleFirst(<-CUR>`MODULEENTRY FAR* lpme`);
+ModuleNext.TMP TEMPLATE=ModuleNextCOMMENT=Fills structure with information about the next moduleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ModuleNext(<-CUR>`MODULEENTRY FAR* lpme`);
+MoveTo.TMP TEMPLATE=MoveToCOMMENT=Moves the current position to the specified coordinates.MINMATCH=6EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+MoveTo(<-CUR>`HDC hdc`, `int nXPos`, `int nYPos`);
+MoveToEx.TMP TEMPLATE=MoveToExCOMMENT=Moves current position to point specified by nX and nYMINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+MoveToEx(<-CUR>`HDC hdc`, `int nX`, `int nY`, `POINT FAR* lpPoint`);
+MoveWindow.TMP TEMPLATE=MoveWindowCOMMENT=Changes position and dimension of window.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+MoveWindow(<-CUR>`HWND hwnd`, `int nLeft`, `int nTop`, `int nWidth`, `int nHeight`, `BOOL fRepaint`);
+MulDiv.TMP TEMPLATE=MulDivCOMMENT=16-bit * 16-bit, then 32-bit/16-bit value. MINMATCH=6EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+MulDiv(<-CUR>`int nMultiplicand`, `int nMultiplier`, `int nDivisor`);
+NotifyRegister.TMP TEMPLATE=NotifyRegisterCOMMENT=Installs a notification callback function for given taskMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+NotifyRegister(<-CUR>`HTASK htask`, `LPFNNOTIFYCALLBACK lpfnCallback`, `WORD wFlags`);
+NotifyUnRegister.TMP TEMPLATE=NotifyUnRegisterCOMMENT=Restores the default notification headerMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+NotifyUnRegister(<-CUR>`HTASK htask`);
+OemKeyScan.TMP TEMPLATE=OemKeyScanCOMMENT=Translates OEM codes to corresponding scan & shift states.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+OemKeyScan(<-CUR>`UINT uOemChar`);
+OEMToAnsi.TMP TEMPLATE=OEMToAnsiCOMMENT=Translates a string from OEM to windows character setMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OEMToAnsi(<-CUR>`const char_huge* hpszOemStr`, `char _huge* hpszWindowsStr`);
+OEMToAnsiBuff.TMP TEMPLATE=OEMToAnsiBuffCOMMENT=Translates a string from OEM to AnsiMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OEMToAnsiBuff(<-CUR>`LPCSTR lpszOemStr`, `LPSTR lpszWindowsStr`, `UINT cbOemStr`);
+OffsetClipRgn.TMP TEMPLATE=OffsetClipRgnCOMMENT=Moves the clipping region of the given deviceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OffsetClipRgn(<-CUR>`HDC hdc`, `int xOffset`, `int nYOffset`);
+OffsetRect.TMP TEMPLATE=OffsetRectCOMMENT=Moves the given rectangle by the specified offsets.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+OffsetRect(<-CUR>`RECT FAR* lprc`, `int x`, `int y`);
+OffsetRgn.TMP TEMPLATE=OffsetRgnCOMMENT=Moves the given region by the specified offsetsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OffsetRgn(<-CUR>`HRGN hrgn`, `int xOffset`, `int yOffset`);
+OffsetViewportOrg.TMP TEMPLATE=OffsetViewportOrgCOMMENT=Modifies coords of viewport origin to offsets of origin.MINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+OffsetViewportOrg(<-CUR>`HDC hdc`, `int nXOffest`, `int nYOffest`);
+OffsetViewportOrgEx.TMP TEMPLATE=OffsetViewportOrgExCOMMENT=Modifies viewport origin relative to current values.MINMATCH=19EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+OffsetViewportOrgEx(<-CUR>`HDC hdc`, `int nX`, `int nY`, `POINT FAR* lpPoint`);
+OffsetWindowOrg.TMP TEMPLATE=OffsetWindowOrgCOMMENT=Modifies window origin by offsetsMINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+OffsetWindowOrg(<-CUR>`HDC hdc`, `int nXOffset`, `int nYOffset`);
+OffsetWindowOrgEx.TMP TEMPLATE=OffsetWindowOrgExCOMMENT=Modifies viewport origin relative to the current values.MINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+OffsetWindowOrgEx(<-CUR>`HDC hdc`, `int nX`, `int nY`, `POINT FAR* lpPoint`);
+OleActivate.TMP TEMPLATE=OleActivateCOMMENT=Opens an object for an operationMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleActivate(<-CUR>`LPOLEOBJECT lpObject`, `UINT verb`, `BOOL fShow`, `BOOL fTakeFocus`, `HWND hwnd`, `const RECT FAR* lprcBound`);
+OleBlockServer.TMP TEMPLATE=OleBlockServerCOMMENT=Requests server be queued until it calls OleUnblockServerMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleBlockServer(<-CUR>`LHSERVER lhSrvr`);
+OleClone.TMP TEMPLATE=OleCloneCOMMENT=Makes a copy of an objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleClone(<-CUR>`LPOLEOBJECT lpObject`, `LPOLECLIENT lpClient`, `LHCLIENTDOC lhClientDoc`, `LPCSTR lpszObjname`, `LPOLEOBJECT FAR* lplpObject`);
+OleClose.TMP TEMPLATE=OleCloseCOMMENT=Closes the specified open objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleClose(<-CUR>`LPOLEOBJECT lpObject`);
+OleCopyFromLink.TMP TEMPLATE=OleCopyFromLinkCOMMENT=Makes an embedded copy of a linked objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleCopyFromLink(<-CUR>`LPOLEOBJECT lpObject`, `LPCSTR lpszProtocol`, `LPOLECLIENT lpClient`, `LHCLIENTDOC lhClientDoc`, `LPCSTR lpszObjname`, `LPOLEOBJECT FAR* lplpObject`);
+OleCopyToClipboard.TMP TEMPLATE=OleCopyToClipboardCOMMENT=Puts the specified object on the clipboardMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleCopyToClipboard(<-CUR>`LPOLEOBJECT lpObject`);
+OleCreate.TMP TEMPLATE=OleCreateCOMMENT=Creates an embedded objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleCreate(<-CUR>`LPCSTR lpszProtocol`, `LPOLECLIENT lpClient`, `LPCSTR lpszClass`, `LHCLIENTDOC lhClientDOc`, `LPCSTR lpszObjname`, `LPOLEOBJECT FAR* lplpObject`, `OLEOPT_RENDER renderopt`, `OLECLIPFORMAT cfFormat`);
+OleCreateFromClip.TMP TEMPLATE=OleCreateFromClipCOMMENT=Creates an object from the clipboardMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleCreateFromClip(<-CUR>`LPCSTR lpszProtocol`, `LPOLECLIENT lpClient`, `LHCLIENTDOC lhClientDoc`, `LPCSTR lpszObjname`, `LPOLEOBJECT FAR* lplpObject`, `OLEOPT_RENDER renderopt`, `OLECLIPFORMAT cfFormat`);
+OleCreateFromFile.TMP TEMPLATE=OleCreateFromFileCOMMENT=Creates an embedded object from a fileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleCreateFromFile(<-CUR>`LPCSTR lpszProtocol`, `LPOLECLIENT lpClient`, `LPCSTR lpszClass`, `LPCSTR lpszFile`, `LHCLIENTDOC lhClientDoc`, `LPCSTR lpszObjname`, `LPOLEOBJECT FAR* lplpObject`, `OLEOPT_RENDER renderopt`, `OLECLIPFORMAT cfFormat`);
+OleCreateFromTemplate.TMP TEMPLATE=OleCreateFromTemplateCOMMENT=Creates an object using another object as templateMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleCreateFromTemplate(<-CUR>`LPCSTR lpszProtocol`, `LPOLECLIENT lpClient`, `LPCSTR lpszTemplate`, `LHCLIENTDOC lhClientDoc`, `LPCSTR lpszObjname`, `LPOLEOBJECT FAR* lplpObject`, `OLEOPT_RENDER renderopt`, `OLECLIPFORMAT cfFormat`);
+OleCreateInvisible.TMP TEMPLATE=OleCreateInvisibleCOMMENT=Creates object without displaying the server applicationMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleCreateInvisible(<-CUR>`LPCSTR lpszProtocol`, `LPOLECLIENT lpClient`, `LPCSTR lpszClass`, `LHCLIENTDOC lhClientDoc`, `LPCSTR lpszObjname`, `LPOLEOBJECT FAR* lplpObject`, `OLEOPT_RENDER renderopt`, `OLECLIPFORMAT cfFormat`, `BOOL fActivate`);
+OleCreateLinkFromClip.TMP TEMPLATE=OleCreateLinkFromClipCOMMENT=Creates a link to an object from the clipboardMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleCreateLinkFromClip(<-CUR>`LPCSTR lpszProtocol`, `LPOLECLIENT lpClient`, `LHCLIENTDOC lhClientDoc`, `LPCSTR lpszObjname`, `LPOLEOBJECT FAR* lplpObject`, `OLEOPT_RENDER renderopt`, `OLECLIPFORMAT cfFromat`);
+OleCreateLinkFromFile.TMP TEMPLATE=OleCreateLinkFromFileCOMMENT=Creates linked object from a file that contains an objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleCreateLinkFromFile(<-CUR>`LPCSTR lpszProtocol`, `LPOLECLIENT lpClient`, `LPCSTR lpszClass`, `LPCSTR lpszFile`, `LPCSTR lpszItem`, `LHCLIENTDOC lhClientDoc`, `LPCSTR lpszObjname`, `LPOLEOBJECT FAR* lplpObject`, `OLEOPT_RENDER renderopt`, `OLECLIPFORMAT cfFormat`);
+OleDelete.TMP TEMPLATE=OleDeleteCOMMENT=Deletes object and frees associated memoryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleDelete(<-CUR>`LPOLEOBJECT lpObject`);
+OleDraw.TMP TEMPLATE=OleDrawCOMMENT=Draws the specified object into a bounding rectangleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleDraw(<-CUR>`LPOLEOBJECT lpObject`, `HDC hdc`, `const RECT FAR* lprcBounds`, `const RECT FAR* lprcBounds`, `HDC hdcFormat`);
+OleEnumFormats.TMP TEMPLATE=OleEnumFormatsCOMMENT=Enumerates the data formats that describe an objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleEnumFormats(<-CUR>`LPOLEOBJECT lpObject`, `OLECLIPFORMAT cfFormat`);
+OleEnumObjects.TMP TEMPLATE=OleEnumObjectsCOMMENT=Enumerates the objects in a specified documentMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleEnumObjects(<-CUR>`LHCLIENTDOC lhDoc`, `LPOLEOBJECT FAR* lplpObject`);
+OleEqual.TMP TEMPLATE=OleEqualCOMMENT=Compares two objects for equalityMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleEqual(<-CUR>`LPOLEOBJECT lpObject1`, `LPOLEOBJECT lpObject2`);
+OleExecute.TMP TEMPLATE=OleExecuteCOMMENT=Sends DDE execute commands to the serverMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleExecute(<-CUR>`LPOLEOBJECT lpObject`, `HGLOBAL hglbCmds`, `UINT reserved`);
+OleGetData.TMP TEMPLATE=OleGetDataCOMMENT=Retreives the data in the requested format from the objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleGetData(<-CUR>`LPOLEOBJECT lpObject`, `OLECLIPFORMAT cfFormat`, `HANDLE FAR* lphData`);
+OleGetLinkUpdateOptions.TMP TEMPLATE=OleGetLinkUpdateOptionCOMMENT=Retreives the link update options for the objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleGetLinkUpdateOptions(<-CUR>`LPOLEOBJECT lpObject`, `OLEOPT_UPDATE FAR* lpUpdateOpt`);
+OlelsDcMeta.TMP TEMPLATE=OlelsDcMetaCOMMENT=Determines if device context is metafile device contextMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OlelsDcMeta(<-CUR>`HDC hdc`);
+OleLoadFromStream.TMP TEMPLATE=OleLoadFromStreamCOMMENT=Loads an object from the containing documentMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleLoadFromStream(<-CUR>`LPOLESTREAM lpStream`, `LPCSTR lpszProtocol`, `LPOLECLIENT lpClient`, `LHCLIENTDOC lhClientDoc`, `LPCSTR lpszObjname`, `LPOLEOBJECT FAR* lplpObject`);
+OleLockServer.TMP TEMPLATE=OleLockServerCOMMENT=Keeps an open application in memoryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleLockServer(<-CUR>`LPOLEOBJECT lpObject`, `LHSERVER FAR* lphServer`);
+OleObjectConvert.TMP TEMPLATE=OleObjectConvertCOMMENT=Creates a new object using an existing objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleObjectConvert(<-CUR>`LPOLEOBJECT lpObject`, `LPCSTR lpszProtocol`, `LPOLECLIENT lpClient`, `LHCLIENTDOC lhClientDoc`, `LPCSTR lpszObjname`, `LPOLEOBJECT FAR* lplpObject`);
+OleQueryBounds.TMP TEMPLATE=OleQueryBoundsCOMMENT=Retreives the extents of the bounding rectangleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleQueryBounds(<-CUR>`LPOLEOBJECT lpObject`, `RECT FAR* lpBounds`);
+OleQueryClientVersion.TMP TEMPLATE=OleQueryClientVersionCOMMENT=Retreives the version number of the client libraryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleQueryClientVersion(void);<-CUR>
+OleQueryCreateFromClip.TMP TEMPLATE=OleQueryCreateFromClipCOMMENT=Checks if object on clipboard supports specified protocolMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleQueryCreateFromClip(<-CUR>`LPCSTR lpszProtocol`, `OLEOPT_RENDER renderopt`, `OLECLIPFORMAT cfFormat`);
+OleQueryLinkFromClip.TMP TEMPLATE=OleQueryLinkFromClipCOMMENT=Checks whether a client application can use the dataMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleQueryLinkFromClip(<-CUR>`LPCSTR lpszProtocol`, OLEOPT_RENDER renderopt`, `OLECLIPFORMAT cfFormat`);
+OleQueryName.TMP TEMPLATE=OleQueryNameCOMMENT=Retreives the name of the specified objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleQueryName(<-CUR>`LPOLEOBJECT lpObject`, `LPSTR lpszObject`, `UNIT FAR* lpwBuffSize`);
+OleQueryOpen.TMP TEMPLATE=OleQueryOpenCOMMENT=Checks whether the specified object is openMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleQueryOpen(<-CUR>`LPOLEOBJECT lpObject`);
+OleQueryOutOfDate.TMP TEMPLATE=OleQueryOutOfDateCOMMENT=Checks whether an object is out of dateMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleQueryOutOfDate(<-CUR>`LPOLEOBJECT lpObject`);
+OleQueryProtocol.TMP TEMPLATE=OleQueryProtocolCOMMENT=Checks whether an object supports a specified protocolMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleQueryProtocol(<-CUR>`LPOLEOBJECT lpobj`, `LPCSTR lpszProtocol`);
+OleQueryReleaseError.TMP TEMPLATE=OleQueryReleaseErrorCOMMENT=Checks the error value for an asynchronous operationMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleQueryReleaseError(<-CUR>`LPOLEOBJECT lpobj`);
+OleQueryReleaseMethod.TMP TEMPLATE=OleQueryReleaseMethodCOMMENT=Finds the operation that finished for the objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleQueryReleaseMethod(<-CUR>`LPOLEOBJECT lpobj`);
+OleQueryReleaseStatus.TMP TEMPLATE=OleQueryReleaseStatusCOMMENT=Determines if an operation has finished for an objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleQueryReleaseStatus(<-CUR>`LPOLEOBJECT lpobj`);
+OleQueryServerVersion.TMP TEMPLATE=OleQueryServerVersionCOMMENT=Retreives the version number of the server libraryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleQueryServerVersion(void);<-CUR>
+OleQuerySize.TMP TEMPLATE=OleQuerySizeCOMMENT=Retreives the size of the specified objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleQuerySize(<-CUR>`LPOLEOBJECT lpObject`, `DWORD FAR* pdwSize`);
+OleQueryType.TMP TEMPLATE=OleQueryTypeCOMMENT=Determines is object is embedded, linked, or staticMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleQueryType(<-CUR>`LPOLEOBJECT lpObject`, `LONG FAR* lpType`);
+OleReconnect.TMP TEMPLATE=OleReconnectCOMMENT=Reestablishes a link to an open linked objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleReconnect(<-CUR>`LPOLEOBJECT lpObject`);
+OleRegisterClientDoc.TMP TEMPLATE=OleRegisterClientDocCOMMENT=Registers an open document and returns a handleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleRegisterClientDoc(<-CUR>`LPCSTR lpszClass`, `LPCSTR lpszDoc`, `LONG reserved`, `LHCLIENTDOC FAR* lplhDoc`);
+OleRegisterServer.TMP TEMPLATE=OleRegisterServerCOMMENT=Registers the server, class name and instanceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleRegisterServer(<-CUR>`LPCSTR lpszClass`, `LPOLESERVER lpsrvr`, `LHSERVER FAR* lplhserver`, `HINSTANCE hinst`, `OLE_SERVER_USE srvruse`);
+OleRegisterServerDoc.TMP TEMPLATE=OleRegisterServerDocCOMMENT=Registers document with the server libraryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=0EOL=0NOSHOW=0HCTX=
+OleRegisterServerDoc(<-CUR>`LHSERVER lhsrvr`, `LPCSTR lpszDocName`, `LPOLESERVERDOC lpdoc`, `LHSERVERDOC FAR* lplhdoc`);
+OleRelease.TMP TEMPLATE=OleReleaseCOMMENT=Relases memory and closes objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleRelease(<-CUR>`LPOLEOBJECT lpObject`);
+OleRename.TMP TEMPLATE=OleRenameCOMMENT=Renames an objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleRename(<-CUR>`LPOLEOBJECT lpObject`, `LPCSTR lpszNewname`);
+OleRenameClientDoc.TMP TEMPLATE=OleRenameClientDocCOMMENT=Informs client that object has been renamedMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleRenameClientDoc(<-CUR>`LHCLIENTDOC lhClientDoc`, `LPCSTR lpszNewDocname`);
+OleRenameServerDoc.TMP TEMPLATE=OleRenameServerDocCOMMENT=Informs server library that a document has been renamedMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleRenameServerDoc(<-CUR>`LHSERVERDOC lhDoc`, `LPCSTR lpszDocName`);
+OleRequestData.TMP TEMPLATE=OleRequestDataCOMMENT=Requests the library to retreive data from a serverMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleRequestData(<-CUR>`LPOLEOBJECT lpObject`, `OLECLIPFORMAT cfFormat`);
+OleRevertClientDoc.TMP TEMPLATE=OleRevertClientDocCOMMENT=Informs the library that a document has been restoredMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleRevertClientDoc(<-CUR>`LHCLIENTDOC lhClientDoc`);
+OleRevertServerDoc.TMP TEMPLATE=OleRevertServerDocCOMMENT=Informs server library that server has restored documentMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleRevertServerDoc(<-CUR>`LHSERVERDOC lhDoc`);
+OleRevokeClientDoc.TMP TEMPLATE=OleRevokeClientDocCOMMENT=Informs client library that document is no longer openMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleRevokeClientDoc(<-CUR>`LHCLIENTDOC lhClientDoc`);
+OleRevokeObject.TMP TEMPLATE=OleRevokeObjectCOMMENT=Revokes access to an objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleRevokeObject(<-CUR>`LPOLECLIENT lpClient`);
+OleRevokeServer.TMP TEMPLATE=OleRevokeServerCOMMENT=Closes any registerd documentsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleRevokeServer(<-CUR>`LHSERVER lhdoc`);
+OleRevokeServerDoc.TMP TEMPLATE=OleRevokeServerDocCOMMENT=Revokes the specified documentMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleRevokeServerDoc(<-CUR>`LHSERVERDOC lhdoc`);
+OleSavedClientDoc.TMP TEMPLATE=OleSavedClientDocCOMMENT=Informs client that document has been savedMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleSavedClientDoc(<-CUR>`LHCLIENTDOC lhClientDoc`);
+OleSavedServerDoc.TMP TEMPLATE=OleSavedServerDocCOMMENT=Informs server library that document has been savedMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleSavedServerDoc(<-CUR>`LHSERVERDOC lhDoc`);
+OleSaveToStream.TMP TEMPLATE=OleSaveToStreamCOMMENT=Saves an object to a streamMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleSaveToStream(<-CUR>`LPOLEOBJECT lpObject`, `LPOLESTREAM lpStream`);
+OleSetBounds.TMP TEMPLATE=OleSetBoundsCOMMENT=Sets coordinates of the bounding rectangle for the objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleSetBounds(<-CUR>`LPOLEOBJECT lpObject`, `RECT FAR* lprcBound`);
+OleSetColorScheme.TMP TEMPLATE=OleSetColorSchemeCOMMENT=Specifies the client recommended paletteMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleSetColorScheme(<-CUR>`LPOLEOBJECT lpObject`, `const LOGPALETTE FAR* lpPallete`);
+OleSetData.TMP TEMPLATE=OleSetDataCOMMENT=Sends a format of data to the specified serverMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleSetData(<-CUR>`LPOLEOBJECT lpObject`, `OLECLIPFORMAT cfFormat`, `HANDLE hData`);
+OleSetHostNames.TMP TEMPLATE=OleSetHostNamesCOMMENT=Specifies the names of the client app and specified objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleSetHostNames(<-CUR>`LPOLEOBJECT lpObject`, `LPCSTR lpszClient`, `LPCSTR lpszClientObj`);
+OleSetLinkUpdateOptions.TMP TEMPLATE=OleSetLinkUpdateOptionCOMMENT=Sets the link update options for the objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleSetLinkUpdateOptions(<-CUR>`LPOLEOBJECT lpObject`, `OLEOPT_UPDATE UpdateOpt`);
+OleSetTargetDevice.TMP TEMPLATE=OleSetTargetDeviceCOMMENT=Specifies the target output device for an objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleSetTargetDevice(<-CUR>`LPOLEOBJECT lpObject`, `HGLOBAL hotd`);
+OleUnblockServer.TMP TEMPLATE=OleUnblockServerCOMMENT=Processes a request from a queue created by OleBlockServerMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleUnblockServer(<-CUR>`LHSERVER lhSrvr`, `BOOL FAR* lpfRequest`);
+OleUnlockServer.TMP TEMPLATE=OleUnlockServerCOMMENT=Unlocks a server that was locked by OleLockServerMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleUnlockServer(<-CUR>`LHSERVER lhSrvr`);
+OleUpdate.TMP TEMPLATE=OleUpdateCOMMENT=Updates the specified objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OleUpdate(<-CUR>`LPOLEOBJECT lpObject`);
+OpenClipboard.TMP TEMPLATE=OpenClipboardCOMMENT=Opens the clipboard.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+OpenClipboard(<-CUR>`HWND hwnd`);
+OpenComm.TMP TEMPLATE=OpenCommCOMMENT=Opens a communications device.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+OpenComm(<-CUR>`LPCSTR lpszDevControl`, `UINT cbInQueue`, `UINT cbOutQueue`);
+OpenDriver.TMP TEMPLATE=OpenDriverCOMMENT=Performs necessary initializations operations for driversMINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+OpenDriver(<-CUR>`LPCSTR szDriverName`, `LPCSTR szSectionName`, `LPARAM lParam`);
+OpenFile.TMP TEMPLATE=OpenFileCOMMENT=Creates, opens, reopens, or deletes a file.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+OpenFile(<-CUR>`LPCSTR lpszFileName`, `OFSTRUCT FAR* lpOpenBuff`, `UINT fuMode`);
+OpenIcon.TMP TEMPLATE=OpenIconCOMMENT=Activates and displays a minimized window.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+OpenIcon(<-CUR>`HWND hwnd`);
+OpenSound.TMP TEMPLATE=OpenSoundCOMMENT=This function is obsolete.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+OpenSound(void);
+OutputDebugString.TMP TEMPLATE=OutputDebugStringCOMMENT=Displays the specified character string on debug terminalMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+OutputDebugString(<-CUR>`LPCSTR lpszOutputString`);
+PaintRgn.TMP TEMPLATE=PaintRgnCOMMENT=Fills a region using the current brushMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+PaintRgn(<-CUR>`HDC hdc`, `HRGN hrgn`);
+PatBlt.TMP TEMPLATE=PatBltCOMMENT=Creates a bit pattern on the specified device.MINMATCH=6EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+PatBlt(<-CUR>`HDC hdc`, `int nLeftREct`, `int nTopRect`, `int nwidth`, `int nheight`, `DWORD fdwRop`);
+PeekMessage.TMP TEMPLATE=PeekMessageCOMMENT=Checks the app's queue for a messageMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+PeekMessage(<-CUR>`MSG FAR* lpmsg`, `HWND hwnd`, `UINT uFilterFirst`, `UINT uFilterLast`, `UINT fuRemove`);
+Pie.TMP TEMPLATE=PieCOMMENT=Draws a pie shaped wedgeMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+Pie(<-CUR>`int nLeftRec`, `int nTopRec`, `int nRightRec`, `int nBottomRec`, `int nxStartArc`, `int nyStartArc`, `int nxEndArc`, `int nyEndArc`);
+PlayMetaFile.TMP TEMPLATE=PlayMetaFileCOMMENT=Plays contensts of specified metafile on the given device.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+PlayMetaFile(<-CUR>`HDC hdc`, `HMETAFILE hmf`);
+PlayMetaFileRecord.TMP TEMPLATE=PlayMetaFileRecordCOMMENT=Plays metafile by executing GDI funct contained in recordMINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+PlayMetaFileRecord(<-CUR>`HDC hdc`, `HANDLETABLE FAR* lpht`, `METARECORD FAR* lpmr`, `UINT cHandles`);
+Polygon.TMP TEMPLATE=PolygonCOMMENT=Draws poligon of two or more points connected by lines.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+Polygon(<-CUR>`HDC hdc`, `const POINT FAR* lppt`, `int cPoints`);
+Polyline.TMP TEMPLATE=PolylineCOMMENT=Draws a set of line segmentsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+Polyline(<-CUR>`HDC hdc`, `const POINT FAR* lppt`, `int cPoints`);
+PolyPolygon.TMP TEMPLATE=PolyPolygonCOMMENT=Creates two or more polygons that are filledMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+PolyPolygon(<-CUR>`HDC hdc`, `const POINT FAR* lppt`, `int FAR* lpnPolyCounts`, `int cPolygons`);
+PostAppMessage.TMP TEMPLATE=PostAppMessageCOMMENT=Places a message in the message queue of given appMINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+PostAppMessage(<-CUR>`HTASK htask`, `UINT uMsg`, `WPARAM wParam`, `LPARAM lParam`);
+PostMessage.TMP TEMPLATE=PostMessageCOMMENT=Places message in a window's message queue.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+PostMessage(<-CUR>`HWND hwnd`, `UINT uMsg`, `WPARAM wParam`, `LPARAM lParam`);
+PostQuitMessage.TMP TEMPLATE=PostQuitMessageCOMMENT=Posts message to Windows that an app requests to quit.MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+PostQuitMessage(<-CUR>`int nExitCode`);
+PrestoChangoSelector.TMP TEMPLATE=PrestoChangoSelectorCOMMENT=Generates code selector that corresponds to data selectorMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+PrestoChangoSelector(<-CUR>`UINT uSourceSelector`, `UINT uDestSelector`);
+PrintDlg.TMP TEMPLATE=PrintDlgCOMMENT=Displays a print box or a print setup boxMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+PrintDlg(<-CUR>`PRINTDLG FAR* lppd`);
+ProfClear.TMP TEMPLATE=ProfClearCOMMENT=Discards all MS windows profiler samplesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ProfClear(void);<-CUR>
+ProfFinish.TMP TEMPLATE=ProfFinishCOMMENT=Stops MS windows profiler samplingMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ProfFinish(void);<-CUR>
+ProfFlush.TMP TEMPLATE=ProfFlushCOMMENT=Flushes the MS Windows Profiler sampling buffer to disk.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ProfFlush(void);
+ProfInsChk.TMP TEMPLATE=ProfInsChkCOMMENT=Determines if MS Windows Profiler is installed.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ProfInsChk(void);
+ProfSampRate.TMP TEMPLATE=ProfSampRateCOMMENT=Sets the MS Windows Profiler code-sampling rate.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ProfSampRate(<-CUR>`int nRate286`,`int nRate386`);
+ProfStart.TMP TEMPLATE=ProfStartCOMMENT=Starts MS windows profiler samplingMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ProfStart(void);<-CUR>
+ProfStop.TMP TEMPLATE=ProfStopCOMMENT=Stops MS Windows Profiler sampling.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ProfStop(void);
+PtInRect.TMP TEMPLATE=PtInRectCOMMENT=Determines if specified point llies within given rectangleMINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+PtInRect(<-CUR>`const RECT FAR* lprc`, `POINT pt`);
+PltnRegion.TMP TEMPLATE=PltnRegionCOMMENT=Determines whether specified point is in the given regionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+PltnRegion(<-CUR>`HRGN hrgn`, `int xPos`, `int yPos`);
+PtVisible.TMP TEMPLATE=PtVisibleCOMMENT=Determines if specified pint is withing clipping region.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+PtVisible(<-CUR>`HDC hdc`, `int nXPos`, `int nYPos`);
+QueryAbort.TMP TEMPLATE=QueryAbortCOMMENT=Calls AbortProc and queries if printing should stop.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+QueryAbort(<-CUR>`HDC hdc`, `int reversed`);
+QuerySendMessage.TMP TEMPLATE=QuerySendMessageCOMMENT=Determines if message sent originated from current task.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+QuerySendMessage(<-CUR>`HANDLE hreserved1`, `HANDLE hreserved2`, `HANDLE hreserved3`, `LPMSG lpMessage`);
+ReadComm.TMP TEMPLATE=ReadCommCOMMENT=Reads up to specified number of bytes from comm deviceMINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ReadComm(<-CUR>`int idComDev`, `void FAR* lpvBuf`, `int cbRead`);
+RealizePalette.TMP TEMPLATE=RealizePaletteCOMMENT=Maps palette entries from current paletter to sys palette.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+RealizePalette(<-CUR>`HDC hdc`);
+Rectangle.TMP TEMPLATE=RectangleCOMMENT=Draws rectangle using current pen.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+Rectangle(<-CUR>`HDC hdc`, `int nLeftRect`, `int nTopRect`, `int nRightRect`, `int nBottomRect`);
+RectInRegion.TMP TEMPLATE=RectInRegionCOMMENT=Determines if any part of rectangle is in given region.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+RectInRegion(<-CUR>`HRGN hrgn`, `const RECT FAR* lprc`);
+RectVisible.TMP TEMPLATE=RectVisibleCOMMENT=Determines if part of the rectangle within clipping regionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+RectVisible(<-CUR>`HDC hdc`, `const RECT FAR* lprc`);
+RedrawWindow.TMP TEMPLATE=RedrawWindowCOMMENT=Updates rectangle or region in window's client area.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+RedrawWindow(<-CUR>`HWND hwnd`, `const RECT FAR* lprcUpdate`, `HRGN hrgnUpdate`, `UINT fuRedraw`);
+RegCloseKey.TMP TEMPLATE=RegCloseKeyCOMMENT=Closes the specified keyMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+RegCloseKey(<-CUR>`LONG RegCloseKey`, `HKEY hkey`);
+RegCreateKey.TMP TEMPLATE=RegCreateKeyCOMMENT=Create the specified keyMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+RegCreateKey(<-CUR>`HKEY hkey`, `LPCSTR lpszSubKey`, `HKEY FAR* lphkResult`);
+RegDeleteKey.TMP TEMPLATE=RegDeleteKeyCOMMENT=Deletes the specified keyMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+RegDeleteKey(<-CUR>`HKEY hkey`, `LPCSTR lpszSubKey`);
+RegEnumKey.TMP TEMPLATE=RegEnumKeyCOMMENT=Enumerates the subkeys of a specified keyMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+RegEnumKey(<-CUR>`HKEY hkey`, `DWORD iSubkey`, `LPSTR lpszBuffer`, `DWORD cbBuffer`);
+RegisterClass.TMP TEMPLATE=RegisterClassCOMMENT=Register a window class for subswquent use.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+RegisterClass(<-CUR>`const WNDCLASS FAR* lpwc`);
+RegisterClipboardFormat.TMP TEMPLATE=RegisterClipboardFormatCOMMENT=Register a new clipboard format.MINMATCH=23EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+RegisterClipboardFormat(<-CUR>`LPCSTR lpszFormatName`);
+RegisterWindowMessage.TMP TEMPLATE=RegisterWindowMessageCOMMENT=Defines new window message that will be unique.MINMATCH=21EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+RegisterWindowMessage(<-CUR>`LPCSTR lpsz`);
+RegOpenKey.TMP TEMPLATE=RegOpenKeyCOMMENT=Opens the specified keyMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+RegOpenKey(<-CUR>`HKEY hkey`, `LPCSTR lpszSubKey`, `HKEY FAR* lphkResult`);
+RegQueryValue.TMP TEMPLATE=RegQueryValueCOMMENT=Retreive the text string associated with the specified keyMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+RegQueryValue(<-CUR>`HKEY hkey`, `LPCSTR lpszSubKey`, `LPSTR lpszValue`, `LONG FAR* lpcb`);
+RegSetValue.TMP TEMPLATE=RegSetValueCOMMENT=Associates a text string with a given valueMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+RegSetValue(<-CUR>`HKEY hkey`, `LPCSTR lpszSubKey`, `DWORD fdwType`, `LPCSTR lpszValue`, `DWORD cb`);
+ReleaseCapture.TMP TEMPLATE=ReleaseCaptureCOMMENT=Releases the mouse captureMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ReleaseCapture(void);<-CUR>
+ReleaseDC.TMP TEMPLATE=ReleaseDCCOMMENT=Releases the given device contentMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ReleaseDC(<-CUR>`HWND hwnd`, `HDC hdc`);
+RemoveFontResource.TMP TEMPLATE=RemoveFontResourceCOMMENT=Removes an added font resourceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+RemoveFontResource(<-CUR>`LPCSTR lpszFile`);
+RemoveMenu.TMP TEMPLATE=RemoveMenuCOMMENT=Removes an entry from the property listMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+RemoveMenu(<-CUR>`HMENU hmenu`, `UINT idItem`, `UINT fuFlags`);
+RemoveProp.TMP TEMPLATE=RemovePropCOMMENT=Removes an entry from property list of the given window.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+RemoveProp(<-CUR>`HWND hwnd`, `LPCSTR lpsz`);
+ReplaceText.TMP TEMPLATE=ReplaceTextCOMMENT=Creates a system defined modeless dialog boxMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ReplaceText(<-CUR>`FINDREPLACE FAR* lpfr`);
+ReplyMessage.TMP TEMPLATE=ReplyMessageCOMMENT=Used to reply to a message sent with SendMessage functionMINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ReplyMessage(<-CUR>`LRESULT lResult`);
+ResetDC.TMP TEMPLATE=ResetDCCOMMENT=Updates the given device contextMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ResetDC(<-CUR>`HDC hdc`, `const DEVMODE FAR* lpdm`);
+ResizePalette.TMP TEMPLATE=ResizePaletteCOMMENT=Changes the size of the given logical palette.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ResizePalette(<-CUR>`HPALETTE hpat`, `UINT cEntries`);
+RestoreDC.TMP TEMPLATE=RestoreDCCOMMENT=Restores the dvice context to a previous stateMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+RestoreDC(<-CUR>`HDC hdc`, `int nSavedDC`);
+RoundRec.TMP TEMPLATE=RoundRecCOMMENT=Draws a rectangle with rounded cornersMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+RoundRec(<-CUR>`HDC hdc`, `int nLeftRect`, `int nTopRect`, `int nRightRect`, `int nBottomRect`, `int nEllipseWidth`, `int nEllipseHeight`);
+SaveDC.TMP TEMPLATE=SaveDCCOMMENT=Saves current state of DC to a context stackMINMATCH=6EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SaveDC(<-CUR>`HDC hdc`);
+ScaleViewportExt.TMP TEMPLATE=ScaleViewportExtCOMMENT=Modifies viewport extents relative to the current valuesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ScaleViewportExt(<-CUR>`HDC hdc`, `int nXNum`, `int nXDenom`, `int nYNum`, `int nYDenom`);
+ScaleViewportExtEx.TMP TEMPLATE=ScaleViewportExtExCOMMENT=Modifies viewport extents relative to the current valuesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ScaleViewportExtEx(<-CUR>`HDC hdc`, int nXnum`, `intxdenom`, `int nYnum`, `int nYdenom`);
+ScaleWindowExt.TMP TEMPLATE=ScaleWindowExtCOMMENT=Modifies the window extents relative to current valuesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ScaleWindowExt(<-CUR>`HDC hdc`, `int nXNum`, `int nXDenom`, `int nYNum`, `int nYDenom`);
+ScaleWindowExtEx.TMP TEMPLATE=ScaleWindowExtExCOMMENT=Modifies the window extents relative to current valuesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ScaleWindowExtEx(<-CUR>`HDC hdc`, `int nXnum`, `int nXdenom`, `int nYnum`, `int nYdenom`, `SIZE FAR* lpSize`);
+ScreenToClient.TMP TEMPLATE=ScreenToClientCOMMENT=Converts screen coordinates to client coordinatesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ScreenToClient(<-CUR>`HWND hwnd`, `POINT FAR* lppt`);
+ScrollDC.TMP TEMPLATE=ScrollDCCOMMENT=Scrolls a rectangle of bits horizontally and verticallyMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ScrollDC(<-CUY>`HDC hdc`, `int dx`, `int dy`, `cont RECT FAR* lprcScroll`, `const RECT FAR* lprcClip`, `HRGN hrgnUpdate`, `RECT FAR* lprcUpdate`);
+ScrollWindow.TMP TEMPLATE=ScrollWindowCOMMENT=Scrolls the contents of a window's client area.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ScrollWindow(<-CUR>`HWND hwnd`, `int dx`, `int dy`, `const RECT FAR* lprcScroll`, `const RECT FAR* lprcClip`);
+ScrollWindowEx.TMP TEMPLATE=ScrollWindowExCOMMENT=Same as ScrollWindow with additional features.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ScrollWindowEx(<-CUR>`HWND hwnd`, `int dx`, `int dy`, `cost RECT FAR* lprcScroll`, `const RECT FAR* lprcClip`, `HRGN hrgnUpdate`, `RECT FAR* lprcUpdate`, `UINT fuScroll`);
+SelectClipRgn.TMP TEMPLATE=SelectClipRgnCOMMENT=Selects given region as current clipping region for DCMINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SelectClipRgn(<-CUR>`HDC hdc`, `HRGN hrgn`);
+SelectObject.TMP TEMPLATE=SelectObjectCOMMENT=Selects the object into the given device contextMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SelectObject(<-CUR>`HDC hdc`, `HGDIOBJ hgdiobj`);
+SelectPalette.TMP TEMPLATE=SelectPaletteCOMMENT=Selects the specified logical palette into given DCMINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SelectPalette(<-CUR>`HDC hdc`, `HPALETTE hpal`, `BOOL fPalBack`);
+SendDlgItemMessage.TMP TEMPLATE=SendDlgItemMessageCOMMENT=Sends a message to a control in a dialog box.MINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SendDlgItemMessage(<-CUR>`HWND hwndDlg`, `int idDlgItem`, `UINT uMsg`, `WPARAM wParam`, `LPARAM lParam`);
+SendDriverMessage.TMP TEMPLATE=SendDriverMessageCOMMENT=Sends the specified message to the given intallable driverMINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SendDriverMessage(<-CUR>`HDRVR hDriver`, `UINT message`, `LPARAM lParam1`, `LPARAM lParam2`);
+SendMessage.TMP TEMPLATE=SendMessageCOMMENT=Sends the message to the given windowMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SendMessage(<-CUR>`HWND hwnd`, `UINT uMsg`, `WPARAM wParam`, `LPARAM lParam`);
+SetAbortProc.TMP TEMPLATE=SetAbortProcCOMMENT=Sets app-defined proc that allows print job to be abortedMINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetAbortProc(<-CUR>`HDC hdc`, `ABORTPROC abrtprc`);
+SetActiveWindow.TMP TEMPLATE=SetActiveWindowCOMMENT=Makes the specified top-level window the active window.MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetActiveWindow(<-CUR>`HWN hwnd`);
+SetBitmapBits.TMP TEMPLATE=SetBitmapBitsCOMMENT=Sets the bits of the given bitmap, to specified bit valuesMINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetBitmapBits(<-CUR>`HBITMAP hbmp`, `DWORD cBits`, `const void FAR* lpvBits`);
+SetBitmapDimension.TMP TEMPLATE=SetBitmapDimensionCOMMENT=Assigns the width and height to a bitmap.MINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetBitmapDimension(<-CUR>`HBITMAP hbmp`, `int nWidth`, `int nHeight`);
+SetBitmapDimensionEx.TMP TEMPLATE=SetBitmapDimensionExCOMMENT=Assigns the preferred size to a bitmap.MINMATCH=20EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetBitmapDimensionEx(<-CUR>`HBITMAP hbm`, `int nX`, `int nY`, `SIZE FAR* lpSize`);
+SetBkColor.TMP TEMPLATE=SetBkColorCOMMENT=Sets the current background color to the specified color.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetBkColor(<-CUR>`HDC hdc`, `COLORREF clrref`);
+SetBkMode.TMP TEMPLATE=SetBkModeCOMMENT=Sets the specified background mode.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetBkMode(<-CUR>`HDC hdc`, `int fnBkMode`);
+SetBoundsRect.TMP TEMPLATE=SetBoundsRectCOMMENT=Controls accumulation of bounding-rectangle info for DCMINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetBoundsRect(<-CUR>`HDC hDC`, `const RECT FAR* lprcBounds`, `UINT flags`);
+SetBrushOrg.TMP TEMPLATE=SetBrushOrgCOMMENT=Specifies origin that GDI will assign to next brush.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetBrushOrg(<-CUR>`HDC hdc`, `int nXOrg`, `int nYOrg`);
+SetCapture.TMP TEMPLATE=SetCaptureCOMMENT=Sets the mouse capture to the specified window.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetCapture(<-CUR>`HWND hwnd`);
+SetCaretBlinkTime.TMP TEMPLATE=SetCaretBlinkTimeCOMMENT=Sets the caret blink rate in millisecondsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetCaretBlinkTime(<-CUR>`UINT uMSeconds`);
+SetCaretPos.TMP TEMPLATE=SetCaretPosCOMMENT=Sets the position of the caret.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetCaretPos(<-CUR>`int x`, `int y`);
+SetClassLong.TMP TEMPLATE=SetClassLongCOMMENT=Sets a long value at the offset into extra class memoryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetClassLong(<-CUR>`HWND hwnd`, `int nIndex`, `LONG nVal`);
+SetClassWord.TMP TEMPLATE=SetClassWordCOMMENT=Sets a word value at the specified offsetMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetClassWord(<-CUR>`HWND hwnd`, `int nIndex`, `WORD wNewWord`);
+SetClipboardData.TMP TEMPLATE=SetClipboardDataCOMMENT=Sets the data in the clipboard.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetClipboardData(<-CUR>`UINT uFormat`, `HANDLE hData`);
+SetClipboardViewer.TMP TEMPLATE=SetClipboardViewerCOMMENT=Adds window to chain that will be notified of changes .MINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetClipboardViewer(<-CUR>`HWND hwnd`);
+SetCommBreak.TMP TEMPLATE=SetCommBreakCOMMENT=Suspends character and puts comm device in break stateMINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetCommBreak(<-CUR>`int idComDev`);
+SetCommEventMask.TMP TEMPLATE=SetCommEventMaskCOMMENT=Enables events in the event word of comm device.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetCommEventMask(<-CUR>`in idComDev`, `UINT fuEvtMask`);
+SetCommState.TMP TEMPLATE=SetCommStateCOMMENT=Sets a comm device to state specified by dev control blockMINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetCommState(<-CUR>`const DCB FAR* lpdcb`);
+SetCursor.TMP TEMPLATE=SetCursorCOMMENT=Changes the given cursor.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetCursor(<-CUR>`HCURSOR hcur`);
+SetCursorPos.TMP TEMPLATE=SetCursorPosCOMMENT=Sets the position, in screen coords, of the cursor.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetCursorPos(<-CUR>`int x`, `int y`);
+SetDIBits.TMP TEMPLATE=SetDIBitsCOMMENT=Sets the bits of a bitmap to values given in DIB specs.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetDIBits(<-CUR>`HDC hdc`, `HBITMAP hbmp`, `UINT uStartScan`, `UINT cScanLines`, `const void FAR* lpvBits`, `BITMAPINFO FAR* lpbmi`, `UINT fuColorUse`);
+SetDIBitsToDevice.TMP TEMPLATE=SetDIBitsToDeviceCOMMENT=Sets bits from a DIB directly on a device surface.MINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetDIBitsToDevice(<-CUR>`HDC hdc`, `int XDest`, `int YDest`, `int cx`, `int cy`, `int XSrc`, `int YScr`, `UINT uStartScan`, `UINT cScanLines`, `void FAR lpvBits`, `BITMAPINFO FAR* lpbmi`, `UINT fuColorUse`);
+SetDlgItemInt.TMP TEMPLATE=SetDlgItemIntCOMMENT=Sets text of control in dialog box to string of int value.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetDlgItemInt(<-CUR>`HWND hwnd`, `int idControl`, `UINT uValue`, `BOOL fSigned`);
+SetDlgItemText.TMP TEMPLATE=SetDlgItemTextCOMMENT=Sets the title or test of a control in  a dialog box.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetDlgItemText(<-CUR>`HWND hwnd`, `int idControl`, `LPCSTR lpsz`);
+SetDoubleClickTime.TMP TEMPLATE=SetDoubleClickTimeCOMMENT=Sets the double click time for the mouseMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetDoubleClickTime(<-CUR>`UINT uInterval`);
+SetEnvironment.TMP TEMPLATE=SetEnvironmentCOMMENT=Copies contents of buffer into environmentMINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetEnvironment(<-CUR>`LPCSTR lpszPort`, `const void FAR* lpvEnviron`, `UINT cbMaxCopy`);
+SetErrorMode.TMP TEMPLATE=SetErrorModeCOMMENT=Lets Windows handles DOS interrupt 24h  or calling app.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetErrorMode(<-CUR>`UINT fuErrorMode`);
+SetFocus.TMP TEMPLATE=SetFocusCOMMENT=Sets input focus to the given window.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetFocus(<-CUR>`HWND hwnd`);
+SetHandleCount.TMP TEMPLATE=SetHandleCountCOMMENT=Changes the number of file handles available to a task.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetHandleCount(<-CUR>`UINT cHandles`);
+SetKeyboardState.TMP TEMPLATE=SetKeyboardStateCOMMENT=Copies a 256-byte array of keyboard key statusMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetKeyboardState(<-CUR>`BYTE FAR* lpbKeyState`);
+SetMapMode.TMP TEMPLATE=SetMapModeCOMMENT=Sets the mapping mode of the given device context.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetMapMode(<-CUR>`HDC hdc`, `int fnMapMode`);
+SetMapperFlags.TMP TEMPLATE=SetMapperFlagsCOMMENT=Changes method used by font mapper.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetMapperFlags(<-CUR>`HDC hdc`, `DWORD fdwMatch`);
+SetMenu.TMP TEMPLATE=SetMenuCOMMENT=Sets the given window's menu to the specified menuMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetMenu(<-CUR>`HWND hwnd`, `HMENU hmenu`);
+SetMenuItemBitmaps.TMP TEMPLATE=SetMenuItemBitmapsCOMMENT=Associates the given bitmaps with a menu item.MINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetMenuItemBitmaps(<-CUR>`HMENU hmenu`, `UINT idItem`, `UINT fuFlags`, `HBITMAP hbmUnchecked`, `HBITMAP hbmChecked`);
+SetMessageQueue.TMP TEMPLATE=SetMessageQueueCOMMENT=Creates a new message queue.MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetMessageQueue(<-CUR>`int cMsg`);
+SetMetaFileBits.TMP TEMPLATE=SetMetaFileBitsCOMMENT=Creates a memory meta file from given memory objectMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetMetaFileBits(<-CUR>`HMETAFILE hmf`);
+SetMetaFileBitsBetter.TMP TEMPLATE=SetMetaFileBitsBetterCOMMENT=Creates memory metafile from data in global-mem obj.MINMATCH=21EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetMetaFileBitsBetter(<-CUR>`HGLOBAL hmf`);
+SetPaletteEntries.TMP TEMPLATE=SetPaletteEntriesCOMMENT=Sets RGB color values & flags in range of logical palette.MINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetPaletteEntries(<-CUR>`HPALETTE hpal`, `UINT iStart`, `UINT cEntries`, `const PALETTEENTRY FAR* lppe`);
+SetParent.TMP TEMPLATE=SetParentCOMMENT=Changes the parent window of the given child windowMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetParent(<-CUR>`HWND hwndChild`, `HWND hwndNewParent`);
+SetPixel.TMP TEMPLATE=SetPixelCOMMENT=Sets pixel at specified coords to closest given color.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetPixel(<-CUR>`HDC hdc`, `int nXPos`, `int nYPos`, `COLORREF clrref`);
+SetPolyFillMode.TMP TEMPLATE=SetPolyFillModeCOMMENT=Sets the specified polygon-filling mode.MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetPolyFillMode(<-CUR>`HDC hdc`, `int fnMode`);
+SetProp.TMP TEMPLATE=SetPropCOMMENT=Adds or changes entry in the property list of window.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetProp(<-CUR>`HWND hwnd`, `LPCSTR lpsz`, `HANDLE hData`);
+SetRect.TMP TEMPLATE=SetRectCOMMENT=Sets rectangle coordinates.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetRect(<-CUR>`RECT FAR* lprc`, `int nLeft`, `int nTop`, `int nRight`, `int nBottom`);
+SetRectEmpty.TMP TEMPLATE=SetRectEmptyCOMMENT=Creates an empty rectangleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetRectEmpty(<-CUR>`RECT FAR* lprc`);
+SetRectRgn.TMP TEMPLATE=SetRectRgnCOMMENT=Changes region into rect region with coordinates.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetRectRgn(<-CUR>`HRGN hrgn`, `int nLeftRect`, `int nTopRect`, `int nRightRect`, `int nBottomRect`);
+SetResourceHandler.TMP TEMPLATE=SetResourceHandlerCOMMENT=Installs a callback function that loads resources.MINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetResourceHandler(<-CUR>`HINSTANCE hinst`, `LPCSTR lpszType`, `RSRCHDLRPROC lpLoadProc`);
+SetROP2.TMP TEMPLATE=SetROP2COMMENT=Sets the current drawing mode.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetROP2(<-CUR>`HDC hdc`, `int fnDrawMode`);
+SetScrollPos.TMP TEMPLATE=SetScrollPosCOMMENT=Sets the position of a scroll box.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetScrollPos(<-CUR>`HWND hwnd`, `int fnBar`, `int nPos`, `BOOL fRepaint`);
+SetScrollRange.TMP TEMPLATE=SetScrollRangeCOMMENT=Sets min and max position values for scroll bar.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetScrollRange(<-CUR>`HWND hwnd`, `int fnBar`, `int nMin`, `int nMax`, `BOOL fRedraw`);
+SetSelectorBase.TMP TEMPLATE=SetSelectorBaseCOMMENT=Sets the base and limit of a selectorMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetSelectorBase(<-CUR>`UINT selector`, `DWORD dwBase`);
+SetSelectorLimit.TMP TEMPLATE=SetSelectorLimitCOMMENT=Sets the limit of the selectorMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetSelectorLimit(<-CUR>`UINT selector`, `DWORD dwBase`);
+SetSoundNoise.TMP TEMPLATE=SetSoundNoiseCOMMENT=It is obsolete. Use MS Windows Multimedia functions.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetSoundNoise(<-CUR>`int fnSource`, `int nDuration`);
+SetStretchBltMode.TMP TEMPLATE=SetStretchBltModeCOMMENT=Sets the bitmap-stetching mode.MINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetStretchBltMode(<-CUR>`HDC hdc`, `int fnSterchMode`);
+SetSwapAreaSize.TMP TEMPLATE=SetSwapAreaSizeCOMMENT=Sets amt of memory that app uses for code segments.MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetSwapAreaSize(<-CUR>`UINT cCodeParagraphs`);
+SetSysColors.TMP TEMPLATE=SetSysColorsCOMMENT=Sets the system colors for one or more display elementsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetSysColors(<-CUR>`int cDspElements`, `const int FAR* lpnDspElements`, `const COLORREF FAR* lpdwRgbValues`);
+SetSysModalWindow.TMP TEMPLATE=SetSysModalWindowCOMMENT=Makes the given window the system modal windowMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetSysModalWindow(<-CUR>`HWND hwnd`);
+SetSystemPaletteUse.TMP TEMPLATE=SetSystemPaletteUseCOMMENT=Sets the use of static colors in the system paletteMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetSystemPaletteUse(<-CUR>`HDC hdc`, `UINT fuStatic`);
+SetTextAlign.TMP TEMPLATE=SetTextAlignCOMMENT=Sets text-alignment flags for device context.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetTextAlign(<-CUR>`HDC hdc`, `UINT fuAlign`);
+SetTextCharacterExtra.TMP TEMPLATE=SetTextCharacterExtraCOMMENT=Sets the amount of intercharacter spacing.MINMATCH=21EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetTextCharacterExtra(<-CUR>`HDC hdc`, `int nExtraSpace`);
+SetTextColor.TMP TEMPLATE=SetTextColorCOMMENT=Sets the text color to the specified color.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetTextColor(<-CUR>`HDC hdc`, `COLORREF clrref`);
+SetTextJustification.TMP TEMPLATE=SetTextJustificationCOMMENT=Adds space to the break characters in a string.MINMATCH=20EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetTextJustification(<-CUR>`HDC hdc`, `int nExtraSpace`, `int cBreakChars`);
+SetTimer.TMP TEMPLATE=SetTimerCOMMENT=Installs a system timer.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetTimer(<-CUR>`HWND hwnd`, `UINT idTimer`, `UINT uTimeout`, `TIMERPROC tmprc`);
+SetViewportExt.TMP TEMPLATE=SetViewportExtCOMMENT=Sets x and y extents of viewport of device context.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetViewportExt(<-CUR>`HDC hdc`, `int nXExtent`, `int nYExtent`);
+SetViewportExtEx.TMP TEMPLATE=SetViewportExtExCOMMENT=Sets x and y extents of viewport of device context.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetViewportExtEx(<-CUR>`HDC hdc`, `int nX`, `int nY`, `SIZE FAR* lpSize`);
+SetViewportOrg.TMP TEMPLATE=SetViewportOrgCOMMENT=Sets viewport origin of the specified device context.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetViewportOrg(<-CUR>`HDC hdc`, `int nXOrigin`, `int nYOrigin`);
+SetViewportOrgEx.TMP TEMPLATE=SetViewportOrgExCOMMENT=Sets viewport origin fo the specified device context.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetViewportOrgEx(<-CUR>`HDC hdc`, `int nX`, `int nY`, `POINT FAR* lpPoint`);
+SetVoiceAccent.TMP TEMPLATE=SetVoiceAccentCOMMENT=This is obsolete. Use Multimedia audio functions.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetVoiceAccent(<-CUR>`int nVoice`, `int nTempo`, `int nVolume`, `int fnMode`, `int nPitch`);
+SetVoiceEnvelope.TMP TEMPLATE=SetVoiceEnvelopeCOMMENT=Function has been replacedMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetVoiceEnvelope(<-CUR>`int nVoice`, `int nShape`, `int nRepeat`);
+SetVoiceNote.TMP TEMPLATE=SetVoiceNoteCOMMENT=Function has been replacedMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetVoiceNote(<-CUR>`int voice`, `int value`, `int length`, `int cdots`);
+SetVoiceQueueSize.TMP TEMPLATE=SetVoiceQueueSizeCOMMENT=This is obsolete. Use Multimedia audio functions.MINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetVoiceQueueSize(<-CUR>`int nVoice`, `int cbQueue`);
+SetVoiceSound.TMP TEMPLATE=SetVoiceSoundCOMMENT=This is obsolete. Use Multimedia audio functions.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetVoiceSound(<-CUR>`int nVoice`, `DWORD dwFrequency`, `int nDuration`);
+SetVoiceThreshold.TMP TEMPLATE=SetVoiceThresholdCOMMENT=This is obsolete. Use Multimedia audio functions.MINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetVoiceThreshold(<-CUR>`int voice`, `int cNotesThreshold`);
+SetWinDebugInfo.TMP TEMPLATE=SetWinDebugInfoCOMMENT=Sets current system debugging info for windows 3.1MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetWinDebugInfo(<-CUR>`const WINDEBUGINFO FAR* lpwdi`);
+SetWindowExt.TMP TEMPLATE=SetWindowExtCOMMENT=Sets x and y extents of window assosicated w/DCMINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetWindowExt(<-CUR>`HDC hdc`, `int nXExtent`, `int nYExtent`);
+SetWindowExtEx.TMP TEMPLATE=SetWindowExtExCOMMENT=Sets x and y extents of window associated w/DCMINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetWindowExtEx(<-CUR>`HDC hdc`, `int nX`, `int nY`, `SIZE FAR* lpSize`);
+SetWindowLong.TMP TEMPLATE=SetWindowLongCOMMENT=Places a long value at the specified offset into memoryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetWindowLong(<-CUR>`HWND hwnd`, `int nOffset`, `LONG nVal`);
+SetWindowOrg.TMP TEMPLATE=SetWindowOrgCOMMENT=Sets the window origing for the given device context.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetWindowOrg(<-CUR>`HDC hdc`, `int nXOrigin`, `int nYOrigin`);
+SetWindowOrgEx.TMP TEMPLATE=SetWindowOrgExCOMMENT=Sets the window origin of specified device context.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetWindowOrgEx(<-CUR>`HDC hdc`, `int nX`, `int nY`, `POINT FAR* lpPoint`);
+SetWindowPos.TMP TEMPLATE=SetWindowPosCOMMENT=Changes size,pos,& Z-order of child,pop-up,top widowsMINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetWindowPos(<-CUR>`HWND hwnd`, `HWND hwndInsertAfter`, `int x`, `int y`, `int cx`, `int cy`, `UINT fuFlags`);
+SetWindowsHook.TMP TEMPLATE=SetWindowsHookCOMMENT=Obsolete. Retain for compatability with 3.0 & earlier.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetWindowsHook(<-CUR>`int idHook`, `HOOKPROC hkprc`);
+SetWindowsHookEx.TMP TEMPLATE=SetWindowsHookExCOMMENT=Installs app-defined hook funciton into hook chain.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetWindowsHookEx(<-CUR>`int idHook`, `HOOKPROC hkprc`, `HINSTANCE hinst`, `HTASK htask`);
+SetWindowText.TMP TEMPLATE=SetWindowTextCOMMENT=Sets the given window's title to the specified text.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SetWindowText(<-CUR>`HWND hwnd`, `LPCSTR lpsz`);
+SetWindowWord.TMP TEMPLATE=SetWindowWordCOMMENT=Places a word value at the specified offset in memoryMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SetWindowWord(<-CUR>`HWND hwnd`, `int nOffset`, `WORD nVal`);
+ShellExecute.TMP TEMPLATE=ShellExecuteCOMMENT=Opens or prints the specified fileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ShellExecute(<-CUR>`HWND hwnd`, `LPCSTR lpszOp`, `LPCSTR lpszFile`, `LPCSTR lpszParams`, `LPCSTR lpszDir`, `int fsShowCmd`);
+ShowCaret.TMP TEMPLATE=ShowCaretCOMMENT=Shows the caret on screen at the caret's current positionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ShowCaret(<-CUR>`HWND hwnd`);
+ShowCursor.TMP TEMPLATE=ShowCursorCOMMENT=Shows or hides the cursor.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ShowCursor(<-CUR>`BOOL fShow`);
+ShowOwnedPopups.TMP TEMPLATE=ShowOwnedPopupsCOMMENT=Shows or hides all pop-up windows owned by given windowMINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ShowOwnedPopups(<-CUR>`HWND hwnd`, `BOOL fShow`);
+ShowScrollBar.TMP TEMPLATE=ShowScrollBarCOMMENT=Shows or hides a scrollbar.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ShowScrollBar(<-CUR>`HWND hwnd`, `int fnBar`, `BOOL fShow`);
+ShowWindow.TMP TEMPLATE=ShowWindowCOMMENT=Sets the given window's visibility state.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ShowWindow(<-CUR>`HWND hwnd`, `int nCmdShow`);
+SizeofResource.TMP TEMPLATE=SizeofResourceCOMMENT=Returns the size, in bytes, of the given resource.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SizeofResource(<-CUR>`HINSTANCE hinst`, `HRSRC hrsrc`);
+SpoolFile.TMP TEMPLATE=SpoolFileCOMMENT=Puts a file into the spooler queueMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SpoolFile(<-CUR>`LPSTR lpszPrinter`, `LPSTR lpszPort`, `LPSTR lpszJob`, `LPSTR lpszFile`);
+StackTraceCSIPFirst.TMP TEMPLATE=StackTraceCSIPFirstCOMMENT=Fills specified structure with info about the stack frameMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+StackTraceCSIPFirst(<-CUR>`STACKTRACEENTRY FAR* lpste`, `WORD wSS`, `WORD wCS`, `WORD wIP`, `WORD wBP`);
+StackTraceFirst.TMP TEMPLATE=StackTraceFirstCOMMENT=FIlles structure with info about the first stack MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+StackTraceFirst(<-CUR>`STACKTRACEENTRY FAR* lpste`);
+StackTraceNext.TMP TEMPLATE=StackTraceNextCOMMENT=Fille structure with info about the next stackMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+StackTraceNext(<-CUR>`STACKTRACEENTRY FAR* lpste`);
+StartDoc.TMP TEMPLATE=StartDocCOMMENT=Starts a print job.MINMATCH=8EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+StartDoc(<-CUR>`HDC hdc`, `DOCINFO FAR* lpdi`);
+StartPage.TMP TEMPLATE=StartPageCOMMENT=Prepares the printer driver to accept dataMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+StartPage(<-CUR>`HDC hdc`);
+StartSound.TMP TEMPLATE=StartSoundCOMMENT=Obsolete. Use Multimedia audio functions.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+StartSound(void);
+StopSound.TMP TEMPLATE=StopSoundCOMMENT=Function has been replacedMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+StopSound(void);<-CUR>
+StretchBlt.TMP TEMPLATE=StretchBltCOMMENT=Stretches or compresses bitmap to fit on destination.MINMATCH=10EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+StretchBlt(<-CUR>`HDC hdcDest`, `int nXOriginDest`, `int nYOriginDest`, `int nWidthDest`, `int nHeightDest`, `HDC hdcSrc`, `int nXOriginSrc`, `int nYOriginSrc`, `int nWidthSrc`, `int nHeightSrc`, `DWORD fdwRop`);
+StretchDIBits.TMP TEMPLATE=StretchDIBitsCOMMENT=Move bitmap from source rectangle to destination rectangleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+StretchDIBits(<-CUR>`HDC hdc`, `int XDest`, `int YDest`, `int cxDest`, `int cyDest`, `int XSrc`, `int YSrc`, `int cxSrc`, `int cySrc`, `const void FAR* lpvBits`, `LPBITMAPINFO lpbmi`, `UINT fuColorUse`, `DWORD fdwRop`);
+SubtractRect.TMP TEMPLATE=SubtractRectCOMMENT=Gets coords of rectangle by sub one rect from another.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SubtractRect(<-CUR>`RECT FAR* lprcDest`, `const RECT FAR* lprcSource1`, `const RECT FAR* lprcSource2`);
+SwapMouseButton.TMP TEMPLATE=SwapMouseButtonCOMMENT=Reverses the meaning of left and right mouse buttons.MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SwapMouseButton(<-CUR>`BOOL fSwap`);
+SwapRecording.TMP TEMPLATE=SwapRecordingCOMMENT=Cannot be used in window 3.1MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SwapRecording(<-CUR>`UINT fuFlag`);
+SwitchStackBack.TMP TEMPLATE=SwitchStackBackCOMMENT=Restore stack of current task cancelling SwitchStackto.MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SwitchStackBack(void);
+SwitchStackTo.TMP TEMPLATE=SwitchStackToCOMMENT=Changes stack of current stack to specified data segmentMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SwitchStackTo(<-CUR>`UINT uStackSegment`, `UINT uStackPointer`, `UINT uStackTop`);
+SyncAllVoices.TMP TEMPLATE=SyncAllVoicesCOMMENT=Obsolete. Use Multimedia audio functions.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SyncAllVoices(void);
+SystemHeapInfo.TMP TEMPLATE=SystemHeapInfoCOMMENT=Fills the strucutre with info about GDI.EXE and USER.EXEMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+SystemHeapInfo(<-CUR>`SYSHEAPINFO FAR* lpshi`);
+SystemParametersInfo.TMP TEMPLATE=SystemParametersInfoCOMMENT=Queries or sets system-wide parameters.MINMATCH=20EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+SystemParametersInfo(<-CUR>`UINT uAction`, `UINT uParam`, `VOID FAR* lpvParam`, `UINT fuWinIni`);
+TabbedTextOut.TMP TEMPLATE=TabbedTextOutCOMMENT=Writes a character string at the specified locationMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+TabbedTextOut(<-CUR>`HDC hdc`, `int xPosStart`, `int yPosStart`, `LPCSTR lpszString`, `int cbString`, `int cTabStops`, `int FAR* lpnTabPositions`, `int nTabOrigin`);
+TaskFindHandle.TMP TEMPLATE=TaskFindHandleCOMMENT=Fills structure with info about the given taskMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+TaskFindHandle(<-CUR>`TASKENTRY FAR* lpte`, `HTASK htask`);
+TaskFirst.TMP TEMPLATE=TaskFirstCOMMENT=Fills structure with info about first task in task queueMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+TaskFirst(<-CUR>`TASKENTRY FAR* lpte`);
+TaskGetCSIP.TMP TEMPLATE=TaskGetCSIPCOMMENT=Returns the CS:IP of a sleeping taskMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+TaskGetCSIP(<-CUR>`HTASK htask`);
+TaskNext.TMP TEMPLATE=TaskNextCOMMENT=Fills strucutre with info about next task in task queueMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+TaskNext(<-CUR>`TASKENTRY FAR* lpte`);
+TaskSetCSIP.TMP TEMPLATE=TaskSetCSIPCOMMENT=Sets the CS:IP value of a sleeping taskMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+TaskSetCSIP(<-CUR>`HTASK htask`, `WORD wCS`, `WORD wIP`);
+TaskSwitch.TMP TEMPLATE=TaskSwitchCOMMENT=Switches to the given taskMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+TaskSwitch(<-CUR>`HTASK htask`, `DWORD dwNewCSIP`);
+TerminateApp.TMP TEMPLATE=TerminateAppCOMMENT=Ends the given application instanceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+TerminateApp(<-CUR>`HTASK htask`, `WORD wFlags`);
+TextOut.TMP TEMPLATE=TextOutCOMMENT=Writes a char a specified location, using current font.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+TextOut(<-CUR>`HDC hdc`, `int nXStart`, `int nYStart`, `LPCSTR lpszString`, `int cbString`);
+Throw.TMP TEMPLATE=ThrowCOMMENT=Restores the execution environmentMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+Throw(<-CUR>`const int FAR* lpCatchBuf`, `int nErrorReturn`);
+TimerCount.TMP TEMPLATE=TimerCountCOMMENT=Fills structure with info about execution time of tasksMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+TimerCount(<-CUR>`TIMERINFO FAR* lpti`);
+ToAscii.TMP TEMPLATE=ToAsciiCOMMENT=Translates virtual-key code and kbd state to Win char.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ToAscii(<-CUR>`UINT wVirtKey`, `UINT wScanCode`, `BYTE FAR* lpKeyState`, `DWORD FAR* lpwTransKey`, `UINT fuState`);
+TrackPopupMenu.TMP TEMPLATE=TrackPopupMenuCOMMENT=Displays and tracks selection of items on pop-up menu.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+TrackPopupMenu(<-CUR>`HMENU hmenu`, `UINT fuFlags`, `int x`, `int y`, `int nReserved`, `HWND hwnd`, `const RECT FAR* lprc`);
+TranslateAccelerator.TMP TEMPLATE=TranslateAcceleratorCOMMENT=Processes accelerator keys from menu commands.MINMATCH=20EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+TranslateAccelerator(<-CUR>`HWND hwnd`, `HACCEL haccl`, `MSG FAR* lpmsg`);
+TranslateMDISysAccel.TMP TEMPLATE=TranslateMDISysAccelCOMMENT=Processes accelerator keys for MDI child window.MINMATCH=20EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+TranslateMDISysAccel(<-CUR>`HWND hwndClient`, `MSG FAR* lpmsg`);
+TranslateMessage.TMP TEMPLATE=TranslateMessageCOMMENT=Translates virtual-keys messages into character messages.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+TranslateMessage(<-CUR>`const MSG FAR* lpmsg`);
+TransmitCommChar.TMP TEMPLATE=TransmitCommCharCOMMENT=Places specified character at head of transmission queue.MINMATCH=16EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+TransmitCommChar(<-CUR>`int idComDev`, `char chTransmit`);
+UnAllocDiskSpace.TMP TEMPLATE=UnAllocDiskSpaceCOMMENT=Deletes STRESS.EAT file from root of the specified driveMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+UnAllocDiskSpace(<-CUR>`UINT drive`);
+UnAllocFileHandles.TMP TEMPLATE=UnAllocFileHandlesCOMMENT=Frees all file handles allocated by AllocFileHandlesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+UnAllocFileHandles(void);<-CUR>
+UngetCommChar.TMP TEMPLATE=UngetCommCharCOMMENT=Places character back in the recieving queue.MINMATCH=13EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+UngetCommChar(<-CUR>`int idComDev`, `char chUnget`);
+UnhookWindowsHook.TMP TEMPLATE=UnhookWindowsHookCOMMENT=Removes app-defined hook function from chain.MINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+UnhookWindowsHook(<-CUR>`int idHook`, `HOOKPROC hkprc`);
+UnhookWindowsHookEx.TMP TEMPLATE=UnhookWindowsHookExCOMMENT=Removes an app defined hook from a chainMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+UnhookWindowsHookEx(-<CUR>`HHOOK hhook`);
+UnionRect.TMP TEMPLATE=UnionRectCOMMENT=Creates a union of two rectanglesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+UnionRect(<-CUR>`RECT FAR* lprcDst`, `const RECT FAR* lprcSrc1`, `const RECT FAR* lprc Src2`);
+UnlockSegment.TMP TEMPLATE=UnlockSegmentCOMMENT=Unlocks the specified discardable memory segmentMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+UnlockSegment(<-CUR>`UINT uSegment`);
+UnrealizeObject.TMP TEMPLATE=UnrealizeObjectCOMMENT=Resets the origin of a brush or resets a logical paletteMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+UnrealizeObject(<-CUR>`HGDIOBJ jgdiobj`);
+UnregisterClass.TMP TEMPLATE=UnregisterClassCOMMENT=Removes a window class freeing the storage requirementsMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+UnregisterClass(<-CUR>`LPCSTR lpszClassName`, `HINSTANCE hinst`);
+UpdateColors.TMP TEMPLATE=UpdateColorsCOMMENT=Updates client area of device context.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+UpdateColors(<-CUR>`HDC hdc`);
+UpdateWindow.TMP TEMPLATE=UpdateWindowCOMMENT=Updates client area of the given window.MINMATCH=12EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+UpdateWindow(<-CUR>`HWND hwnd`);
+ValidateCodeSegments.TMP TEMPLATE=ValidateCodeSegmentsCOMMENT=Test all code segments for ramdom memory overwrites.MINMATCH=20EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ValidateCodeSegments(void);
+ValidateFreeSpaces.TMP TEMPLATE=ValidateFreeSpacesCOMMENT=Checks free segments in memory for valid contents.MINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+ValidateFreeSpaces(void);
+ValidateRect.TMP TEMPLATE=ValidateRectCOMMENT=Validates the client area within the given rectangleMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ValidateRect(<-CUR>`HWND hwnd`, `const RECT FAR* lprc`);
+ValidateRgn.TMP TEMPLATE=ValidateRgnCOMMENT=Validates the client area within the given regionMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+ValidateRgn(<-CUR>`HWND hwnd`, `HRGN hrgn`);
+VerFindFile.TMP TEMPLATE=VerFindFileCOMMENT=Determines where to install the fileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+VerFindFile(<-CUR>`UINT flags`, `LPCSTR lpszFilename`, `LPCSTR lpszWinDir`, `LPCSTR lpszAppDir`, `LPSTR lpszCurDir`, `UINT FAR* lpuCurDirLen`, `LPSTR lpszDestDir`, `UINT FAR* lpuDestDirLen`)
+VerInstallFile.TMP TEMPLATE=VerInstallFileCOMMENT=Attempts to install the fileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+VerInstallFile(<-CUR>`UINT flags`, `LPCSTR lpszSrcFilename`, `LPCSTR lpszDestFilename`, `LPCSTR lpszSrcDir`, `LPCSTR lpszDestDir`, `LPCSTR lpszCurDir`, `LPSTR lpszTmpFile`, `UINT FAR* lpwTmpFileLen`);
+VerLanguageName.TMP TEMPLATE=VerLanguageNameCOMMENT=Converts the MS lang identifier into text representationMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+VerLanguageName(<-CUR>`UINT uLang`, `LPSTR lpszLang`, `UINT cbLang`);
+VerQueryValue.TMP TEMPLATE=VerQueryValueCOMMENT=Returns the selected version informationMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+VerQueryValue(<-CUR>`const void FAR* lpvBlock`, `LPCSTR lpszSubBlock`, `VOID FAR* FAR* lplpbuffer`, `UINT FAR* lpcb`);
+VkKeyScan.TMP TEMPLATE=VkKeyScanCOMMENT=Translates a windows char into the virtual-key codeMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+VkKeyScan(<-CUR>`UINT uChar`);
+WaitMessage.TMP TEMPLATE=WaitMessageCOMMENT=Yields control to other apps when no tasks to perform.MINMATCH=11EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+WaitMessage(void);
+WaitSoundState.TMP TEMPLATE=WaitSoundStateCOMMENT=Obsolete. Use Multimedia audio functions.MINMATCH=14EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+WaitSoundState(<-CUR>`int fnState`);
+WEP.TMP TEMPLATE=WEPCOMMENT=Performs clean-up for a DLL before DLL is loadedMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+WEP(<CUR>`int nExitType`);
+WindowFromPoint.TMP TEMPLATE=WindowFromPointCOMMENT=Retrieves handle of window that contains specified point.MINMATCH=15EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+WindowFromPoint(<-CUR>`POINT pt`);
+WinExec.TMP TEMPLATE=WinExecCOMMENT=Runs the specified application.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+WinExec(<-CUR>`LPCSTR lpszCmdLine`, `UINT fuCmdShow`);
+WinHelp.TMP TEMPLATE=WinHelpCOMMENT=Starts Windows Help and passes data on nature of requestMINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+WinHelp(<-CUR>`HWND hwnd`, `LPCSTR lpszHelpFile`, `UINT fuCommand`, `DWORD dwData`);
+WinMain.TMP TEMPLATE=WinMainCOMMENT=Called by the system as the initial entry point for an appMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+WinMain(<-CUR>`HINSTANCE hinstCurrent`, `HINSTANCE hinstPrevious`, `LPSTR lpszCmdLine`, `int nCmdShow`);
+WNetAddConnection.TMP TEMPLATE=WNetAddConnectionCOMMENT=Redirects local device to shared device or remote server.MINMATCH=17EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+WNetAddConnection(<-CUR>`LPSTR lpszNetPath`, `LPSTR lpszPassword`, `LPSTR lpszLocalName`);
+WNetCancelConnection.TMP TEMPLATE=WNetCancelConnectionCOMMENT=Cancels a network connection.MINMATCH=20EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+WNetCancelConnection(<-CUR>`LPSTR lpszName`, `BOOL fForce`);
+WNetGetConnection.TMP TEMPLATE=WNetGetConnectionCOMMENT=Returns the name of the network for the given local deviceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+WNetGetConnection(<-CUR>`LPSTR lpszLocalName`, `LPSTR lpszRemoteName`, `UINT FAR* cbRemoteName`);
+WriteComm.TMP TEMPLATE=WriteCommCOMMENT=Writes to the specified communications deviceMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+WriteComm(<-CUR>`int idComDev`, `const void FAR* lpvBuf`, `int cbWrite`);
+WritePrivateProfileString.TMP TEMPLATE=WritePrivateProfileStringCOMMENT=Copies a char string inot section of initialization file.MINMATCH=25EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+WritePrivateProfileString(<-CUR>`LPCSTR lpszSection`, `LPCSTR lpszEntry`, `LPCSTR lpszString`, `LPCSTR lpszFilename`);
+WriteProfileString.TMP TEMPLATE=WriteProfileStringCOMMENT=Copies a string into specified section of WIN.INIMINMATCH=18EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+WriteProfileString(<-CUR>`LPCSTR lpszSection`, `LPCSTR lpszEntry`, `LPCSTR lpszString`);
+wsprintf.TMP TEMPLATE=wsprintfCOMMENT=Formats and stores a series of characters and valuesMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+wsprintf(<-CUR>`LPSTR lpszOutput`, `LPSTR lpszFormat`);
+wvsprintf.TMP TEMPLATE=wvsprintfCOMMENT=Stores and formats series of chars and values in buffer.MINMATCH=9EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+wvsprintf(<-CUR>`LPSTR lpszOut`, `LPCSTR lpszFormat`, `const void FAR* lpvArglist`);
+Yield.TMP TEMPLATE=YieldCOMMENT=Stops the current task and starts any waiting task.MINMATCH=5EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+Yield(void);
+_hread.TMP TEMPLATE=_hreadCOMMENT=Reads data from specified file.MINMATCH=6EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+_hread(<-CUR>`HFILE hf`, `void _huge* hpvBuffer`, `long cbBuffer`);
+_hwrite.TMP TEMPLATE=_hwriteCOMMENT=Writes data to the specified fileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+_hwrite(<-CUR>`HFILE hf`, `const void _huge* hpvBuffer`, `long cbBuffer`);
+_lclose.TMP TEMPLATE=_lcloseCOMMENT=Closes a disk file.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+_lclose(<-CUR>`HFILE hf`);
+_lcreat.TMP TEMPLATE=_lcreatCOMMENT=Creates or opens the specified fileMINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=
+_lcreat(<-CUR>`LPCSTR lpszFilename`, `int fnAttribute`);
+_llseek.TMP TEMPLATE=_llseekCOMMENT=Moves to a new location in a disk file.MINMATCH=7EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+_llseek(<-CUR>`HFILE hf`, `LONG lOffset`, `int nOrigin`);
+_lopen.TMP TEMPLATE=_lopenCOMMENT=Opens a file for reading or writing data.MINMATCH=6EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+_lopen(<-CUR>`LPCSTR lpszFilename`, `int fnOpenMode`);
+_lread.TMP TEMPLATE=_lreadCOMMENT=Reads data from a disk file.MINMATCH=6EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HSTR=
+_lread(<-CUR>`HFILE hf`, `void _huge* hpvBuffer`, `UINT cbBuffer`);
+_lwrite.TMP TEMPLATE=COMMENT=MINMATCH=0EXCMNT=0SPACEBAR=0FIRSTWORD=2EOL=2NOSHOW=0HCTX=

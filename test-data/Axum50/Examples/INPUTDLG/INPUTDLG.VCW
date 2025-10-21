@@ -1,0 +1,11 @@
+[MSVC Status File]
+Version=1.00
+ProjectType=11
+External=1
+DebugBuildCmd=NMAKE /f INPUTDLG.MAK
+ReleaseBuildCmd=NMAKE /f INPUTDLG.MAK
+RebuildOption=/a
+BuildMode=0
+TargetName=C:\AXUMW\EXAMPLES\INPUTDLG\INPUTDLG.EXE
+BrkptCount=0
+WatchCount=0

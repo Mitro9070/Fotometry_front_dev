@@ -1,0 +1,63 @@
+ASPECT.TPT
+IF.TMP TEMPLATE=ifCOMMENT=Expands into the if constructMINMATCH=2EXCMNT=0SPACEBAR=1FIRSTWORD=2EOL=2
+if <-CUR>`expression`
+
+<-TAB>`statements`
+
+endif
+SWITCH.TMP TEMPLATE=switchCOMMENT=A Case statementMINMATCH=2EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+switch <-CUR>`switch value`
+
+<-TAB>case `case value`
+<-TAB>endcase
+
+endswitch
+#DEFINE.TMP TEMPLATE=#defineCOMMENT=Constant DefinitionMINMATCH=2EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=2
+#define <-CUR>
+PROGRAM STUB.TMP TEMPLATE=progCOMMENT=It creates a program stub to begin your programMINMATCH=4EXCMNT=0SPACEBAR=1FIRSTWORD=2EOL=2
+proc main
+
+<-CUR>
+
+endproc
+WHILE.TMP TEMPLATE=whileCOMMENT=Expands into a while constructMINMATCH=2EXCMNT=0SPACEBAR=1FIRSTWORD=2EOL=2
+while <-CUR>`expression`
+
+<-TAB>`statements`
+
+endwhile
+DIALOG.TMP TEMPLATE=dlgCOMMENT=It creates a dialog structureMINMATCH=3EXCMNT=0SPACEBAR=1FIRSTWORD=2EOL=2
+dialgobox <-CUR>`id` `left` `top` `width` `height` `style` "`title`"
+
+
+enddialog
+CHECKBOX.TMP TEMPLATE=chbxCOMMENT=This creates a checkbox construct and lets input of valuesMINMATCH=4EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+checkbox <-CUR>`id` `left` `top` `width` `height` "`label`" `gintvar`
+COMBOBOX.TMP TEMPLATE=cbxCOMMENT=It creates a combobox constructMINMATCH=3EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+combobox <-CUR>`id` `left` `top` `width` `height` SIMPLE\DROPDOWN\DROPDOWNLIST `itemlist` `gintvar`
+DIRLISTBOX.TMP TEMPLATE=drbxCOMMENT=It creates a dirlistbox structureMINMATCH=4EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+dirlistbox <-CUR>`id` `left` `top` `width` `height` `filespec` `gstrvar` HSCROLL SORT
+DIRPATH.TMP TEMPLATE=dpathCOMMENT=It creates a dirpath structureMINMATCH=2EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+dirpath <-CUR>`id` `left` `top` `width` `height` `gstrvar`
+DLGWINCTRL.TMP TEMPLATE=dwinCOMMENT=It creates a dlgwinctrl constructMINMATCH=4EXCMNT=0SPACEBAR=1FIRSTWORD=2EOL=2
+dlgwinctrl <-CUR>`id` `windowid` `intvar`
+DLLOBJECT.TMP TEMPLATE=dobjCOMMENT=It creates a dllobject construct on a blank lineMINMATCH=4EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+dllobject <-CUR>`id` `left` `top` `width` `height` BACKGROUND/USERWIN
+FEDITBOX.TMP TEMPLATE=fdbxCOMMENT=It creates a feditbox contruct on a blank line.MINMATCH=4EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+feditbox <-CUR>`id` `left` `top` `width` `height` `filespec` HSCROLL
+PUSHBUTTON.TMP TEMPLATE=pushbCOMMENT=It creates a pushbutton construct on a blank lineMINMATCH=3EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+pushbutton <-CUR>`id` `left` `top` `width` `height` "&`label`" OK/CANCEL/DEFAULT
+UWINCREATE.TMP TEMPLATE=uwincrCOMMENT=It creates a structure for uwincreate on a blank line.MINMATCH=4EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+uwincreate <-CUR>TOP/BOTTOM/LEFT/RIGHT/FULL SCREEN/WINDOW/PIXELS `integer` `R` `G` `B` BITMAP/METAFILE
+FOR.TMP TEMPLATE=forCOMMENT=It expands into a for construct on a blank line.MINMATCH=3EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+for `numvar` = `expression` UPTO/DOWNTO `number` BY `number`
+
+`commands`
+
+endfor
+RADIOBUTTON.TMP TEMPLATE=rbuttonCOMMENT=It creates a radiobutton construct on a blank lineMINMATCH=2EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+radiobutton <-CUR>`id` `left` `top` `width` `height` "&`label`"
+RADIOGROUP.TMP TEMPLATE=rgrpCOMMENT=It creates a radiogroup construct on a blank lineMINMATCH=3EXCMNT=0SPACEBAR=1FIRSTWORD=1EOL=1
+radiogroup <-CUR>`id` `gintvar`
+FOPEN.TMP TEMPLATE=fopenCOMMENT=It expands into the fopen constructMINMATCH=3EXCMNT=0SPACEBAR=1FIRSTWORD=2EOL=2
+fopen <-CUR>`id` `filespec` READ/WRITE/READWRITE/CREATE `TEXT`

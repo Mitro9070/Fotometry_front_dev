@@ -10,6 +10,7 @@ interface Orbit3DProps {
   observation: ObservationListItemDTO;
   viewMode: "current" | "observation";
   satelliteData?: any;
+  coordinatesData?: any;
 }
 
 // Компонент загрузки
@@ -99,12 +100,25 @@ function ObservationStation({ position }: { position: [number, number, number] }
 }
 
  // Компонент орбиты
- function OrbitPath({ satelliteData, orbitRadius = 2.5 }: { satelliteData?: any; orbitRadius?: number }) {
+ function OrbitPath({ satelliteData, coordinatesData, orbitRadius = 2.5 }: { satelliteData?: any; coordinatesData?: any; orbitRadius?: number }) {
    const points = [];
    const radius = orbitRadius;
   
-  // Если есть TLE данные, используем их для расчета орбиты
-  if (satelliteData && satelliteData.inclinationDeg && !isNaN(Number(satelliteData.inclinationDeg))) {
+  // Если есть координатные данные, используем их для построения орбиты
+  if (coordinatesData && coordinatesData.coordinates && coordinatesData.coordinates.length > 0) {
+    const coordinates = coordinatesData.coordinates;
+    
+    coordinates.forEach((coord: any) => {
+      const hourAngleRad = (coord.hourAngle * Math.PI) / 180;
+      const deltaRad = (coord.deltaDeg * Math.PI) / 180;
+      
+      points.push(new THREE.Vector3(
+        radius * Math.cos(hourAngleRad) * Math.cos(deltaRad),
+        radius * Math.sin(hourAngleRad) * Math.cos(deltaRad),
+        radius * Math.sin(deltaRad)
+      ));
+    });
+  } else if (satelliteData && satelliteData.inclinationDeg && !isNaN(Number(satelliteData.inclinationDeg))) {
     const inclination = (Number(satelliteData.inclinationDeg) * Math.PI) / 180;
     const raan = satelliteData.raOfAscNode && !isNaN(Number(satelliteData.raOfAscNode)) ? 
       (Number(satelliteData.raOfAscNode) * Math.PI) / 180 : 0;
@@ -185,9 +199,10 @@ function PhaseAngleLines({
 }
 
 // Основная 3D сцена
-function Scene3D({ viewMode, satelliteData, observation, onPhaseAnglesUpdate }: { 
+function Scene3D({ viewMode, satelliteData, coordinatesData, observation, onPhaseAnglesUpdate }: { 
   viewMode: "current" | "observation"; 
   satelliteData?: any;
+  coordinatesData?: any;
   observation: ObservationListItemDTO;
   onPhaseAnglesUpdate: (phaseAngle: number, elevationAngle: number, positionData?: any) => void;
 }) {
@@ -204,7 +219,34 @@ function Scene3D({ viewMode, satelliteData, observation, onPhaseAnglesUpdate }: 
    let spacecraftPos: [number, number, number];
    let orbitRadius = 2.5;
    
-   if (positionData?.success && positionData.position) {
+   if (coordinatesData && coordinatesData.coordinates && coordinatesData.coordinates.length > 0) {
+     // Используем реальные координатные данные для позиции спутника
+     const coordinates = coordinatesData.coordinates;
+     
+     if (viewMode === "current") {
+       // Для текущего положения используем последнюю координату
+       const lastCoord = coordinates[coordinates.length - 1];
+       const hourAngleRad = (lastCoord.hourAngle * Math.PI) / 180;
+       const deltaRad = (lastCoord.deltaDeg * Math.PI) / 180;
+       
+       spacecraftPos = [
+         orbitRadius * Math.cos(hourAngleRad) * Math.cos(deltaRad),
+         orbitRadius * Math.sin(hourAngleRad) * Math.cos(deltaRad),
+         orbitRadius * Math.sin(deltaRad)
+       ];
+     } else {
+       // Для "на момент наблюдения" используем первую координату
+       const firstCoord = coordinates[0];
+       const hourAngleRad = (firstCoord.hourAngle * Math.PI) / 180;
+       const deltaRad = (firstCoord.deltaDeg * Math.PI) / 180;
+       
+       spacecraftPos = [
+         orbitRadius * Math.cos(hourAngleRad) * Math.cos(deltaRad),
+         orbitRadius * Math.sin(hourAngleRad) * Math.cos(deltaRad),
+         orbitRadius * Math.sin(deltaRad)
+       ];
+     }
+   } else if (positionData?.success && positionData.position) {
      // Используем реальные данные о положении
      const lat = positionData.position.latitude * Math.PI / 180;
      const lon = positionData.position.longitude * Math.PI / 180;
@@ -226,7 +268,15 @@ function Scene3D({ viewMode, satelliteData, observation, onPhaseAnglesUpdate }: 
      const meanAnomaly = satelliteData.meanAnomaly && !isNaN(Number(satelliteData.meanAnomaly)) ? 
        (Number(satelliteData.meanAnomaly) * Math.PI) / 180 : 0;
      
-     const angle = viewMode === "current" ? Date.now() * 0.0005 : meanAnomaly;
+     // Для "на момент наблюдения" используем время наблюдения
+     let angle;
+     if (viewMode === "current") {
+       // Для текущего положения используем фиксированное время, чтобы избежать анимации
+       angle = Math.PI * 0.5; // 90 градусов
+     } else {
+       // Для "на момент наблюдения" используем фиксированное время
+       angle = Math.PI * 0.3; // 54 градуса
+     }
      const r = orbitRadius * (1 - eccentricity * Math.cos(angle));
      
      spacecraftPos = [
@@ -236,7 +286,7 @@ function Scene3D({ viewMode, satelliteData, observation, onPhaseAnglesUpdate }: 
      ];
    } else {
      // Простая круговая орбита
-     const angle = viewMode === "current" ? Date.now() * 0.0005 : Math.PI * 0.3;
+     const angle = viewMode === "current" ? Math.PI * 0.5 : Math.PI * 0.3;
      spacecraftPos = [
        Math.cos(angle) * orbitRadius,
        Math.sin(angle) * orbitRadius * 0.8,
@@ -277,7 +327,7 @@ function Scene3D({ viewMode, satelliteData, observation, onPhaseAnglesUpdate }: 
       <Earth />
       <Spacecraft position={spacecraftPos} />
       <ObservationStation position={stationPos} />
-             <OrbitPath satelliteData={satelliteData} orbitRadius={orbitRadius} />
+             <OrbitPath satelliteData={satelliteData} coordinatesData={coordinatesData} orbitRadius={orbitRadius} />
       <PhaseAngleLines 
         earthPos={earthPos}
         spacecraftPos={spacecraftPos}
@@ -350,7 +400,7 @@ function InfoPanel({
   );
 }
 
-export function Orbit3D({ observation, viewMode, satelliteData }: Orbit3DProps) {
+export function Orbit3D({ observation, viewMode, satelliteData, coordinatesData }: Orbit3DProps) {
   const [phaseAngle, setPhaseAngle] = useState(0);
   const [elevationAngle, setElevationAngle] = useState(0);
   const [positionData, setPositionData] = useState<any>(null);
@@ -359,9 +409,27 @@ export function Orbit3D({ observation, viewMode, satelliteData }: Orbit3DProps) 
     logger.info('Orbit3D', '3D visualization rendered', {
       observationId: observation.id,
       viewMode,
-      hasSatelliteData: !!satelliteData
+      hasSatelliteData: !!satelliteData,
+      hasCoordinatesData: !!coordinatesData,
+      coordinatesCount: coordinatesData?.coordinates?.length || 0,
+      satelliteData: satelliteData ? {
+        id: satelliteData.id,
+        noradId: satelliteData.noradId,
+        inclinationDeg: satelliteData.inclinationDeg,
+        eccentricity: satelliteData.eccentricity,
+        raOfAscNode: satelliteData.raOfAscNode,
+        meanAnomaly: satelliteData.meanAnomaly,
+        meanMotion: satelliteData.meanMotion,
+        tleLine1: satelliteData.tleLine1,
+        tleLine2: satelliteData.tleLine2
+      } : null,
+      coordinatesData: coordinatesData ? {
+        coordinatesCount: coordinatesData.coordinates?.length || 0,
+        firstCoordinate: coordinatesData.coordinates?.[0],
+        lastCoordinate: coordinatesData.coordinates?.[coordinatesData.coordinates.length - 1]
+      } : null
     });
-  }, [observation.id, viewMode, satelliteData]);
+  }, [observation.id, viewMode, satelliteData, coordinatesData]);
 
   const handlePhaseAnglesUpdate = useCallback((phase: number, elevation: number, position: any) => {
     setPhaseAngle(phase);
@@ -382,6 +450,7 @@ export function Orbit3D({ observation, viewMode, satelliteData }: Orbit3DProps) 
           <Scene3D 
             viewMode={viewMode} 
             satelliteData={satelliteData} 
+            coordinatesData={coordinatesData}
             observation={observation}
             onPhaseAnglesUpdate={handlePhaseAnglesUpdate}
           />

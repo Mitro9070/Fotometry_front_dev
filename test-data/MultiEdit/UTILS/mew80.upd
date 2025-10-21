@@ -1,0 +1,118 @@
+;
+; $Header: $
+;
+; Update the config files to Mew 8.0a
+;
+; Change the following to reflect the current version number
+;
+GInt !UpdVer    8007
+GInt !OldUpdVer 8006
+;
+; Change the following to reflect the current version string
+;
+GStr !UpdStr 8.0a
+;
+; Turn on Logging
+;
+Set Log On
+;
+; Update pages in MECONFIG.DB
+;
+; Set the !UpdCfgFile global to MeConfig.db if it is empty
+if x == x<~!UpdCfgFile>
+  GStr !UpdCfgFile MECONFIG.DB
+endif
+
+Set File <~!UpdCfgFile>
+;
+; Log version numbers
+;
+Set Log Msg CfgVer=<~#Config_Version>, CfgFileVer=<~!CfgFileVer>, UpdVer=<~!UpdVer>
+;
+; Update old config files only if not at the current level
+;
+if <~!OldUpdVer> > <~!CfgFileVer>
+	if 7104 > <~#Config_Version>
+		; Update 7.x config files
+		Set Log Msg Updating to Mew 7.11c level see Mew71x.log for details
+		RunMac Update /F=Mew71x.upd
+	endif
+  if 7104 >= <~#Config_Version>
+		; Remove old 7.x config items such as Evolve
+		Set Log Msg Removing old 7.x config data
+		RunMac Update /F=Mew7to8.upd
+	endif
+	; Update previous 8.0 config files
+	Set Log Msg Updating to previous Mew 8.0x level see Mew80x.log for details
+	RunMac Update /F=Mew80x.upd
+endif
+
+Set Log Msg Updating to Mew <~!UpdStr> level
+;
+; On first update of this file after a release move all of the text between
+; the cut lines to the end of Mew80x.upd, update the version information
+; and insert the new update information between the cut lines.
+;
+;>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> CUT >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+;---- Update language entries ----
+;Set Page Language.db
+;Set Verify On
+
+
+;---- Update filename extensions ----
+;Set Page EXT.DB
+
+
+;---- Update compiler/program entries ----
+Set Page PGM.DB
+
+; Update ARM C Compiler to catch Serious error
+Set Replace Dat PGM=ARM C Compiler
+Dat PGM=ARM C CompilerSRE=^"(<p>)", line (<i>): ((Error)|(Warning)|(Serious error):.(.+))$RRE=/F=\0/L=\3/M=\4
+
+; Add Perl Compiler
+Set Dat PGM=PCM C Compiler
+Dat PGM=Perl CompilerSRE=^(.@) at (<p>) line (<i>)[.,](.@)$RRE=/F=\1/L=\4/M=\0\5XTR=/X=M+/MP=D1/MS=^(<b1>\(.@\))$/MR=//M=\0
+
+; Add XBase++ Compiler
+Set Dat PGM=Watcom C/C++
+Dat PGM=XBase++ CompilerSRE=^(<p>)\((<i>):<i>\) : ((error)|(warning): .@)$RRE=/F=\0/L=\3/M=\4
+
+
+;---- Update regular expression alias entries ----
+;Set Page REALIAS.DB
+
+
+;---- Update help file entries ----
+;Set Page HLPFILES.DB
+
+
+;---- Update command map enties ----
+;Set Page CMDMAPLIST.DB
+
+;<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< CUT <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+;
+; Update CFGFILE.VER page to current version
+;
+Set Page CFGFILE.VER
+Set Create True
+;
+; Turn command line translation on
+;
+Set CmdTrans On
+
+Set Update Dat CUR=1
+Dat CUR=1VER=<~!UpdVer>
+;
+; Turn command line translation off
+;
+Set CmdTrans Off
+
+;
+; Clear used globals
+;
+GInt !UpdVer
+GInt !OldUpdVer
+GStr !UpdStr
+GStr !UpdCfgFile

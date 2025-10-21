@@ -1,0 +1,50 @@
+; $Header: $
+;
+; Update file to remove old 7.x command from 8.0 install
+;
+Set Log On
+
+; Open the command map file
+Set File <~!UPD_MAP_NAME>
+
+; Remove Evolve for Windows commands
+Set Sec Evolve For Windows
+Set Func Delete
+Sec Evolve For Windows
+
+; Remove CommonTools commands
+Set Sec CommonTools
+Set Func Delete
+Sec CommonTools
+
+; Remove Global Technologies Products commands
+Set Sec Global Technologies Products
+Set Func Delete
+Sec Global Technologies Products
+
+; Delete Evolve Toolbox
+Set Func Delete
+Tbx BOXID=Evolve
+
+; Delete CommonTools Toolbox
+Set Func Delete
+Tbx BOXID=CommonTools
+
+; Remove Evolve and CommonTools menus
+Set Page Context.mnu
+Set Func Delete
+Set Mnu /1=Show CommonTools Tool Bar
+Mnu MENU=/TX=&Show CommonTools Tool Bar/IN=1/SP=0WCMD=2304
+Mnu MENU=/TX=&Evolve Menu/IN=1/SP=0WCMD=2701
+Mnu MENU=/TX=&Show Evolve Tool Bar/IN=1/SP=0WCMD=2702
+IfRc == 0
+	Mnu MENU=/TX=/IN=1/SP=1WCMD=6969
+endif
+
+; Remove Evolve menu
+Set Page MENULIST.DB
+Set Func Delete
+Dat MENUID=EvolveMainMenuMENUSTYLE=3
+
+DelPage EvolveMainMenu.MNU
+

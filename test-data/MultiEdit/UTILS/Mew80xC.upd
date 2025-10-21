@@ -1,0 +1,600 @@
+;
+; $Header: $
+;
+; Update the command map file
+;
+; Turn on Logging
+;
+Set Log On
+;
+; Open the command map file
+;
+Set File <~!UPD_MAP_NAME>
+
+; Update command maps before 8.0 GA
+if <~!CfgFileVer> < 8006
+  ;
+  ;
+  ; Window commands
+  ;
+  Set Sec Window Operations
+  Set Insert After
+
+  Set Cmd NAME=Minimize
+  Cmd NAME=Minimize all windowsCMD=Window^MinimizeAllTYPE=1ICON=BT_WN_119ICON2=BT_WN_119_STBT=MINALLWCMD=720
+
+  ;
+  ; Setup operations
+  ;
+  Set Sec Setup Operations
+  Set Insert After
+
+  Set Cmd NAME=Customize
+  Cmd NAME=Customize WindowingCMD=MewSetup^WindowSetupTYPE=1ICON=BT_WN_100ICON2=BT_WN_100_STBT=WinCustWCMD=930
+
+  ;
+  ; Other commands
+  ;
+  Set Sec Other Operations
+
+  Set Cmd NAME=Ascii table
+  Cmd NAME=Query Current CharacterCMD=Ascii^QueryCurChar /M=1TYPE=1KEY=/KL=Ctrl+///K1=191/K2=5WCMD=836
+
+  ;
+  ;
+  ; VCS commands
+  ;
+  Set Sec VCS Operations
+  Set Fields I OFFID=
+
+  Set Update Cmd NAME=Directory of archives
+  Cmd NAME=Directory of archivesOFFID==VCSCHK^VcsNoPkg /C=DARC
+
+  Set Update Cmd NAME=Extract (Checkout) current file
+  Cmd NAME=Extract (Checkout) current fileOFFID==VCSCHK^VcsNoPkg /C=GET
+
+  Set Update Cmd NAME=History (List) current file
+  Cmd NAME=History (List) current fileOFFID==VCSCHK^VcsNoPkg /C=LIST
+
+  Set Update Cmd NAME=Lock current file
+  Cmd NAME=Lock current fileOFFID==VCSCHK^VcsNoPkg /C=LOCK
+
+  Set Cmd NAME=Multi-Edit file from VCS archives
+  Cmd NAME=Properties current fileCMD=VCS^VcsCmds /C=PROPERTYTYPE=1OFFID==VCSCHK^VcsNoPkg /C=PROPERTYWCMD=2018
+
+  Set Update Cmd NAME=Put (Update) current file
+  Cmd NAME=Put (Update) current fileCMD=VCS^VcsCmds /C=PUTTYPE=1KEY=/KL=Shift+F12/K1=123/K2=3ICON=BT_VCS_108ICON2=BT_VCS_108_SHNDX=VCS Menu InterfaceOFFID==VCSCHK^VcsNoPkg /C=PUTWCMD=2009
+
+  Set Update Cmd NAME=Refresh (Browse) current file
+  Cmd NAME=Refresh (Browse) current fileCMD=VCS^VcsCmds /C=BROWSETYPE=1HNDX=VCS Menu InterfaceOFFID==VCSCHK^VcsNoPkg /C=BROWSEWCMD=2010
+
+  Set Update Cmd NAME=Unlock current file
+  Cmd NAME=Unlock current fileCMD=VCS^VcsCmds /C=UNLOCKTYPE=1ICON=BT_VCS_104ICON2=BT_VCS_104_SHNDX=VCS Menu InterfaceOFFID==VCSCHK^VcsNoPkg /C=UNLOCKWCMD=2011
+
+  Set Update Cmd NAME=Visual compare current file
+  Cmd NAME=Visual compare current fileCMD=VCS^VcsCmds /C=VIEWTYPE=1KEY=/KL=Alt+Shift+F12/K1=123/K2=11HNDX=VCS Menu InterfaceOFFID==VCSCHK^VcsNoPkg /C=VIEWWCMD=2012
+
+  ;
+  ; Change to update MAIN menu
+  ;
+  Set Page MAIN.MNU
+
+  ;
+  ; Add Minimize All to the Window menu
+  ;
+  Set Insert After
+  Set Mnu /1=Window/2=Arrange Icons/IN=2
+  Mnu MENU=/TX=M&inimize All/IN=2/SP=0WCMD=720
+
+  ;
+  ; Add Properties current file to the VCS menu
+  ;
+  Set Insert After
+  Set Mnu /1=Vcs/2=Multi-Edit files from archives.../IN=2
+  Mnu MENU=/TX=Pr&operties current file/IN=2/SP=0WCMD=2018
+  ;
+  ; Change to update MAIN menu
+  ;
+  Set Page MDI.MNU
+
+  ;
+  ; Add Customize Windowing to the MDI menu
+  ;
+  Set Insert After
+  Set Mnu /1=Language Setup/IN=1
+  Mnu MENU=/TX=Customize &windowing/IN=1/SP=0WCMD=930
+
+  ; <<< Update for Mew32 Beta 4 >>>
+
+  ;-------------------------------------
+  ; Changes to the command map
+  ;-------------------------------------
+
+  ;---------- File Operations ----------
+  Set Sec File Operations
+  Set Insert After
+
+  ; Add Command Shell command
+  Cmd NAME=Command ShellCMD=<Comspec>TYPE=2PROG=/WD=/F=1028/DM=0WCMD=113
+
+  ;--------- Search Operations ---------
+  Set Sec Search Operations
+
+  ; Add Search Word Forward command
+  Cmd NAME=Search Word ForwardCMD=Search^SearchWordTYPE=1KEY=/KL=Alt+Ctrl+Down/K1=40/K2=141WCMD=416
+
+  ; Add Search Word Backward command
+  Cmd NAME=Search Word BackwardCMD=Search^SearchWord /D=1TYPE=1KEY=/KL=Alt+Ctrl+Up/K1=38/K2=141WCMD=417
+
+  ; Add Send ftp command
+  Cmd NAME=Send ftpCMD=Ftp^FTPTransferCurrent /OP=0TYPE=1WCMD=418
+
+  ; Add Receive ftp command
+  Cmd NAME=Receive ftpCMD=Ftp^FTPTransferCurrent /OP=1TYPE=1WCMD=419
+
+  ; Add Project Manager command
+  Cmd NAME=Project ManagerCMD=Project^Project_ManagerTYPE=1PROG=/WD=/F=1028/DM=0WCMD=421
+
+  ; Set to replace only name, command line and button label fields
+  Set Fields I NAME= CMD= TBT=
+
+  if BRIEFNEW == <~!Upd_Map_Name>
+
+    ; --- Brief keymap ---
+
+    ; Change Multi-File search to File find
+    Set Replace Cmd NAME=Multi-File search
+    Cmd NAME=File findCMD=FsTYPE=1KEY=/KL=Ctrl+F/K1=70/K2=5ICON=BT_SR_103ICON2=BT_SR_103_SHNDX=Multiple File SearchWCMD=404
+
+    ; Change Multi-file search and replace to File replace
+    Set Replace Cmd NAME=Multi-File search and replace
+    Cmd NAME=File replaceCMD=Fs /M=1TYPE=1KEY=/KL=Ctrl+Shift+F/K1=70/K2=7ICON=BT_SR_104ICON2=BT_SR_104_SHNDX=Multiple File Search and ReplaceWCMD=405
+
+    ; Change List matched files command line to use /N=1 instead of /N
+    Set Replace cmd NAME=List matched files
+    Cmd NAME=List matched filesCMD=Fs /N=1TYPE=1ICON=BT_SR_105ICON2=BT_SR_105_STBT=ListHNDX=List Files from Last SearchWCMD=406
+
+  else
+
+    ; --- Other keymaps ---
+
+    ; Change Search to Find
+    Set Replace Cmd NAME=Search
+    Cmd NAME=FindCMD=SearchTYPE=1KEY=/KL=F5/K1=116/K2=1ICON=BT_SR_100ICON2=BT_SR_100_STBT=FindHNDX=SearchXMIN=1WCMD=401
+
+    ; Change Search and Replace to Replace
+    Set Replace Cmd NAME=Search and Replace
+    Cmd NAME=ReplaceCMD=S_ReplTYPE=1KEY=/KL=Shift+F5/K1=116/K2=3ICON=BT_SR_101ICON2=BT_SR_101_STBT=ReplaceHNDX=Search and ReplaceXMIN=1WCMD=403
+
+    ; Change Multiple file search to File find
+    Set Replace Cmd NAME=Multiple file search
+    Cmd NAME=File findCMD=FsTYPE=1KEY=/KL=Ctrl+F/K1=70/K2=5ICON=BT_SR_103ICON2=BT_SR_103_STBT=File findHNDX=Multiple File SearchWCMD=405
+
+    ; Change Multiple file search/replace to File replace
+    Set Replace Cmd NAME=Multiple file search/replace
+    Cmd NAME=File replaceCMD=Fs /M=1TYPE=1KEY=/KL=Ctrl+Shift+F/K1=70/K2=7ICON=BT_SR_104ICON2=BT_SR_104_STBT=File replaceHNDX=Multiple File Search and ReplaceWCMD=406
+
+    ; Change List file from search to List matched files
+    Set Replace Cmd NAME=List files from search
+    Cmd NAME=List matched filesCMD=Fs /N=1TYPE=1KEY=/KL=Ctrl+G/K1=71/K2=5ICON=BT_SR_105ICON2=BT_SR_105_STBT=ListHNDX=List Files from Last SearchWCMD=407
+
+  endif
+
+  ; Reset to defaults
+  Set Fields
+
+  ;---------- Setup Operations ---------
+
+  ;-------------------------------------
+  ; Changes to the MAIN menu
+  ;-------------------------------------
+  Set Page MAIN.MNU
+
+  ;------------- File Menu -------------
+
+  ; Add Command Shell to File menu
+  Set Insert Before
+  Set Mnu /1=File/2=Exit/IN=2
+  Mnu MENU=/TX=Command S&hell/IN=2/SP=0WCMD=113
+
+  ; Add Project Manager menu entry
+  Mnu MENU=/TX=Pro&ject Manager.../IN=2/SP=0WCMD=421
+
+  Set Insert After
+
+  ; Add Send/Receive ftp menu entries
+  Set Mnu /1=File/2=Sen&d file.../IN=2
+  Mnu MENU=/TX=Send &ftp.../IN=2/SP=0WCMD=418
+  Mnu MENU=/TX=Receive f&tp.../IN=2/SP=0WCMD=419
+
+  ;------------ Search Menu ------------
+
+  ; Set to replace only Menu fields
+  Set Fields I MENU=
+
+  if BRIEFNEW == <~!Upd_Map_Name>
+
+    ; --- Brief keymap ---
+
+    ; Change Multi-File Search to File Find
+    Set Replace Mnu /1=Search/2=Multi-File Search/IN=2
+    Mnu MENU=/TX=&File Find.../IN=2/SP=0WCMD=404
+
+    ; Change Multi-File Search and Replace to File Replace
+    Set Replace Mnu /1=Search/2=Multi-File Search and Replace/IN=2
+    Mnu MENU=/TX=File Re&place.../IN=2/SP=0WCMD=405
+
+    ; Change List Files From Last Search to List Matched Files
+    Set Replace Mnu /1=Search/2=List Files From Last Search/IN=2
+    Mnu MENU=/TX=List Matched Files.../IN=2/SP=0WCMD=406
+
+  else
+
+    ; --- Other keymaps ---
+
+    ; Change Search to Find
+    Set Replace Mnu /1=Search/2=Search.../IN=2
+    Mnu MENU=/TX=Fin&d.../IN=2/SP=0WCMD=401
+
+    ; Change Search and Replace to Replace
+    Set Replace Mnu /1=Search/2=Search and Replace.../IN=2
+    Mnu MENU=/TX=&Replace.../IN=2/SP=0WCMD=403
+
+    ; Change Multiple File Search to File Find
+    Set Replace Mnu /1=Search/2=Multiple File Search.../IN=2
+    Mnu MENU=/TX=&File Find.../IN=2/SP=0WCMD=405
+
+    ; Delete List Files from Last Search... to move after File Replace...
+    Set Func Delete
+    Mnu MENU=/TX=&List Files from Last Search.../IN=2/SP=0WCMD=407
+
+    ; Change Multiple File Search and Replace to File Replace
+    Set Replace Mnu /1=Search/2=Multiple File Search and Replace.../IN=2
+    Mnu MENU=/TX=File Re&place.../IN=2/SP=0WCMD=406
+
+    ; Add List Matched Files after File replace...
+    Mnu MENU=/TX=&List Matched Files.../IN=2/SP=0WCMD=407
+
+  endif
+
+  ; Reset to defaults
+  Set Fields
+
+  ;-------------------------------------
+  ; Changes to the CONTEXT menu
+  ;-------------------------------------
+
+  ;-------------------------------------
+  ; Changes to the MDI menu
+  ;-------------------------------------
+  Set Page MDI.MNU
+
+  ; Add Hide at beginning of menu
+  ;
+  Set Insert Before
+  Mnu MENU=/TX=&Hide/IN=1/SP=0WCMD=708
+
+  ;-------------------------------------
+  ; Changes to the Main toolbar
+  ;-------------------------------------
+  Set Tbx Main
+
+  ; Reverse Undo and Redo buttons
+  ;
+  Set Func Delete
+  ; Redo
+  Btn WCMD=500
+
+  Set Func Add
+  Set Insert After
+  ; Undo
+  Set Btn 501
+  ; Redo
+  Btn WCMD=500
+
+  ;-------------------------------------
+  ; Changes to the command map
+  ;-------------------------------------
+
+  ;---------- File Operations ----------
+
+  ;---------- Block Operations ---------
+  Set Sec Block Operations
+
+  Cmd NAME=Block MacrosCMD=100TYPE=6KEY=/KL=Ctrl+K/K1=75/K2=5PROG=/WD=/F=1028/DM=0XMIN=1WCMD=230
+  Cmd NAME=Clear BlockCMD=Block^ClearTYPE=1KEY=/KL=C/K1=67/K2=1PROG=/WD=/F=1028/DM=0OFFID==CHECKBLOCKMD=100XMIN=1MR=1WCMD=231
+  Cmd NAME=Fill BlockCMD=Block^FillBlockTYPE=1KEY=/KL=F/K1=70/K2=1PROG=/WD=/F=1028/DM=0OFFID==CHECKBLOCKMD=100XMIN=1MR=1WCMD=232
+  Cmd NAME=Fill Block UpCMD=Block^FillUpTYPE=1KEY=/KL=U/K1=85/K2=1PROG=/WD=/F=0/DM=0OFFID==CHECKBLOCKMD=100XMIN=1MR=1WCMD=233
+  Cmd NAME=Fill Block DownCMD=Block^FillDownTYPE=1KEY=/KL=D/K1=68/K2=1PROG=/WD=/F=1028/DM=0OFFID==CHECKBLOCKMD=100XMIN=1MR=1WCMD=234
+  Cmd NAME=Fill Paragraph, BlockCMD=Block^FillParagraphTYPE=1KEY=/KL=P/K1=80/K2=1PROG=/WD=/F=1028/DM=0OFFID==CHECKBLOCKMD=100XMIN=1MR=1WCMD=235
+  Cmd NAME=Fill Series, Block (Prompt)CMD=Block^FillSeriesTYPE=1KEY=/KL=R/K1=82/K2=1PROG=/WD=/F=0/DM=0OFFID==CHECKBLOCKMD=100XMIN=1MR=1WCMD=236
+  Cmd NAME=Fill Series, BlockCMD=Block^FillSeries /M=1TYPE=1KEY=/KL=T/K1=84/K2=1PROG=/WD=/F=0/DM=0OFFID==CHECKBLOCKMD=100XMIN=1MR=1WCMD=237
+  Cmd NAME=Fill SmartCMD=Block^SmartFillTYPE=1KEY=/KL=S/K1=83/K2=1PROG=/WD=/F=1028/DM=0OFFID==CHECKBLOCKMD=100XMIN=1MR=1WCMD=238
+
+  ;--------- Search Operations ---------
+
+  ;---------- Setup Operations ---------
+
+  ;-------------------------------------
+  ; Changes to the MAIN menu
+  ;-------------------------------------
+  Set Page MAIN.MNU
+
+  Set Mnu /1=Block/2=Delete Block/IN=2
+
+  Mnu MENU=/TX=Bloc&k Operations/IN=2/SP=0WCMD=0
+  Mnu MENU=/TX=&Clear Block/IN=3/SP=0WCMD=231
+  Mnu MENU=/TX=&Fill Block/IN=3/SP=0WCMD=232
+  Mnu MENU=/TX=Fill Block &Up/IN=3/SP=0WCMD=233
+  Mnu MENU=/TX=Fill Block &Down/IN=3/SP=0WCMD=234
+  Mnu MENU=/TX=Fill &Paragraph/IN=3/SP=0WCMD=235
+  Mnu MENU=/TX=Fill Se&ries/IN=3/SP=0WCMD=236
+  Mnu MENU=/TX=Fill &Smart/IN=3/SP=0WCMD=238
+
+  ;**** Updates to beta 7 ****
+
+  ;-------------------------------------
+  ; Changes to the command map
+  ;-------------------------------------
+
+  ;--------- Search Operations ---------
+  Set Sec Search Operations
+
+  ; Delete so the following can be move to the Project Manager section
+  Set Func Delete
+  Cmd NAME=Send ftpCMD=Ftp^FTPTransferCurrent /OP=2TYPE=1WCMD=418
+  Cmd NAME=Receive ftpCMD=Ftp^FTPTransferCurrent /OP=1TYPE=1WCMD=419
+  Cmd NAME=Project ManagerCMD=Project^Project_ManagerTYPE=1PROG=/WD=/F=1028/DM=0WCMD=421
+  Set Func Add
+
+  ; Add Search Options
+  Cmd NAME=Search OptionsCMD=SrchOptionsDlgTYPE=1WCMD=418
+
+  ;---------- Project Manager ----------
+  Set Sec Text Operations
+  Set Insert After
+  Sec Project Manager
+
+  Cmd NAME=Project SetCMD=Project^_ProjectSetDlgTYPE=1TBT=Project SetWCMD=1500
+  Cmd NAME=Project Release BuildCMD=Project^ProjectStartTool /NAME=!PrjReleaseBuildTYPE=1TBT=Release BuildOFFID==Project^ProjectInUseWCMD=1502
+  Cmd NAME=Project Debug BuildCMD=Project^ProjectStartTool /NAME=!PrjDebugBuildTYPE=1TBT=Debug BuildOFFID==Project^ProjectInUseWCMD=1503
+  Cmd NAME=Project Release MakeCMD=Project^ProjectStartTool /NAME=!PrjReleaseMakeTYPE=1TBT=Release MakeOFFID==Project^ProjectInUseWCMD=1504
+  Cmd NAME=Project Debug MakeCMD=Project^ProjectStartTool /NAME=!PrjDebugMakeTYPE=1TBT=Debug MakeOFFID==Project^ProjectInUseWCMD=1505
+  Cmd NAME=Project DebugCMD=Project^ProjectStartTool /NAME=!PrjDebugTYPE=1TBT=DebugOFFID==Project^ProjectInUseWCMD=1506
+  Cmd NAME=Project OptionsCMD=Project^_ProjectOptionsDlgTYPE=1TBT=Project OptionsOFFID==Project^ProjectInUseWCMD=1507
+  Cmd NAME=Project ManagerCMD=Project^Project_ManagerTYPE=1PROG=/WD=/F=1028/DM=0OFFID==Project^ProjectInUseWCMD=1508
+  Cmd NAME=Send ftpCMD=Ftp^FTPTransferCurrent /OP=2TYPE=1WCMD=1509
+  Cmd NAME=Receive ftpCMD=Ftp^FTPTransferCurrent /OP=1TYPE=1WCMD=1510
+
+  ;--------- Window Operations ---------
+  Set Sec Window Operations
+
+  ; Add Unsplit window command
+  Cmd NAME=UnsplitCMD=Window^WinOp /T=14TYPE=1HNDX=UnsplitOFFID=!WIN_DIS_1XMIN=1WCMD=719
+
+  ;--------- Other Operations ----------
+  Set Sec Other Operations
+
+  Cmd NAME=CMac Language HelpCMD=MewHelp /H=CMacWin^TYPE=1WCMD=837
+
+  ;-------------------------------------
+  ; Changes to the MAIN menu
+  ;-------------------------------------
+  Set Page MAIN.MNU
+
+  ;------------- File Menu -------------
+
+  ; Delete following to be moved to Project Menu
+  Set Func Delete
+  Set Mnu /1=File
+  Mnu MENU=/TX=Send ftp.../IN=2/SP=0WCMD=418
+  Mnu MENU=/TX=Receive ftp.../IN=2/SP=0WCMD=419
+  Mnu MENU=/TX=Project Manager.../IN=2/SP=0WCMD=421
+  Set Func Add
+
+  ;------------ Search Menu ------------
+
+  ; Add Search Options menu entry
+  Set Mnu /1=Search/2=List Matched Files.../IN=2
+  Set Insert After
+  Mnu MENU=/TX=&Search Options.../IN=2/SP=0WCMD=418
+  IfRc == 0
+    Set Insert Before
+    Mnu MENU=/TX=/IN=2/SP=1WCMD=6969
+    Set Insert After
+  EndIf
+
+  ;----------- Project Menu ------------
+
+  ; Add Project Menu
+  Set Mnu /1=Text/IN=1
+  Set Insert After
+  Mnu MENU=/TX=&Project/IN=1/SP=0
+  Mnu MENU=/TX=&Set.../IN=2/SP=0WCMD=1500
+  Mnu MENU=/TX=&View/IN=2/SP=0WCMD=1508
+  Mnu MENU=/TX=/IN=2/SP=1WCMD=6969
+  Mnu MENU=/TX=Build &Release/IN=2/SP=0WCMD=1502
+  Mnu MENU=/TX=&Build Debug/IN=2/SP=0WCMD=1503
+  Mnu MENU=/TX=Make R&elease/IN=2/SP=0WCMD=1504
+  Mnu MENU=/TX=&Make Debug/IN=2/SP=0WCMD=1505
+  Mnu MENU=/TX=/IN=2/SP=1WCMD=6969
+  Mnu MENU=/TX=&Debug/IN=2/SP=0WCMD=1506
+  Mnu MENU=/TX=/IN=2/SP=1WCMD=6969
+  Mnu MENU=/TX=&Send file by Ftp/IN=2/SP=0WCMD=1509
+  Mnu MENU=/TX=Receive file by Ftp/IN=2/SP=0WCMD=1510
+  Mnu MENU=/TX=/IN=2/SP=1WCMD=6969
+  Mnu MENU=/TX=&Options.../IN=2/SP=0WCMD=1507
+
+  ;------------ Window Menu ------------
+
+  Set Mnu /1=Window/2=Split.../IN=2
+  Mnu MENU=/TX=Unsplit/IN=2/SP=0WCMD=719
+
+  ;------------- Help Menu -------------
+
+  ; Add CMac Language Help
+  Set Mnu /1=Help/2=Search for Help on.../IN=2
+  Mnu MENU=/TX=CMac &Language/IN=2/SP=0WCMD=837
+
+  ;-------------------------------------
+  ; Changes to the CONTEXT menu
+  ;-------------------------------------
+  Set Page CONTEXT.MNU
+
+  Set Mnu /1=Paste/IN=1
+  Mnu MENU=/TX=&Receive ftp/IN=1/SP=0WCMD=1510
+  Set Insert Before
+  Mnu MENU=/TX=&Send ftp/IN=1/SP=0WCMD=1509
+  IfRc == 0
+    Mnu MENU=/TX=/IN=1/SP=1WCMD=6969
+  EndIf
+  Set Insert After
+
+
+  ;**** Updates to beta 8 / RC1 ****
+
+  ;---------- Cursor Movement ----------
+  Set Sec Cursor Movement
+  Cmd NAME=Line to Top of WindowCMD=TopWin /ML=1TYPE=1ICON=BT_GN_127ICON2=BT_GN_127_SXMIN=1WCMD=375
+  Cmd NAME=Line to Bottom of WindowCMD=BotWin /ML=1TYPE=1ICON=BT_GN_127ICON2=BT_GN_127_SXMIN=1WCMD=376
+
+
+  ;--------- Search Operations ---------
+  Set Sec Search Operations
+  Cmd NAME=Complete (search backward)CMD=complete /M=0TYPE=1KEY=/KL=Ctrl+,/K1=188/K2=5WCMD=421
+  Cmd NAME=Complete (search forward)CMD=complete /M=1TYPE=1KEY=/KL=Ctrl+./K1=190/K2=5WCMD=422
+  Cmd NAME=Extend completionCMD=complete /M=2TYPE=1KEY=/KL=Ctrl+Shift+,/K1=188/K2=7KEY2=/KL=Ctrl+Shift+./K1=190/K2=7WCMD=423
+  Cmd NAME=Set Random Mark 0CMD=Text^Set_Mark 10TYPE=1ICON=BT_SR_109ICON2=BT_SR_109_STBT=Set MarkHNDX=Set Random Access MarkXMIN=1WCMD=430
+  Cmd NAME=Set Random Mark 1CMD=Text^Set_Mark 1TYPE=1ICON=BT_SR_109ICON2=BT_SR_109_STBT=Set MarkHNDX=Set Random Access MarkXMIN=1WCMD=431
+  Cmd NAME=Set Random Mark 2CMD=Text^Set_Mark 2TYPE=1ICON=BT_SR_109ICON2=BT_SR_109_STBT=Set MarkHNDX=Set Random Access MarkXMIN=1WCMD=432
+  Cmd NAME=Set Random Mark 3CMD=Text^Set_Mark 3TYPE=1ICON=BT_SR_109ICON2=BT_SR_109_STBT=Set MarkHNDX=Set Random Access MarkXMIN=1WCMD=433
+  Cmd NAME=Set Random Mark 4CMD=Text^Set_Mark 4TYPE=1ICON=BT_SR_109ICON2=BT_SR_109_STBT=Set MarkHNDX=Set Random Access MarkXMIN=1WCMD=434
+  Cmd NAME=Set Random Mark 5CMD=Text^Set_Mark 5TYPE=1ICON=BT_SR_109ICON2=BT_SR_109_STBT=Set MarkHNDX=Set Random Access MarkXMIN=1WCMD=435
+  Cmd NAME=Set Random Mark 6CMD=Text^Set_Mark 6TYPE=1ICON=BT_SR_109ICON2=BT_SR_109_STBT=Set MarkHNDX=Set Random Access MarkXMIN=1WCMD=436
+  Cmd NAME=Set Random Mark 7CMD=Text^Set_Mark 7TYPE=1ICON=BT_SR_109ICON2=BT_SR_109_STBT=Set MarkHNDX=Set Random Access MarkXMIN=1WCMD=437
+  Cmd NAME=Set Random Mark 8CMD=Text^Set_Mark 8TYPE=1ICON=BT_SR_109ICON2=BT_SR_109_STBT=Set MarkHNDX=Set Random Access MarkXMIN=1WCMD=438
+  Cmd NAME=Set Random Mark 9CMD=Text^Set_Mark 9TYPE=1ICON=BT_SR_109ICON2=BT_SR_109_STBT=Set MarkHNDX=Set Random Access MarkXMIN=1WCMD=439
+  Cmd NAME=Get Random Mark 0CMD=Text^Get_Mark 10TYPE=1ICON=BT_SR_108ICON2=BT_SR_108_STBT=Get MarkHNDX=Retrieve Random Access MarkXMIN=1WCMD=440
+  Cmd NAME=Get Random Mark 1CMD=Text^Get_Mark 1TYPE=1ICON=BT_SR_108ICON2=BT_SR_108_STBT=Get MarkHNDX=Retrieve Random Access MarkXMIN=1WCMD=441
+  Cmd NAME=Get Random Mark 2CMD=Text^Get_Mark 2TYPE=1ICON=BT_SR_108ICON2=BT_SR_108_STBT=Get MarkHNDX=Retrieve Random Access MarkXMIN=1WCMD=442
+  Cmd NAME=Get Random Mark 3CMD=Text^Get_Mark 3TYPE=1ICON=BT_SR_108ICON2=BT_SR_108_STBT=Get MarkHNDX=Retrieve Random Access MarkXMIN=1WCMD=443
+  Cmd NAME=Get Random Mark 4CMD=Text^Get_Mark 4TYPE=1ICON=BT_SR_108ICON2=BT_SR_108_STBT=Get MarkHNDX=Retrieve Random Access MarkXMIN=1WCMD=444
+  Cmd NAME=Get Random Mark 5CMD=Text^Get_Mark 5TYPE=1ICON=BT_SR_108ICON2=BT_SR_108_STBT=Get MarkHNDX=Retrieve Random Access MarkXMIN=1WCMD=445
+  Cmd NAME=Get Random Mark 6CMD=Text^Get_Mark 6TYPE=1ICON=BT_SR_108ICON2=BT_SR_108_STBT=Get MarkHNDX=Retrieve Random Access MarkXMIN=1WCMD=446
+  Cmd NAME=Get Random Mark 7CMD=Text^Get_Mark 7TYPE=1ICON=BT_SR_108ICON2=BT_SR_108_STBT=Get MarkHNDX=Retrieve Random Access MarkXMIN=1WCMD=447
+  Cmd NAME=Get Random Mark 8CMD=Text^Get_Mark 8TYPE=1ICON=BT_SR_108ICON2=BT_SR_108_STBT=Get MarkHNDX=Retrieve Random Access MarkXMIN=1WCMD=448
+  Cmd NAME=Get Random Mark 9CMD=Text^Get_Mark 9TYPE=1ICON=BT_SR_108ICON2=BT_SR_108_STBT=Get MarkHNDX=Retrieve Random Access MarkXMIN=1WCMD=449
+
+
+  ;---------- Text Operations ----------
+  Set Sec Text Operations
+  Cmd NAME=Open SpaceCMD=Text^OpenSpaceTYPE=1WCMD=523
+  Cmd NAME=LowerCase WordCMD=Text^ChngCase /U=0/T=1TYPE=1ICON=BT_ED_121ICON2=BT_ED_121_SXMIN=1WCMD=524
+  Cmd NAME=UpperCase WordCMD=Text^ChngCase /U=1/T=1TYPE=1ICON=BT_ED_122ICON2=BT_ED_122_SXMIN=1WCMD=525
+
+
+  ;---------- Project Manager ----------
+  Set Sec Project Manager
+  Cmd NAME=Add Current file to ProjectCMD=AddCurrentToProjectTYPE=1OFFID==Project^ProjectInUseWCMD=1511
+
+  ; Add disable checks to Send and Receive Ftp
+  Set Fields I OFFID=
+  Set Replace Cmd NAME=Send ftp
+  Cmd NAME=Send ftpCMD=Ftp^FtpTransferCurrent /OP=2TYPE=1OFFID==Ftp^FtpInUseWCMD=1509
+
+  Set Replace Cmd NAME=Receive ftp
+  Cmd NAME=Receive ftpCMD=Ftp^FtpTransferCurrent /OP=1TYPE=1OFFID==Ftp^FtpInUseWCMD=1510
+
+  ; Reset Fields to include all
+  Set Fields
+
+
+  ;--------- Window Operations ---------
+  Set Sec Window Operations
+
+  ; Update window resize commands to allow them to be disabled
+  Set Fields I OFFID=
+  Set Replace Cmd NAME=Minimize
+  Cmd NAME=MinimizeCMD=WINDOW^WINOP /T=10TYPE=1ICON=BT_WN_117ICON2=BT_WN_117_SOFFID==NoWinResizeWCMDID=~MIN_WCMD_IDXMIN=1WCMD=711
+
+  Set Replace Cmd NAME=Minimize all windows
+  Cmd NAME=Minimize all windowsCMD=Window^MinimizeAllTYPE=1ICON=BT_WN_119ICON2=BT_WN_119_STBT=MINALLOFFID==NoWinResizeWCMD=720
+
+  Set Replace Cmd NAME=Cascade
+  Cmd NAME=CascadeCMD=WINDOW^Worganize /M=0TYPE=1ICON=BT_WN_100ICON2=BT_WN_100_SHNDX=CascadeOFFID==NoWinResizeWCMD=714
+
+  Set Replace Cmd NAME=Tile Horizontal
+  Cmd NAME=Tile HorizontalCMD=WINDOW^Worganize /M=3TYPE=1ICON=BT_WN_102ICON2=BT_WN_102_SHNDX=Tile HorizontalOFFID==NoWinResizeWCMD=715
+
+  Set Replace Cmd NAME=Tile Vertical
+  Cmd NAME=Tile VerticalCMD=WINDOW^Worganize /M=1TYPE=1ICON=BT_WN_101ICON2=BT_WN_101_SHNDX=Tile VerticalOFFID==NoWinResizeWCMD=716
+
+  Set Replace Cmd NAME=Arrange Icons
+  Cmd NAME=Arrange IconsCMD=WINDOW^WIN_ICON_ARRANGETYPE=1ICON=BT_WN_106ICON2=BT_WN_106_SHNDX=Arrange IconsOFFID==NoWinResizeWCMD=717
+
+  ; Reset Fields to include all
+  Set Fields
+
+
+  ;--------- Other Operations ---------
+  Set Sec Other Operations
+  Cmd NAME=Key AssignmentCMD=KeyTest^Find_AssignTYPE=1KEY=/KL=Alt+K/K1=75/K2=9WCMD=838
+
+
+  ;--------- Setup Operations ---------
+  Set Sec Setup Operations
+
+  ; Update Context command to include application key
+  Set Replace Cmd NAME=Context/Right button menu
+  Set Fields I KEY2=
+  Cmd NAME=Context/Right button menuCMD=ContextMenuTYPE=1KEY=/KL=Esc/K1=27/K2=1KEY2=/KL=Application/K1=93/K2=129ICON=BT_SETUP_113ICON2=BT_SETUP_113_SWCMD=905
+  Set Fields
+
+
+  ;-------------------------------------
+  ; Changes to the MAIN menu
+  ;-------------------------------------
+  ;Set Page MAIN.MNU
+
+  ;------------ Search Menu ------------
+  Set Mnu /1=Search/2=Incremental Search/IN=2
+  Mnu MENU=/TX=Co&mplete/IN=2/SP=0WCMD=0
+  Mnu MENU=/TX=&Backward Search/IN=3/SP=0WCMD=421
+  Mnu MENU=/TX=&Forward Search/IN=3/SP=0WCMD=422
+  Mnu MENU=/TX=&Extend Completion/IN=3/SP=0WCMD=423
+
+  ;----------- Project Menu ------------
+  Set Replace Mnu /1=Project/2=Send file by Ftp/IN=2
+  Mnu MENU=/TX=Send file by &Ftp/IN=2/SP=0WCMD=1509
+
+  Set Replace Mnu /1=Project/2=Receive file by Ftp/IN=2
+  Mnu MENU=/TX=Receive file by F&tp/IN=2/SP=0WCMD=1510
+
+  Mnu MENU=/TX=&Add file to project/IN=2/SP=0WCMD=1511
+
+  ;------------ Window Menu ------------
+
+  Set Replace Mnu /1=Window/2=Next/IN=2
+  Mnu MENU=/TX=&Next/IN=2/SP=0WCMD=705
+
+  Set Replace Mnu /1=Window/2=Prev/IN=2
+  Mnu MENU=/TX=&Previous/IN=2/SP=0WCMD=706
+
+  Set Replace Mnu /1=Window/2=Previous/IN=2
+  Mnu MENU=/TX=&Previous/IN=2/SP=0WCMD=706
+
+  Set Replace Mnu /1=Window/2=Unsplit/IN=2
+  Mnu MENU=/TX=&Unsplit/IN=2/SP=0WCMD=719
+
+  Set Replace Mnu /1=Window/2=Unlink/IN=2
+  Mnu MENU=/TX=Unlink/IN=2/SP=0WCMD=713
+
+
+  ;-------------------------------------
+  ; Changes to the CONTEXT menu
+  ;-------------------------------------
+  Set Page CONTEXT.MNU
+
+  Set Mnu /1=Receive ftp/IN=1
+  Mnu MENU=/TX=&Add current file to project/IN=1/SP=0WCMD=1511
+endif

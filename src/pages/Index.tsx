@@ -1,17 +1,21 @@
 import { useState, useCallback } from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Satellite, Telescope, BarChart3 } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Satellite, Telescope, BarChart3, RefreshCw } from "lucide-react";
 import { logger } from "@/lib/logger";
 import { SpacecraftList } from "@/components/SpacecraftList";
 import { ObservationsList } from "@/components/ObservationsList";
 import { PhotometricChart } from "@/components/PhotometricChart";
 import { InfoPanel } from "@/components/InfoPanel";
+import { useQueryClient } from '@tanstack/react-query';
+import { satelliteKeys } from '@/services/api';
 
 import { ObservationListItemDTO } from "@/types/api";
 
 export default function Index() {
   const [selectedSpacecraft, setSelectedSpacecraft] = useState<string | null>(null);
   const [selectedObservation, setSelectedObservation] = useState<ObservationListItemDTO | null>(null);
+  const queryClient = useQueryClient();
 
   const handleSpacecraftSelect = (spacecraftId: string) => {
     setSelectedSpacecraft(spacecraftId);
@@ -28,6 +32,16 @@ export default function Index() {
     });
   }, []);
 
+  // Функция для обновления списка спутников
+  const handleRefreshSatellites = async () => {
+    try {
+      await queryClient.invalidateQueries({ queryKey: satelliteKeys.lists() });
+      logger.info('Index', 'Satellites list refreshed');
+    } catch (error) {
+      logger.error('Index', 'Failed to refresh satellites list', { error });
+    }
+  };
+
   return (
     <div className="h-screen flex flex-col overflow-hidden">
       <div className="flex items-center gap-2 p-3 border-b border-border flex-shrink-0">
@@ -40,9 +54,20 @@ export default function Index() {
         <div className="w-72 flex-shrink-0">
           <Card className="h-full flex flex-col overflow-hidden">
             <CardHeader className="pb-2">
-              <CardTitle className="flex items-center gap-2 text-base">
-                <Satellite className="h-4 w-4" />
-                Спутники
+              <CardTitle className="flex items-center justify-between text-base">
+                <div className="flex items-center gap-2">
+                  <Satellite className="h-4 w-4" />
+                  Спутники
+                </div>
+                <Button
+                  variant="ghost"
+                  size="sm"
+                  onClick={handleRefreshSatellites}
+                  className="h-6 w-6 p-0"
+                  title="Обновить список спутников"
+                >
+                  <RefreshCw className="h-3 w-3" />
+                </Button>
               </CardTitle>
             </CardHeader>
             <CardContent className="p-0 flex-1">

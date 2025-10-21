@@ -5,7 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { useToast } from "@/hooks/use-toast";
 import { logger } from "@/lib/logger";
 import { Navigation } from "@/components/Navigation";
-import { EnvironmentSwitcher } from "@/components/EnvironmentSwitcher";
+import { ThemeProvider } from "@/contexts/ThemeContext";
 
 // Pages
 import Index from "@/pages/Index";
@@ -32,25 +32,26 @@ function App() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <Router future={{ 
-          v7_relativeSplatPath: true,
-          v7_startTransition: true 
-        }}>
-          <div className="min-h-screen bg-background">
-            <Navigation />
-            <EnvironmentSwitcher />
-            <Routes>
-              <Route path="/" element={<Index />} />
-              <Route path="/upload" element={<Upload />} />
-              <Route path="/analytics" element={<Analytics />} />
-              <Route path="/logs" element={<Logs />} />
-              <Route path="*" element={<NotFound />} />
-            </Routes>
-          </div>
-        </Router>
-        <Toaster />
-      </TooltipProvider>
+      <ThemeProvider>
+        <TooltipProvider>
+          <Router future={{ 
+            v7_relativeSplatPath: true,
+            v7_startTransition: true 
+          }}>
+            <div className="min-h-screen bg-background">
+              <Navigation />
+              <Routes>
+                <Route path="/" element={<Index />} />
+                <Route path="/upload" element={<Upload />} />
+                <Route path="/analytics" element={<Analytics />} />
+                <Route path="/logs" element={<Logs />} />
+                <Route path="*" element={<NotFound />} />
+              </Routes>
+            </div>
+          </Router>
+          <Toaster />
+        </TooltipProvider>
+      </ThemeProvider>
     </QueryClientProvider>
   );
 }

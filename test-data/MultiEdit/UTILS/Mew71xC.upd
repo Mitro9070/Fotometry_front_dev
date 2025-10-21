@@ -1,0 +1,735 @@
+;
+; Update WCMDMAP.DB for MEW 7.10
+;
+; Turn on Logging
+;
+Set Log On
+;
+; Open the command map file
+;
+Set File <~!UPD_MAP_NAME>
+
+
+
+
+;
+; Update Delteting Text commands
+;
+Set Sec Deleting Text
+;
+; Change Backspace to run a macro
+;
+Set Update Cmd NAME=Backspace
+Set Fields I CMD= TYPE=
+Cmd NAME=BackspaceCMD=BsKeyTYPE=1KEY=/KL=Backspace/K1=8/K2=1KEY2=/KL=Shift+Backspace/K1=8/K2=3XMIN=1WCMD=301
+
+;
+; Update Cursor Movement commands
+;
+Set Sec Cursor Movement
+;
+; Remove Ctrl+E key
+;
+Set Update Cmd NAME=Top of Block
+Set Fields I KEY= KEY2=
+Cmd NAME=Top of BlockCMD=TOPBLOCKTYPE=1ICON=BT_GN_127ICON2=BT_GN_127_SXMIN=1WCMD=370
+;
+; Remove Ctrl+Z key
+;
+Set Update Cmd NAME=Bottom of Block
+Set Fields I KEY= KEY2=
+Cmd NAME=Bottom of BlockCMD=ENDBLOCKTYPE=1ICON=BT_GN_127ICON2=BT_GN_127_SXMIN=1WCMD=371
+;
+; Change WCmd and Bitmaps
+;
+Set Update Cmd NAME=Previous Changed Line
+Set Fields
+Cmd NAME=Previous Changed LineCMD=NextChgLine /BACK=1TYPE=1KEY=/KL=Alt+Shift+Up/K1=38/K2=139ICON=BT_SR_113ICON2=BT_SR_113_STBT=PrevChgXMIN=1WCMD=373
+;
+; Change WCmd and Bitmaps
+;
+Set Update Cmd NAME=Next Changed Line
+Set Fields
+Cmd NAME=Next Changed LineCMD=NextChgLineTYPE=1KEY=/KL=Alt+Shift+Down/K1=40/K2=139ICON=BT_SR_114ICON2=BT_SR_114_STBT=NextChgXMIN=1WCMD=374
+
+;
+; Update Search Operations
+;
+Set Sec Search Operations
+;
+; Add command "Clear Random Acces Mark" under section "Search Ooperations"
+;
+Cmd NAME=Clear Random Access MarkCMD=Clr_markTYPE=1WCMD=412
+;
+; Add Bookmark command
+;
+Cmd NAME=BookmarksCMD=Text^BookmarksTYPE=1KEY=/KL=Ctrl+M/K1=77/K2=5WCMD=414ICON=BT_SR_116ICON2=BT_SR_116_S
+
+; Add Global Expression Highlight
+Cmd NAME=Global Expression HighlightCMD=Search^GlobalExpHighlightTYPE=1KEY=/KL=Ctrl+Shift+H/K1=72/K2=7ICON=BT_SR_117ICON2=BT_SR_117_STBT=HighXMIN=1WCMD=420
+
+;
+; Update Setup Operations
+;
+Set Sec Setup Operations
+Cmd NAME=Extension SetupCMD=MEWSETUP^EXTENSTYPE=1ICON=BT_SETUP_104ICON2=BT_SETUP_104_SWCMD=903
+Cmd NAME=Extension Setup for Current FileCMD=MEWSETUP^EXTENS /CE=1TYPE=1ICON=BT_SETUP_104ICON2=BT_SETUP_104_SWCMD=921
+Set Update Cmd NAME=Language Setup
+Set Fields I CMD=
+Cmd NAME=Language SetupCMD=LANGUAGE^Lang_MenuTYPE=1ICON=BT_SETUP_108ICON2=BT_SETUP_108_STBT=LangWCMD=922
+Set Update Cmd NAME=Language Setup for Current File
+Cmd NAME=Language Setup for Current FileCMD=LANGUAGE^Lang_Menu /CE=1TYPE=1ICON=BT_SETUP_108ICON2=BT_SETUP_108_STBT=LangWCMD=923
+
+
+;
+; Update Text Operations
+;
+Set Sec Text Operations
+
+
+; Add the Line Numbers toggle
+Set Update Cmd NAME=Line numbers
+cmd NAME=Line numbersTBT=LinenumCMD=ToggleLineNumbersTYPE=1CHECKED==IsLineNumbersOnWCMD=866
+
+
+;
+; Remove Ctrl+I key
+;
+Set Update Cmd NAME=Indent
+Set Fields I KEY= KEY2=
+Cmd NAME=IndentCMD=22TYPE=5ICON=BT_ED_124ICON2=BT_ED_124_SXMIN=1WCMD=519
+;
+; Remove Ctrl+U key
+;
+Set Update Cmd NAME=Undent
+Set Fields I KEY= KEY2=
+Cmd NAME=UndentCMD=23TYPE=5ICON=BT_ED_125ICON2=BT_ED_125_SXMIN=1WCMD=520
+
+;
+; Update the ruler command
+;
+Set Update Cmd NAME=Ruler
+Set Fields
+Cmd NAME=RulerCMD=TEXT^RULERTYPE=1KEY=/KL=Ctrl+Shift+R/K1=82/K2=7ICON=BT_ED_119ICON2=BT_ED_119_STBT=RulerHNDX=RulerCHECKED==TEXT^CheckRulerXMIN=1WCMD=511
+
+Cmd NAME=Set Ruler ZeroCMD=TEXT^SET_RULER_ZEROTYPE=1KEY=/KL=Ctrl+0/K1=48/K2=5WCMD=521
+;
+; Add command "Number Pad Enter" under section "Text Operations"
+;
+Cmd NAME=Number Pad EnterCMD=CRTYPE=1KEY=/KL=Num Enter/K1=13/K2=129TBT=CRWCMD=524
+
+
+;
+; Add Ctrl+Z key
+;
+Set Replace Cmd NAME=Undo
+Set Fields I KEY= KEY2=
+Cmd NAME=UndoCMD=UNDOTYPE=1KEY=/KL=Alt+Backspace/K1=8/K2=9KEY2=/KL=Ctrl+Z/K1=90/K2=5ICON=BT_ED_113ICON2=BT_ED_113_STBT=UndoHNDX=UndoXMIN=1WCMD=501
+
+;
+; Update Macro Operations
+;
+Set Sec Window Operations
+;
+; Add Record Checkmark
+;
+Set Update Cmd NAME=Macro Recording
+Set Fields I CHECKED=
+Cmd NAME=Macro RecordingCMD=67TYPE=5KEY=/KL=Alt+F10/K1=121/K2=9ICON=BT_GN_106ICON2=BT_GN_106_STBT=RecordCHECKED==KeyMac^RecordModeWCMD=606
+
+;
+; Update Window Operations
+;
+Set Sec Window Operations
+;
+; Add Alt+Ctrl+F6 key
+;
+Set Update Cmd NAME=Adjacent
+Set Fields I KEY= KEY2=
+Cmd NAME=AdjacentCMD=WINDOW^ADJACENT_WINTYPE=1KEY=/KL=Alt+Ctrl+F6/K1=117/K2=13ICON=BT_WN_116ICON2=BT_WN_116_SOFFID=!WIN_DIS_3XMIN=1WCMD=707
+
+;
+; Update Other Operations
+;
+Set Sec Other Operations
+;
+; Add the Backgound Task List command
+;
+Cmd NAME=Background Task ListCMD=WINEXEC^ExecTaskDlg /S=1TYPE=1OFFID==ExecQueryNoTasksWCMD=821
+;
+; Add new Edit Templates command
+;
+Set Update Cmd NAME=Edit Templates
+Set Fields X KEY= KEY2= WCMD=
+Cmd NAME=Edit TemplatesCMD=template^TMP_EDITTYPE=1ICON=BT_GN_116ICON2=BT_GN_116_SXMIN=1WCMD=815
+;
+; Add new Spacebar / Template expand command
+;
+Cmd NAME=Spacebar / Template expandCMD=SPACE /TEMPLATE=1TYPE=1KEY=/KL=Space/K1=32/K2=1ICON=BT_GN_115ICON2=BT_GN_115_SWCMD=823
+;
+; Add new Insert space (no template expand) command
+;
+Cmd NAME=Insert space (no template expand)CMD=SPACETYPE=1WCMD=824
+;
+; Add new Collapse text command
+;
+Cmd NAME=Collapse textCMD=CollapseTYPE=1ICON=BT_GN_129ICON2=BT_GN_129_STBT=CollapseHNDX=CollapseXMIN=1WCMD=825
+;
+; Add hex mode text command
+;
+Cmd NAME=Hex mode toggleCMD=HexTYPE=1ICON=BT_HEX_100ICON2=BT_HEX_100_SHNDX=HexCHECKED==HexEnabledXMIN=1WCMD=865
+;
+; Add new Composite Diff command
+;
+Cmd NAME=File compare - Composite Diff WindowCMD=fc_enabledTYPE=1ICON=BT_FL_114ICON2=BT_FL_114_STBT=CDifOFFID==fc^fc_enabledWCMDID=~fc_wcmd_CDifXMIN=1WCMD=834
+;
+; Add Find Previous Compiler Error comand
+;
+Cmd NAME=Find Previous Compiler ErrorCMD=CmpError /B=1TYPE=1KEY=/KL=Ctrl+Shift+F9/K1=120/K2=7ICON=BT_GN_109ICON2=BT_GN_109_STBT=PrvErrWCMD=835
+;
+; Macro moved from LANGUAGE.S to COMPILE.S ( Replace CMD= only )
+;
+Set Replace Cmd NAME=Compile a program
+Set Fields I CMD=
+Cmd NAME=Compile a programCMD=CompileTYPE=1KEY=/KL=F9/K1=120/K2=1ICON=BT_GN_104ICON2=BT_GN_104_STBT=CompWCMD=812
+IfRC != 0
+    ; Must be brief keymap
+    Set Replace Cmd NAME=Compile buffer
+    Set Fields I CMD=
+    Cmd NAME=Compile bufferCMD=CompileTYPE=1KEY=/KL=Alt+F10/K1=121/K2=9KEY2=/KL=Ctrl+F8/K1=119/K2=5ICON=BT_GN_104ICON2=BT_GN_104_SWCMD=810
+Endif
+
+;
+; Macro moved from LANGUAGE.S to CMPERROR.S ( Replace CMD= only )
+;
+Set Replace Cmd NAME=Find Next Compiler Error
+Set Fields I CMD=
+Cmd NAME=Find Next Compiler ErrorCMD=CmpErrorTYPE=1KEY=/KL=Shift+F9/K1=120/K2=3ICON=BT_GN_109ICON2=BT_GN_109_STBT=NextWCMD=814
+;
+; Macro moved from LANGUAGE.S to TEMPLATE.S ( Replace CMD= only )
+;
+Set Replace Cmd NAME=Expand Template
+Set Fields I CMD=
+Cmd NAME=Expand TemplateCMD=TemplateTYPE=1KEY=/KL=Alt+F9/K1=120/K2=9ICON=BT_GN_115ICON2=BT_GN_115_SXMIN=1WCMD=816
+;
+; Update command Line Drawing under section Other Operations
+; and add command LineDraw Toggle after it.
+;
+Set Update Cmd NAME=Line Drawing
+;
+; Replace everything when Fields is blank
+;
+Set Fields
+Cmd NAME=Line DrawingCMD=LINEDRAWTYPE=1ICON=BT_GN_128ICON2=BT_GN_128_SCHECKED=~linedraw_hdlgXMIN=1WCMD=860
+Cmd NAME=LineDraw ToggleCMD=LINEDRAW^LDTOGGLETYPE=1KEY=/KL=Ctrl+Shift+T/K1=84/K2=7WCMDID=~LD_WCMD_IDWCMD=861
+;
+; Add Goto Next and Prev Template Field commands
+;
+Cmd NAME=Next Template FieldCMD=TmpGotoFieldTYPE=1KEY=/KL=Ctrl+I/K1=73/K2=5TBT=NxtFldXMIN=1WCMD=832
+Cmd NAME=Prev Template FieldCMD=TmpGotoField /B=1TYPE=1KEY=/KL=Ctrl+U/K1=85/K2=5TBT=PrvFldXMIN=1WCMD=833
+
+;
+; Update Setup Operations
+;
+Set Sec Setup Operations
+;
+; Add add-on package install and manage commands after Menu Manager
+;
+Set Update Cmd NAME=Install Add-On Packages
+Cmd NAME=Install Add-On PackagesCMD=Update^InstallTYPE=1WCMD=909
+Set Update Cmd NAME=Manage Add-On Packages
+Cmd NAME=Manage Add-On PackagesCMD=Update^UnInstallTYPE=1WCMD=910
+;
+; Add Manage Help Path and Files command
+;
+Set Update Cmd NAME=Manage Help Path and Files
+Cmd NAME=Manage Help Path and FilesCMD=MEWHELP^HlpManageFilesTYPE=1PROG=/WD=/F=1028/DM=0WCMD=924
+;
+; Add Viewers Setup
+;
+Cmd NAME=Help Viewers SetupCMD=MEWHELP^HlpViewerSetupTYPE=1WCMD=925
+
+;
+; Update or Add Tag Backtrack command
+;
+Set Sec Multi-Tags Operations
+Set Update Cmd NAME=Tag Backtrack
+Cmd NAME=Tag BacktrackCMD=metags^tag_backtrackTYPE=1KEY=/KL=Alt+F11/K1=122/K2=9ICON=BT_TAGS_103ICON2=BT_TAGS_103_SWCMD=1110
+
+; Update or Add Bug report command
+;
+Set Sec Other Operations
+Set Update Cmd NAME=Execute Bug Report Macro
+Cmd NAME=Execute Bug Report MacroCMD=bugrep^bugrepTYPE=1WCMD=868
+
+; Add Open File Under cursor command.
+;
+Set Sec File Operations
+Cmd NAME=Open file under cursorCMD=MEUTIL1^CursorLoadFileTYPE=1ICON=BT_FL_119ICON2=BT_FL_119_SXMIN=1WCMD=130
+
+;
+; Update commands to add correct help links ( 7.10e )
+;
+Set Fields I HNDX=
+
+;
+; Search commands
+;
+Set Sec Search Operations
+Set Replace Cmd NAME=List Previous Occurrences
+Cmd NAME=List Previous OccurrencesHNDX=List Previous Occurrences
+; Brief
+Set Replace Cmd NAME=List Occurrences
+Cmd NAME=List OccurrencesHNDX=List Previous Occurrences
+
+Set Replace Cmd NAME=Global Expression Highlight
+Cmd NAME=Global Expression HighlightHNDX=Global Expression Highlight
+
+Set Replace Cmd NAME=Multiple file search
+Cmd NAME=Multiple file searchHNDX=Multiple File Search
+; Brief
+Set Replace Cmd NAME=Multi-File search
+NAME=Multi-File searchHNDX=Multiple File Search
+
+Set Replace Cmd NAME=Bookmarks
+Cmd NAME=BookmarksHNDX=Bookmarks
+
+;
+; Other commands
+;
+Set Sec Other Operations
+Set Replace Cmd NAME=Send mail
+Cmd NAME=Send mailHNDX=Send File
+
+Set Replace Cmd NAME=Exit
+Cmd NAME=ExitHNDX=Exit
+
+Set Replace Cmd NAME=Hex mode toggle
+Cmd NAME=Hex mode toggleHNDX=Hex Mode
+
+Set Replace Cmd NAME=File compare - Next difference
+Cmd NAME=File compare - Next differenceHNDX=Next difference
+
+Set Replace Cmd NAME=File compare - Previous difference
+Cmd NAME=File compare - Previous differenceHNDX=Previous difference
+
+Set Replace Cmd NAME=File compare - Report
+Cmd NAME=File compare - ReportHNDX=Difference Report
+
+Set Replace Cmd NAME=File compare - Composite Diff Window
+Cmd NAME=File compare - Composite Diff WindowHNDX=Composite Diff
+
+Set Replace Cmd NAME=Compile a program
+Cmd NAME=Compile a programHNDX=Compiling
+; Brief
+Set Replace Cmd NAME=Compile buffer
+Cmd NAME=Compile bufferHNDX=Compiling
+
+Set Replace Cmd NAME=Background Task List
+Cmd NAME=Background Task ListHNDX=Background Tasks
+
+Set Replace Cmd NAME=Find Next Compiler Error
+Cmd NAME=Find Next Compiler ErrorHNDX=Find Next Compiler Error
+
+Set Replace Cmd NAME=Expand Template
+Cmd NAME=Expand TemplateHNDX=Build Template
+
+Set Replace Cmd NAME=Edit Templates
+Cmd NAME=Edit TemplatesHNDX=Edit Template
+
+Set Replace Cmd NAME=Match Language Construct
+Cmd NAME=Match Language ConstructHNDX=Match Language Structure
+; Brief
+Set Replace Cmd NAME=Match brace for language
+Cmd NAME=Match brace for languageHNDX=Match Language Structure
+
+Set Replace Cmd NAME=Comment/Uncomment code
+Cmd NAME=Comment/Uncomment codeHNDX=Commenting Support
+
+Set Replace Cmd NAME=Ascii table
+Cmd NAME=Ascii tableHNDX=ASCII Table
+
+Set Replace Cmd NAME=Spell Checker
+Cmd NAME=Spell CheckerHNDX=Spell Check
+; Brief
+Set Replace Cmd NAME=Bring up spell check menu
+Cmd NAME=Bring up spell check menuHNDX=Spell Check
+
+Set Replace Cmd NAME=Calculator
+Cmd NAME=CalculatorHNDX=Calculator
+
+Set Replace Cmd NAME=Notebook
+Cmd NAME=NotebookHNDX=Notebook
+
+Set Replace Cmd NAME=Line Drawing
+Cmd NAME=Line DrawingHNDX=Linedraw
+
+;
+; Text commands
+;
+Set Sec Text Operations
+Set Replace Cmd NAME=Change Case
+Cmd NAME=Change CaseHNDX=Changing Case
+
+Set Replace Cmd NAME=Change Case Dialog
+Cmd NAME=Change Case DialogHNDX=Changing Case
+
+;
+; Macro commands
+;
+Set Sec Macro Operations
+Set Replace Cmd NAME=Run a macro
+Cmd NAME=Run a macroHNDX=Run a macro
+
+Set Replace Cmd NAME=Load a macro file
+Cmd NAME=Load a macro fileHNDX=Load a macro file
+
+Set Replace Cmd NAME=List All Macros
+Cmd NAME=List All MacrosHNDX=List All Macros
+
+Set Replace Cmd NAME=List All Globals
+Cmd NAME=List All GlobalsHNDX=List All Globals
+
+;
+; Setup commands
+;
+Set Sec Setup Operations
+Set Replace Cmd NAME=Install Add-On Packages
+Cmd NAME=Install Add-On PackagesHNDX=Install Add-On Package
+
+Set Replace Cmd NAME=Manage Add-On Packages
+Cmd NAME=Manage Add-On PackagesHNDX=Manage Add-On Packages
+
+Set Replace Cmd NAME=Customize
+Cmd NAME=CustomizeHNDX=Customize Dialog Box
+
+;
+; Window commands
+;
+Set Sec Window Operations
+Set Replace Cmd NAME=Split
+Cmd NAME=SplitHNDX=Split
+
+Set Replace Cmd NAME=List Windows
+Cmd NAME=List WindowsHNDX=List
+
+Set Replace Cmd NAME=Next Window
+Cmd NAME=Next WindowHNDX=Next
+
+Set Replace Cmd NAME=Previous Window
+Cmd NAME=Previous WindowHNDX=Previous
+
+Set Replace Cmd NAME=Adjacent
+Cmd NAME=AdjacentHNDX=Adjacent Window
+
+Set Replace Cmd NAME=Hide
+Cmd NAME=HideHNDX=Hide
+
+Set Replace Cmd NAME=Toggle Zoom
+Cmd NAME=Toggle ZoomHNDX=Zoom
+
+Set Replace Cmd NAME=Link
+Cmd NAME=LinkHNDX=Link
+
+Set Replace Cmd NAME=Unlink
+Cmd NAME=UnlinkHNDX=Unlink
+
+Set Replace Cmd NAME=Arrange Icons
+Cmd NAME=Arrange IconsHNDX=Arrange Icons
+
+Set Replace Cmd NAME=Cascade
+Cmd NAME=CascadeHNDX=Cascade
+
+Set Replace Cmd NAME=Tile Horizontal
+Cmd NAME=Tile HorizontalHNDX=Tile Horizontal
+
+Set Replace Cmd NAME=Tile Vertical
+Cmd NAME=Tile VerticalHNDX=Tile Vertical
+
+;
+; MeTags commands
+;
+Set Sec Multi-Tags Operations
+Set Replace Cmd NAME=Find tag under cursor
+Cmd NAME=Find tag under cursorCMD=metags^tag_locateTYPE=1KEY=/KL=Shift+F11/K1=122/K2=3ICON=BT_TAGS_102ICON2=BT_TAGS_102_SHNDX=Find tag under cursorXMIN=1WCMD=1101
+
+Set Replace Cmd NAME=Find againHNDX=Find again
+
+Set Replace Cmd NAME=Tag Backtrack
+Cmd NAME=Tag BacktrackHNDX=Backtrack
+
+Set Replace Cmd NAME=List tags
+Cmd NAME=List tagsHNDX=List tags
+
+Set Replace Cmd NAME=Prompt for tag
+Cmd NAME=Prompt for tagHNDX=Prompt for tag
+
+Set Replace Cmd NAME=Browse current file
+Cmd NAME=Browse current fileHNDX=Browse current file
+
+Set Replace Cmd NAME=Scan tags for current file
+Cmd NAME=Scan tags for current fileHNDX=Scan tags for current file
+
+Set Replace Cmd NAME=Wildcard tag scan
+Cmd NAME=Wildcard tag scanHNDX=Wildcard tag scan
+
+Set Replace Cmd NAME=Update tags for current file
+Cmd NAME=Update tags for current fileHNDX=Update tags for current file
+
+Set Replace Cmd NAME=Configure
+Cmd NAME=ConfigureHNDX=Configuration, Multi-Tags
+
+;
+; VCS commands
+;
+Set Sec VCS Operations
+Set Replace Cmd NAME=Administer projects
+Cmd NAME=Administer projectsHNDX=VCS Menu Interface
+
+Set Replace Cmd NAME=Directory of archives
+Cmd NAME=Directory of archivesHNDX=VCS Directory of Archives
+
+Set Replace Cmd NAME=Extract (Checkout) current file
+Cmd NAME=Extract (Checkout) current fileHNDX=VCS Menu Interface
+
+Set Replace Cmd NAME=History (List) current file
+Cmd NAME=History (List) current fileHNDX=VCS History List
+
+Set Replace Cmd NAME=Lock current file
+Cmd NAME=Lock current fileHNDX=VCS Menu Interface
+
+Set Replace Cmd NAME=Multi-Edit file from VCS archives
+Cmd NAME=Multi-Edit file from VCS archivesHNDX=VCS Menu Interface
+
+Set Replace Cmd NAME=Put (Update) current file
+Cmd NAME=Put (Update) current fileHNDX=VCS Menu Interface
+
+Set Replace Cmd NAME=Refresh (Browse) current file
+Cmd NAME=Refresh (Browse) current fileHNDX=VCS Menu Interface
+
+Set Replace Cmd NAME=Unlock current file
+Cmd NAME=Unlock current fileHNDX=VCS Menu Interface
+
+Set Replace Cmd NAME=Visual compare current file
+Cmd NAME=Visual compare current fileHNDX=VCS Menu Interface
+
+Set Replace Cmd NAME=Run VCS interactively
+Cmd NAME=Run VCS interactivelyHNDX=VCS Menu Interface
+
+Set Replace Cmd NAME=Change user Id
+Cmd NAME=Change user IdHNDX=VCS Menu Interface
+
+Set Replace Cmd NAME=VCS Configure
+Cmd NAME=VCS ConfigureHNDX=VCS Menu Interface
+
+Set Replace Cmd NAME=Setup verification
+Cmd NAME=Setup verificationHNDX=VCS Menu Interface
+
+Set Replace Cmd NAME=Browse last results
+Cmd NAME=Browse last resultsHNDX=VCS Menu Interface
+;
+; ****************************************************************************
+;
+; Change to update MAIN menu
+;
+Set Page MAIN.MNU
+
+;
+; Add Bookmark before Set Random Access Mark
+;
+Set Replace Mnu /1=Search/2=Bookmarks/IN=2
+Mnu MENU=/TX=Boo&kmarks.../IN=2/SP=0WCMD=414
+
+Set Replace Mnu /1=Search/2=Bookmarks.../IN=2
+Mnu MENU=/TX=Boo&kmarks.../IN=2/SP=0WCMD=414
+IfRc != 0
+	Set Insert Before
+	Set Mnu /1=Search/2=Set Random Access Mark.../IN=2
+	Mnu MENU=/TX=Boo&kmarks.../IN=2/SP=0WCMD=414
+Endif
+
+
+;
+; Add Global Expression Highlight under Search
+; and insert it after List Occurrences...
+;
+Set Insert After
+Set Mnu /1=Search/2=List Occurrences.../IN=2
+Mnu MENU=/TX=Global E&xpression Highlight.../IN=2/SP=0WCMD=420
+
+;
+; Add Clear Random Access Mark menu entry under Search
+; and insert it after Retrieve Random Access Mark.
+;
+Set Insert After
+Set Mnu /1=Search/2=Retrieve Random Access Mark.../IN=2
+Mnu MENU=/TX=Cl&ear Random Access Mark.../IN=2/SP=0WCMD=413
+;
+; Add Collapse to Text menu after Layout
+;
+Set Mnu /1=Text/2=Layout.../IN=2
+Mnu MENU=/TX=C&ollapse.../IN=2/SP=0WCMD=825
+;
+; Add hex mode after Collapse
+;
+Set Mnu /1=Text/2=Collapse.../IN=2
+Mnu MENU=/TX=He&x mode/IN=2/SP=0WCMD=865
+
+Set Mnu /1=Text/2=Hex mode/IN=2
+Set Insert After
+MNU MENU=/TX=L&ine numbers/IN=2/SP=0WCMD=866
+
+;
+; Add Composit Diff to Text menu after Difference Report
+;
+Set Mnu /1=Text/2=Difference Report.../IN=2
+Mnu MENU=/TX=Composite &Diff/IN=2/SP=0WCMD=834
+
+Set Mnu /1=Macro/2=Recorded Macros.../IN=2
+Mnu MENU=/TX=/IN=2/SP=1WCMD=6969
+Mnu MENU=/TX=Recor&d/IN=2/SP=0WCMD=606
+;
+; Added Background Tasks to the Tools menu after Execute Compiler
+;
+Set Mnu /1=Tools/2=Execute Compiler.../IN=2
+Mnu MENU=/TX=&Background Tasks.../IN=2/SP=0WCMD=821
+;
+; Update Ruler menu entry under Text menu in Main menu bar
+;
+Set Update Mnu /1=Text/2=Ruler/IN=2
+Mnu MENU=/TX=&Ruler/IN=2/SP=0WCMD=511
+;
+; Add Find Previous Compile Error to Tools menu after Find Next Compiler Error
+;
+Set Mnu /1=Tools/2=Find Next Compiler Error/IN=2
+Mnu MENU=/TX=Find &Previous Compiler Error/IN=2/SP=0WCMD=835
+IfRc == 0
+	; Add separator if command added
+	Mnu MENU=/TX=/IN=2/SP=1WCMD=6969
+Endif
+;
+; Add Edit Template after Build Template in Tools menu
+;
+Set Mnu /1=Tools/2=Build Template/IN=2
+Mnu MENU=/TX=E&dit Templates.../IN=2/SP=0WCMD=815
+;
+; Update Linedraw menu entry under Tools menu in Main menu bar
+;
+Set Update Mnu /1=Tools/2=Linedraw/IN=2
+Mnu MENU=/TX=&Linedraw/IN=2/SP=0WCMD=860
+;
+; Add add-on install and manager to Tools menu
+;
+; Replace because of possible WCmd or Name change
+;
+Set Replace Mnu /1=Tools/2=Manage Add-On Packages/IN=2
+Mnu MENU=/TX=Mana&ge Add-On Packages.../IN=2/SP=0WCMD=910
+IfRc == 0
+	Set Replace Mnu /1=Tools/2=Install Add-On Packages/IN=2
+	Mnu MENU=/TX=&Install Add-On Packages.../IN=2/SP=0WCMD=909
+Endif
+
+Set Replace Mnu /1=Tools/2=Manage Add-On Packages.../IN=2
+Mnu MENU=/TX=Mana&ge Add-On Packages.../IN=2/SP=0WCMD=910
+IfRc == 0
+	Set Replace Mnu /1=Tools/2=Install Add-On Packages.../IN=2
+	Mnu MENU=/TX=&Install Add-On Packages.../IN=2/SP=0WCMD=909
+Else
+	Set Mnu /1=Tools/2=Linedraw/IN=2
+	Mnu MENU=/TX=Mana&ge Add-On Packages.../IN=2/SP=0WCMD=910
+  Set Insert Before
+  Mnu MENU=/TX=&Install Add-On Packages.../IN=2/SP=0WCMD=909
+  Mnu MENU=/TX=/IN=2/SP=1WCMD=6969
+Endif
+Set Insert After
+;
+; Add Backtrack menu after Find again under Tags
+;
+Set Mnu /1=Tags/2=Find again/IN=2
+Mnu MENU=/TX=Back&track/IN=2/SP=0WCMD=1110
+IfRc != 0
+    ; Replace to change WCmd
+    Set Replace Mnu /1=Tags/2=Backtrack/IN=2
+    Mnu MENU=/TX=Back&track/IN=2/SP=0WCMD=1110
+Endif
+
+;
+; Add Bug report in Help menu
+;
+Set Mnu /1=Help/2=Frequently Asked Questions/IN=2
+Mnu MENU=/TX=Create &Bug Report.../IN=2/SP=0WCMD=868
+
+;
+; Add Load file under cursor in File menu
+;
+Set Insert After
+Set Mnu /1=File/2=New/IN=2
+Mnu MENU=/TX=Open file &under cursor/IN=2/SP=0WCMD=130
+
+;
+; Rename Administer Projects in the VCS menu
+;
+Set Replace Mnu /1=Vcs/2=Administer projects.../IN=2
+Mnu MENU=/TX=&Associate directories.../IN=2/SP=0WCMD=2003
+
+;
+; Add Manage Help Path and Files before About
+;
+Set Mnu /1=Help/2=About.../IN=2
+Set Insert Before
+Mnu MENU=/TX=&Manage Help Path and Files.../IN=2/SP=0WCMD=924
+IfRc == 0
+  Set Insert After
+  Mnu MENU=/TX=/IN=2/SP=1WCMD=6969
+Endif
+;
+; Add Viewers Setup menu entry under Main menu
+;
+Set Mnu /1=Help/2=Manage Help Path and Files.../IN=2
+Set Insert After
+Mnu MENU=/TX=&Viewers Setup.../IN=2/SP=0WCMD=925
+
+
+;
+; ****************************************************************************
+;
+; Change to update MDI menu
+;
+Set Page MDI.MNU
+;
+; Add Ruler to end of MDI
+;
+Set Mnu /1=Next/IN=1
+Mnu MENU=/TX=R&uler/IN=1/SP=0WCMD=511
+IfRc == 0
+	; Add separator if command added
+  Set Insert Before
+  Mnu MENU=/TX=/IN=1/SP=1WCMD=6969
+Endif
+;
+; Add setup entries
+;
+Set Mnu /1=Next/IN=1
+Set Insert After          
+Mnu MENU=/TX=&Language setup.../IN=1/SP=0WCMD=923
+Set Insert Before
+Mnu MENU=/TX=E&dit templates.../IN=1/SP=0WCMD=815
+Mnu MENU=/TX=&Extension setup.../IN=1/SP=0WCMD=921
+IfRc == 0
+  ; Add separator if command added
+  Mnu MENU=/TX=/IN=1/SP=1WCMD=6969
+Endif
+;
+; ****************************************************************************
+;
+; Add to context menu
+;
+Set Page Context.MNU
+;
+Set Mnu /1=Edit this menu.../IN=1
+Set Insert Before
+Mnu MENU=/TX=Open file &under cursor/IN=1/SP=0WCMD=130
+Mnu MENU=/TX=Customi&ze this files settings/IN=1/SP=0WCMD=0
+Mnu MENU=/TX=&Extension setup.../IN=2WCMD=921
+Mnu MENU=/TX=E&dit templates.../IN=2WCMD=815
+Mnu MENU=/TX=&Language setup.../IN=2WCMD=923

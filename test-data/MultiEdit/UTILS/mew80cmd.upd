@@ -1,0 +1,154 @@
+;
+; $Header: $
+;
+; Update the command map files to Mew 8.0 GA
+;
+; Change the following to reflect the current version number
+;
+GInt !UpdVer    8007
+GInt !OldUpdVer 8006
+;
+; Change the following to reflect the current version string
+;
+GStr !UpdStr 8.0a
+;
+; Turn on Logging
+;
+Set Log On
+;
+; Open the command map file
+;
+Set File <~!UPD_MAP_NAME>
+;
+; Log version numbers
+;
+Set Log Msg CfgVer=<~#Config_Version>, CfgFileVer=<~!CfgFileVer>, UpdVer=<~!UpdVer>
+
+; Set the !Upd_Map_Name global to current cmdmap name if it is empty
+if x == x<~!Upd_Map_Name>
+	Set CmdTrans On
+	GStr !Upd_Map_Name <~&WCmdMapName>
+	Set CmdTrans Off
+endif
+
+;
+; Update old config files only if not at the current level
+;
+if <~!OldUpdVer> > <~!CfgFileVer>
+	if 7104 > <~#Config_Version>
+		; Update 7.x config files
+    Set Log Msg Updating to Mew 7.11c level see Mew71xC.log for details
+    RunMac Update /F=Mew71xC.upd
+	endif
+  if 7104 >= <~#Config_Version>
+		; Remove old 7.x commands such as Evolve
+		Set Log Msg Updating to remove old 7.x commands from 8.0 install
+		RunMac Update /F=Mew7to8c.upd
+	endif
+	; Update previous 8.0 config files
+  Set Log Msg Updating to previous Mew 8.0x level see Mew80xC.log for details
+  RunMac Update /F=Mew80xC.upd
+	if 8003 > <~!CfgFileVer>
+		; Update WebLair if config files are before 8.0 Beta 5
+		Set Log Msg Adding WebLair data see WebLair.log for details
+  	RunMac Update /F=WebLair.upd
+	endif
+endif
+
+Set Log Msg Updating to Mew <~!UpdStr> level
+;
+; On first update of this file after a release move all of the text between
+; the cut lines to the end of Mew80xCmd.upd, update the version information
+; and insert the new update information between the cut lines.
+;
+;>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> CUT >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+;-------------------------------------
+; Changes to the command map
+;-------------------------------------
+
+;---------- Cursor Movement ----------
+;Set Sec Cursor Movement
+
+
+;--------- Search Operations ---------
+;Set Sec Search Operations
+
+
+;---------- Text Operations ----------
+;Set Sec Text Operations
+
+
+;---------- Project Manager ----------
+;Set Sec Project Manager
+
+
+;--------- Window Operations ---------
+;Set Sec Window Operations
+
+
+;---------- Other Operations ---------
+;Set Sec Other Operations
+
+
+;---------- Setup Operations ---------
+;Set Sec Setup Operations
+
+
+;-------------------------------------
+; Changes to the MAIN menu
+;-------------------------------------
+;Set Page MAIN.MNU
+
+;------------- File Menu -------------
+
+;------------ Search Menu ------------
+
+;----------- Project Menu ------------
+
+;------------ Window Menu ------------
+
+;------------- Help Menu -------------
+
+
+;-------------------------------------
+; Changes to the CONTEXT menu
+;-------------------------------------
+;Set Page CONTEXT.MNU
+
+
+;-------------------------------------
+; Changes to the MDI menu
+;-------------------------------------
+;Set Page MDI.MNU
+
+
+;-------------------------------------
+; Changes to the Main toolbar
+;-------------------------------------
+
+;<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< CUT <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+; Update CFGFILE.VER page to current version
+;
+Set Page CFGFILE.VER
+Set Create True
+
+; Turn command line translation on
+;
+Set CmdTrans On
+
+	Set Update Dat CUR=1
+	Dat CUR=1VER=<~!UpdVer>
+
+; Turn command line translation off
+;
+Set CmdTrans Off
+
+;
+; Clear used globals
+;
+GInt !UpdVer
+GInt !OldUpdVer
+GStr !UpdStr
+GStr !Upd_Map_Name

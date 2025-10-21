@@ -54,6 +54,8 @@ export interface SpectralPeak {
 
 // DTO для запросов
 export interface ObservationsListParams {
+  noradId?: string;           // ✅ НОВОЕ - NORAD ID спутника (рекомендуется)
+  satelliteId?: number;       // ✅ НОВОЕ - ID спутника в БД
   stationCode?: string;
   dateFrom?: string;
   dateTo?: string;
@@ -80,6 +82,19 @@ export interface ObservationListItemDTO {
   obsNumber: string;
   utcOffsetHours: number;
   filters: string[];
+  satelliteNumber?: string;
+  noradId?: string;
+  satelliteId?: number;
+  satelliteName?: string;
+  stationCode?: string;
+  startTime?: string;
+  endTime?: string;
+  duration?: number;
+  totalPoints?: number;
+  activeFilters?: number;
+  coordinates?: any[];
+  createdAt?: string;
+  updatedAt?: string;
 }
 
 export interface ObservationDetailDTO extends ObservationListItemDTO {
@@ -297,4 +312,41 @@ export interface SatelliteVisibilityResponse {
   position: SatellitePosition;
   visibility: SatelliteVisibility;
   calculationTime: string;
+}
+
+// Типы для поиска спутников
+export interface SatelliteSearchData {
+  name: string;
+  noradId: string;
+  intlDesignator: string;
+  line1: string;
+  line2: string;
+  epoch: string;
+  inclination: number;
+  raan: number;
+  eccentricity: number;
+  argOfPerigee: number;
+  meanAnomaly: number;
+  meanMotion: number;
+}
+
+export interface SatelliteSearchResponse {
+  success: boolean;
+  total: number;
+  satellites: SatelliteSearchData[];
+}
+
+// Типы для загрузки файлов с данными спутника (соответствует каталогу)
+export interface SatelliteUploadData {
+  name: string;        // Название спутника из каталога
+  noradId: string;     // NORAD ID
+  line1: string;       // TLE line 1
+  line2: string;       // TLE line 2
+}
+
+export interface FileUploadWithSatelliteDTO {
+  file: File;
+  satelliteData: SatelliteUploadData;
+  position?: SatellitePosition;
+  source?: string;
 }

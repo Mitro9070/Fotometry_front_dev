@@ -6,10 +6,37 @@ interface OrbitVisualizationProps {
   observation: ObservationListItemDTO;
   viewMode: "current" | "observation";
   satelliteData?: any;
+  coordinatesData?: any;
 }
 
-export function OrbitVisualization({ observation, viewMode, satelliteData }: OrbitVisualizationProps) {
+export function OrbitVisualization({ observation, viewMode, satelliteData, coordinatesData }: OrbitVisualizationProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
+
+  useEffect(() => {
+    logger.info('OrbitVisualization', 'Component rendered', {
+      observationId: observation.id,
+      viewMode,
+      hasSatelliteData: !!satelliteData,
+      hasCoordinatesData: !!coordinatesData,
+      coordinatesCount: coordinatesData?.coordinates?.length || 0,
+      satelliteData: satelliteData ? {
+        id: satelliteData.id,
+        noradId: satelliteData.noradId,
+        inclinationDeg: satelliteData.inclinationDeg,
+        eccentricity: satelliteData.eccentricity,
+        raOfAscNode: satelliteData.raOfAscNode,
+        meanAnomaly: satelliteData.meanAnomaly,
+        meanMotion: satelliteData.meanMotion,
+        tleLine1: satelliteData.tleLine1,
+        tleLine2: satelliteData.tleLine2
+      } : null,
+      coordinatesData: coordinatesData ? {
+        coordinatesCount: coordinatesData.coordinates?.length || 0,
+        firstCoordinate: coordinatesData.coordinates?.[0],
+        lastCoordinate: coordinatesData.coordinates?.[coordinatesData.coordinates.length - 1]
+      } : null
+    });
+  }, [observation.id, viewMode, satelliteData, coordinatesData]);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -72,11 +99,52 @@ export function OrbitVisualization({ observation, viewMode, satelliteData }: Orb
     ctx.lineTo(centerX + earthRadius * 0.6, centerY - earthRadius * 0.2);
     ctx.stroke();
 
-    // Рисуем орбиту
+    // Рисуем орбиту на основе реальных координатных данных
     const orbitRadius = earthRadius * 2.5;
     
-    if (satelliteData && satelliteData.inclinationDeg) {
-      // Эллиптическая орбита на основе TLE данных
+    if (coordinatesData && coordinatesData.coordinates && coordinatesData.coordinates.length > 0) {
+      // Используем реальные координатные данные для построения орбиты
+      const coordinates = coordinatesData.coordinates;
+      
+      ctx.strokeStyle = colors.accent;
+      ctx.lineWidth = 2;
+      ctx.setLineDash([5, 5]);
+      ctx.beginPath();
+      
+      // Строим орбиту на основе координат
+      coordinates.forEach((coord: any, index: number) => {
+        // Преобразуем координаты в позицию на экране
+        const hourAngle = coord.hourAngle || 0;
+        const deltaDeg = coord.deltaDeg || 0;
+        
+        // Преобразуем в радианы
+        const hourAngleRad = (hourAngle * Math.PI) / 180;
+        const deltaRad = (deltaDeg * Math.PI) / 180;
+        
+        // Рассчитываем позицию на орбите
+        const x = centerX + orbitRadius * Math.cos(hourAngleRad) * Math.cos(deltaRad);
+        const y = centerY + orbitRadius * Math.sin(hourAngleRad) * Math.cos(deltaRad);
+        
+        if (index === 0) {
+          ctx.moveTo(x, y);
+        } else {
+          ctx.lineTo(x, y);
+        }
+      });
+      
+      // Замыкаем орбиту
+      if (coordinates.length > 0) {
+        const firstCoord = coordinates[0];
+        const hourAngleRad = (firstCoord.hourAngle * Math.PI) / 180;
+        const deltaRad = (firstCoord.deltaDeg * Math.PI) / 180;
+        const x = centerX + orbitRadius * Math.cos(hourAngleRad) * Math.cos(deltaRad);
+        const y = centerY + orbitRadius * Math.sin(hourAngleRad) * Math.cos(deltaRad);
+        ctx.lineTo(x, y);
+      }
+      
+      ctx.stroke();
+    } else if (satelliteData && satelliteData.inclinationDeg) {
+      // Fallback: используем TLE данные если нет координатных данных
       const eccentricity = satelliteData.eccentricity || 0.01;
       const inclination = satelliteData.inclinationDeg * Math.PI / 180;
       
@@ -99,7 +167,7 @@ export function OrbitVisualization({ observation, viewMode, satelliteData }: Orb
       }
       ctx.stroke();
     } else {
-      // Простая круговая орбита
+      // Простая круговая орбита как последний fallback
       ctx.strokeStyle = colors.accent;
       ctx.lineWidth = 2;
       ctx.setLineDash([5, 5]);
@@ -113,20 +181,49 @@ export function OrbitVisualization({ observation, viewMode, satelliteData }: Orb
     // Позиция КА (зависит от режима просмотра)
     let satelliteX, satelliteY;
     
-    if (satelliteData && satelliteData.inclinationDeg) {
-      // Используем TLE данные для расчета позиции
+    if (coordinatesData && coordinatesData.coordinates && coordinatesData.coordinates.length > 0) {
+      // Используем реальные координатные данные для позиции спутника
+      const coordinates = coordinatesData.coordinates;
+      
+      if (viewMode === "current") {
+        // Для текущего положения используем последнюю координату
+        const lastCoord = coordinates[coordinates.length - 1];
+        const hourAngleRad = (lastCoord.hourAngle * Math.PI) / 180;
+        const deltaRad = (lastCoord.deltaDeg * Math.PI) / 180;
+        
+        satelliteX = centerX + orbitRadius * Math.cos(hourAngleRad) * Math.cos(deltaRad);
+        satelliteY = centerY + orbitRadius * Math.sin(hourAngleRad) * Math.cos(deltaRad);
+      } else {
+        // Для "на момент наблюдения" используем первую координату
+        const firstCoord = coordinates[0];
+        const hourAngleRad = (firstCoord.hourAngle * Math.PI) / 180;
+        const deltaRad = (firstCoord.deltaDeg * Math.PI) / 180;
+        
+        satelliteX = centerX + orbitRadius * Math.cos(hourAngleRad) * Math.cos(deltaRad);
+        satelliteY = centerY + orbitRadius * Math.sin(hourAngleRad) * Math.cos(deltaRad);
+      }
+    } else if (satelliteData && satelliteData.inclinationDeg) {
+      // Fallback: используем TLE данные для расчета позиции
       const eccentricity = satelliteData.eccentricity || 0.01;
       const inclination = satelliteData.inclinationDeg * Math.PI / 180;
       const meanAnomaly = satelliteData.meanAnomaly ? satelliteData.meanAnomaly * Math.PI / 180 : 0;
       
-             const angle = viewMode === "current" ? Date.now() * 0.001 : meanAnomaly;
+      // Для "на момент наблюдения" используем время наблюдения
+      let angle;
+      if (viewMode === "current") {
+        // Для текущего положения используем фиксированное время, чтобы избежать анимации
+        angle = Math.PI * 0.5; // 90 градусов
+      } else {
+        // Для "на момент наблюдения" используем фиксированное время
+        angle = Math.PI * 0.3; // 54 градуса
+      }
       const r = orbitRadius * (1 - eccentricity * Math.cos(angle));
       
       satelliteX = centerX + r * Math.cos(angle);
       satelliteY = centerY + r * Math.sin(angle) * Math.cos(inclination);
     } else {
-      // Простая круговая орбита
-      const angle = viewMode === "current" ? Date.now() * 0.001 : Math.PI * 0.3;
+      // Простая круговая орбита как последний fallback
+      const angle = viewMode === "current" ? Math.PI * 0.5 : Math.PI * 0.3;
       satelliteX = centerX + Math.cos(angle) * orbitRadius;
       satelliteY = centerY + Math.sin(angle) * orbitRadius;
     }
@@ -249,7 +346,7 @@ export function OrbitVisualization({ observation, viewMode, satelliteData }: Orb
       elevationAngle: elevationAngle.toFixed(1)
     });
 
-  }, [observation.id, viewMode, satelliteData]);
+  }, [observation.id, viewMode, satelliteData, coordinatesData]);
 
   return (
     <div className="w-full h-96 relative">
