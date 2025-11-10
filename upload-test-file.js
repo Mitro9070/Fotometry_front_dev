@@ -15,7 +15,7 @@ async function uploadTestFile() {
   formData.append('file', file, '09042224.15E');
 
   try {
-    const response = await fetch('http://localhost:5000/api/v1/ingest/file', {
+    const response = await fetch('http://localhost:4001/api/v1/ingest/file', {
       method: 'POST',
       body: formData,
     });

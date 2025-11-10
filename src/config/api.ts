@@ -9,7 +9,7 @@ export interface ApiConfig {
 export const API_CONFIGS = {
   // Локальная разработка
   local: {
-    baseUrl: 'http://localhost:5000/api/v1',
+    baseUrl: 'http://localhost:4001/api/v1',
     timeout: 10000,
     retries: 3
   },

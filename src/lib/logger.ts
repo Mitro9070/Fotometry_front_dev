@@ -80,7 +80,7 @@ class Logger {
   private async writeToFile(entry: LogEntry) {
     // Временно отключено для избежания ошибок подключения к API
     // try {
-    //   const response = await fetch('http://localhost:5000/api/v1/logs', {
+    //   const response = await fetch('http://localhost:4001/api/v1/logs', {
     //     method: 'POST',
     //     headers: {
     //       'Content-Type': 'application/json',

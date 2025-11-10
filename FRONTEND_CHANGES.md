@@ -158,13 +158,13 @@ console.log('Данные:', result.data);
 ### Через curl:
 ```bash
 # Все наблюдения спутника
-curl "http://localhost:5000/api/v1/observations?noradId=28158"
+curl "http://localhost:4001/api/v1/observations?noradId=28158"
 
 # С пагинацией
-curl "http://localhost:5000/api/v1/observations?noradId=28158&page=1&limit=5"
+curl "http://localhost:4001/api/v1/observations?noradId=28158&page=1&limit=5"
 
 # За период
-curl "http://localhost:5000/api/v1/observations?noradId=28158&dateFrom=2009-04-30"
+curl "http://localhost:4001/api/v1/observations?noradId=28158&dateFrom=2009-04-30"
 ```
 
 ### В браузере (DevTools Console):
@@ -197,7 +197,7 @@ logger.info('ObservationsList', 'Observations loaded from API', {
 
 // В api.ts
 logger.debug('API', 'Observations response', {
-  url: 'http://localhost:5000/api/v1/observations?noradId=28158',
+  url: 'http://localhost:4001/api/v1/observations?noradId=28158',
   params: { noradId: '28158', limit: 100 },
   resultCount: 10,
   totalInDB: 10
@@ -208,14 +208,14 @@ logger.debug('API', 'Observations response', {
 
 Если наблюдения не отображаются:
 
-1. **Проверьте консоль браузера** - должен быть лог `[INFO] [API] GET http://localhost:5000/api/v1/observations?noradId=...`
+1. **Проверьте консоль браузера** - должен быть лог `[INFO] [API] GET http://localhost:4001/api/v1/observations?noradId=...`
 2. **Проверьте ответ API** - должен быть лог `[INFO] [ObservationsList] Observations loaded from API`
 3. **Проверьте NORAD ID** - он должен совпадать с тем, что в БД
-4. **Проверьте бэкенд** - `curl "http://localhost:5000/api/v1/observations?noradId=28158"`
+4. **Проверьте бэкенд** - `curl "http://localhost:4001/api/v1/observations?noradId=28158"`
 
 ## 📚 Swagger документация
 
-Backend API: http://localhost:5000/api/docs
+Backend API: http://localhost:4001/api/docs
 
 Раздел: **Observations - Наблюдения** → **GET /api/v1/observations**
 

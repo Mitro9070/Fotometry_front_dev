@@ -14,7 +14,7 @@ if ($backendPort) {
     
     # Проверка API
     try {
-        $response = Invoke-WebRequest -Uri "http://localhost:5000/api/v1/satellites" -UseBasicParsing -TimeoutSec 3 -ErrorAction Stop
+        $response = Invoke-WebRequest -Uri "http://localhost:4001/api/v1/satellites" -UseBasicParsing -TimeoutSec 3 -ErrorAction Stop
         Write-Host "   ✅ API бэкенда отвечает (статус: $($response.StatusCode))" -ForegroundColor Green
     } catch {
         Write-Host "   ⚠️ Бэкенд запущен, но API не отвечает" -ForegroundColor Yellow

@@ -7,7 +7,7 @@ export const DEVELOPMENT_CONFIG = {
   serverTestUrl: 'http://45.12.73.86:5002/api/v1/satellites',
   
   // URL для тестирования локального подключения
-  localTestUrl: 'http://localhost:5000/api/v1/satellites',
+  localTestUrl: 'http://localhost:4001/api/v1/satellites',
   
   // Настройки логирования
   enableApiLogging: true,
@@ -38,7 +38,7 @@ export const detectBestEnvironment = async (): Promise<'local' | 'server'> => {
   
   // Тестируем локальное подключение
   const localAvailable = await testApiConnection(DEVELOPMENT_CONFIG.localTestUrl);
-  console.log(`🏠 Local API (localhost:5000): ${localAvailable ? '✅ Available' : '❌ Unavailable'}`);
+  console.log(`🏠 Local API (localhost:4001): ${localAvailable ? '✅ Available' : '❌ Unavailable'}`);
   
   // Тестируем серверное подключение
   const serverAvailable = await testApiConnection(DEVELOPMENT_CONFIG.serverTestUrl);
@@ -46,7 +46,7 @@ export const detectBestEnvironment = async (): Promise<'local' | 'server'> => {
   
   // Выбираем лучшее окружение
   if (localAvailable && !serverAvailable) {
-    console.log('🎯 Selected: Local environment (localhost:5000)');
+    console.log('🎯 Selected: Local environment (localhost:4001)');
     return 'local';
   } else if (serverAvailable) {
     console.log('🎯 Selected: Server environment (45.12.73.86:5002)');

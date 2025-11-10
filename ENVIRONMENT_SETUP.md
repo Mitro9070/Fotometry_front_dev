@@ -4,7 +4,7 @@
 
 Приложение поддерживает переключение между двумя окружениями API:
 
-- **Локальное** (`local`): `http://localhost:5000/api/v1`
+- **Локальное** (`local`): `http://localhost:4001/api/v1`
 - **Серверное** (`server`): `http://45.12.73.86:5002/api/v1`
 
 ## Настройка
@@ -42,7 +42,7 @@ console.log(ENV_CONFIG.apiEnvironment); // 'server'
 
 ### Локальное подключение
 ```bash
-curl http://localhost:5000/api/v1/satellites
+curl http://localhost:4001/api/v1/satellites
 ```
 
 ### Серверное подключение
@@ -118,7 +118,7 @@ fetch('http://45.12.73.86:5002/api/v1/satellites')
   .catch(error => console.error('Server API Error:', error));
 
 // Тест локального API
-fetch('http://localhost:5000/api/v1/satellites')
+fetch('http://localhost:4001/api/v1/satellites')
   .then(response => response.json())
   .then(data => console.log('Local API:', data))
   .catch(error => console.error('Local API Error:', error));

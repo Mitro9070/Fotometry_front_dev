@@ -13,7 +13,7 @@
 
 2. Отредактируйте `.env` файл:
    ```env
-   VITE_API_BASE_URL=http://localhost:5000/api/v1
+   VITE_API_BASE_URL=http://localhost:4001/api/v1
    VITE_API_TIMEOUT=10000
    VITE_API_RETRIES=3
    ```
@@ -29,24 +29,24 @@
 
 **Windows (PowerShell):**
 ```powershell
-$env:VITE_API_BASE_URL="http://localhost:5000/api/v1"; npm run dev
+$env:VITE_API_BASE_URL="http://localhost:4001/api/v1"; npm run dev
 ```
 
 **Windows (CMD):**
 ```cmd
-set VITE_API_BASE_URL=http://localhost:5000/api/v1 && npm run dev
+set VITE_API_BASE_URL=http://localhost:4001/api/v1 && npm run dev
 ```
 
 **Linux/Mac:**
 ```bash
-VITE_API_BASE_URL=http://localhost:5000/api/v1 npm run dev
+VITE_API_BASE_URL=http://localhost:4001/api/v1 npm run dev
 ```
 
 ### Доступные переменные
 
 | Переменная | Описание | Значение по умолчанию |
 |-----------|----------|----------------------|
-| `VITE_API_BASE_URL` | Базовый URL API | `http://localhost:5000/api/v1` |
+| `VITE_API_BASE_URL` | Базовый URL API | `http://localhost:4001/api/v1` |
 | `VITE_API_TIMEOUT` | Таймаут запросов (мс) | `10000` |
 | `VITE_API_RETRIES` | Кол-во повторных попыток | `3` |
 
@@ -54,7 +54,7 @@ VITE_API_BASE_URL=http://localhost:5000/api/v1 npm run dev
 
 #### Локальная разработка
 ```env
-VITE_API_BASE_URL=http://localhost:5000/api/v1
+VITE_API_BASE_URL=http://localhost:4001/api/v1
 ```
 
 #### Удаленный сервер
@@ -68,7 +68,7 @@ VITE_API_RETRIES=2
 
 Откройте консоль браузера (F12) и проверьте лог при запуске приложения:
 ```
-🔗 API Base URL: http://localhost:5000/api/v1
+🔗 API Base URL: http://localhost:4001/api/v1
 ```
 
 ## Важно

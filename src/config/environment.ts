@@ -8,7 +8,7 @@ export interface EnvironmentConfig {
 // Получаем API URL из переменных окружения или используем дефолтное значение
 const getApiBaseUrl = (): string => {
   // Приоритет: переменная окружения > дефолтное значение (localhost)
-  return import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api/v1';
+  return import.meta.env.VITE_API_BASE_URL || 'http://localhost:4001/api/v1';
 };
 
 const getApiTimeout = (): number => {
